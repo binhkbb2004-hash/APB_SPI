@@ -1,6 +1,9 @@
 //==============================================================================
 // File        : clk_gating.v
+// Location    : Code/rtl/common/
 // Project     : APB-SPI Hardware IP
+// Description : Glitch-free Integrated Clock Gating (ICG) cell
+//               Active-low D-Latch + AND gate
 // Version     : 25/11/26
 //==============================================================================
 

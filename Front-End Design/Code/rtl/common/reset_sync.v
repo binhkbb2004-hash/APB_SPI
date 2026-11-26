@@ -1,6 +1,8 @@
 //==============================================================================
 // File        : reset_sync.v
+// Location    : Code/rtl/common/
 // Project     : APB-SPI Hardware IP
+// Description : 2-stage Reset Synchronizer (Async Assert, Sync De-assert)
 // Version     : 25/11/26
 //==============================================================================
 

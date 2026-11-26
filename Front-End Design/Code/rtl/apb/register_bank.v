@@ -1,6 +1,9 @@
 //==============================================================================
 // File        : register_bank.v
+// Location    : Code/rtl/apb/
 // Project     : APB-SPI Hardware IP
+// Description : Configuration registers (SPI_CTRL, SPI_BAUD), status register
+//                 (SPI_STATUS with RX_OVERRUN W1C error flag), and interrupt logic
 // Version     : 25/11/26
 //==============================================================================
 
@@ -8,7 +11,7 @@
 
 module register_bank (
     // Xung nhịp và Reset hệ thống (miền PCLK)
-    input  wire        PCLK,           // Xung nhịp hệ thống 50 MHz từ bus APB
+    input  wire        PCLK,           // Xung nhịp hệ thống 50 MHz 
     input  wire        rstn_sync,      // Reset bất đồng bộ mức thấp
 
     // Giao diện đọc/ghi thanh ghi với APB_decoder và APB Bus
@@ -33,11 +36,11 @@ module register_bank (
     output wire        CLK_GATE_EN,    // Cho phép cấp xung nhịp vào SPI_Core (SPI_CTRL[6])
     output wire        CPHA,           // Pha lấy mẫu và dịch dữ liệu         (SPI_CTRL[5])
     output wire        CPOL,           // Cực tính xung nhịp SCLK khi rảnh    (SPI_CTRL[4])
-    output wire        ROLE            // Vai trò: 1 = Master, 0 = Slave      (SPI_CTRL[3])
+    output wire        ROLE,           // Vai trò: 1 = Master, 0 = Slave      (SPI_CTRL[3])
     output wire [1:0]  CS_SEL,         // Chọn Slave 0..3 ở chế độ Master     (SPI_CTRL[2:1])
     output wire        SPI_EN,         // Kích hoạt/Vô hiệu hóa lõi SPI       (SPI_CTRL[0])
 
-    output wire [15:0] DIVISOR,        // Hệ số chia tần số Baud              (SPI_BAUD[15:0])
+    output wire [15:0] DIVISOR         // Hệ số chia tần số Baud              (SPI_BAUD[15:0])
 );
 
     //--------------------------------------------------------------------------

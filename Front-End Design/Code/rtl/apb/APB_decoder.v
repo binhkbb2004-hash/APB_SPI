@@ -1,6 +1,9 @@
 //==============================================================================
 // File        : APB_decoder.v
+// Location    : Code/rtl/apb/
 // Project     : APB-SPI Hardware IP
+// Description : AMBA 3 APB Address Decoder and Control Logic
+//                 (Combinational logic, Zero Wait-State architecture)
 // Version     : 25/11/26
 //==============================================================================
 

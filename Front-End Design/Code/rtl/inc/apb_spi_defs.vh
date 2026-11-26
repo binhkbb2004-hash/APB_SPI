@@ -1,6 +1,8 @@
 //==============================================================================
 // File        : apb_spi_defs.vh
+// Location    : Code/rtl/inc/
 // Project     : APB-SPI Hardware IP
+// Description : Shared macros and constant definitions for APB-SPI IP Core
 // Version     : 25/11/26
 //==============================================================================
 
