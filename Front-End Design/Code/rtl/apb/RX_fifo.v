@@ -57,7 +57,7 @@ module RX_fifo (
     end
 
     //--------------------------------------------------------------------------
-    // 2. Cập nhật con trỏ ghi và con trỏ đọc (reset bất đồng bộ mức thấp)
+    // 2. Cập nhật con trỏ ghi và con trỏ đọc
     //    Khi đầy (rx_full = 1) mà rx_push và rx_pop cùng bằng 1: wr_en = 0
     //    (bỏ qua rx_data mới, register_bank bật RX_OVERRUN = 1), trong khi
     //    rd_en = 1 vẫn tăng rd_ptr cho phép MCU đọc 1 word (16 -> 15 phần tử)
