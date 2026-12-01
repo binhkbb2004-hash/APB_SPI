@@ -10,8 +10,8 @@
 //==============================================================================
 
 module input_conditioner (
-    // Xung nhịp và Reset
-    input  wire gated_clk,      // Xung nhịp 50 MHz từ clk_gating
+    // Clock và Reset
+    input  wire gated_clk,      // 50 MHz từ clk_gating
     input  wire rstn_sync,      // Reset bất đồng bộ mức thấp 
 
     // SPI physical pins

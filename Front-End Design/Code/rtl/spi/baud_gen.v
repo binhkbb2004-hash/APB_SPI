@@ -11,8 +11,8 @@
 `include "apb_spi_defs.vh"
 
 module baud_gen (
-    // Xung nhịp và Reset
-    input  wire                       gated_clk,      // Xung nhịp hoạt động 50 MHz từ clk_gating
+    // Clock và Reset
+    input  wire                       gated_clk,      // Clock 50 MHz từ clk_gating
     input  wire                       rstn_sync,      // Reset bất đồng bộ mức thấp
 
     // Tín hiệu cấu hình và điều khiển từ APB_Interface và spi_fsm
