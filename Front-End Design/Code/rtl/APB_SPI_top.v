@@ -11,8 +11,8 @@
 
 module APB_SPI_top (
     // Giao diện hệ thống (System Interface)
-    input  wire        PCLK,        // Xung nhịp hệ thống 50 MHz từ bus APB
-    input  wire        PRESETn,     // Reset bất đồng bộ tích cực mức thấp toàn hệ thống
+    input  wire        PCLK,        // Clock hệ thống 50 MHz từ bus APB
+    input  wire        PRESETn,     // Reset bất đồng bộ tích cực mức thấp
 
     // Giao diện AMBA 3 APB Bus (kết nối MCU)
     input  wire        PSEL,        // Tín hiệu chọn ngoại vi (Slave Select)
@@ -28,24 +28,24 @@ module APB_SPI_top (
     // Giao diện vật lý SPI Master
     output wire        SCLK_out,    // Xung nhịp giao tiếp SPI cấp cho ngoại vi Slave
     output wire [3:0]  CS_out,      // Bus chọn chip tích cực mức thấp (tối đa 4 Slave)
-    output wire        MOSI_out,    // Đường dữ liệu nối tiếp xuất (Master -> Slave)
+    output wire        MOSI_out,    // Đường dữ liệu nối tiếp gửi (Master -> Slave)
     input  wire        MISO_in,     // Đường dữ liệu nối tiếp nhận (Slave -> Master)
 
     // Giao diện vật lý SPI Slave
     input  wire        SCLK_in,     // Xung nhịp giao tiếp SPI từ Master ngoài
     input  wire        CS_in,       // Tín hiệu chọn chip tích cực mức thấp từ Master ngoài
     input  wire        MOSI_in,     // Đường dữ liệu nối tiếp nhận (Master -> Slave)
-    output wire        MISO_out     // Đường dữ liệu nối tiếp xuất (Slave -> Master)
+    output wire        MISO_out     // Đường dữ liệu nối tiếp gửi (Slave -> Master)
 );
 
     //--------------------------------------------------------------------------
-    // Dây kết nối nội bộ giữa các khối hạ tầng, APB_Interface và SPI_Core
+    // Dây nối nội bộ
     //--------------------------------------------------------------------------
-    wire                        w_rstn_sync;    // Tín hiệu reset đã đồng bộ hóa mức lên
-    wire                        w_clk_gate_en;  // Tín hiệu điều khiển cắt xung nhịp SPI_Core
-    wire                        w_gated_clk;    // Xung nhịp đã qua ICG cấp cho SPI_Core
+    wire                        w_rstn_sync;    
+    wire                        w_clk_gate_en;  
+    wire                        w_gated_clk;    
 
-    // Đường cấu hình tĩnh từ APB_Interface sang SPI_Core
+    // Đường cấu hình từ APB_Interface sang SPI_Core
     wire                        w_spi_en;
     wire                        w_cpol;
     wire                        w_cpha;
@@ -72,7 +72,7 @@ module APB_SPI_top (
     );
 
     //--------------------------------------------------------------------------
-    // 2. Khối cắt xung nhịp chống glitch (Integrated Clock Gating - ICG)
+    // 2. Khối Integrated Clock Gating - ICG
     //--------------------------------------------------------------------------
     clk_gating u_clk_gating (
         .PCLK        (PCLK),

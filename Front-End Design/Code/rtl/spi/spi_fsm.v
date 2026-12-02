@@ -15,7 +15,7 @@ module spi_fsm (
     input  wire                       rstn_sync,      // Reset bất đồng bộ mức thấp
 
     // Tín hiệu cấu hình và trạng thái từ APB_Interface
-    input  wire                       SPI_EN,         // Kích hoạt/Vô hiệu hóa lõi SPI (SPI_CTRL[0])
+    input  wire                       SPI_EN,         // Bật/tắt core SPI (SPI_CTRL[0])
     input  wire                       ROLE,           // Vai trò: 1 = Master, 0 = Slave (SPI_CTRL[3])
     input  wire                       CPOL,           // Cực tính xung nhịp SCLK khi rảnh (SPI_CTRL[4])
     input  wire                       CPHA,           // Pha lấy mẫu và dịch dữ liệu (SPI_CTRL[5])
@@ -42,7 +42,7 @@ module spi_fsm (
 );
 
     //--------------------------------------------------------------------------
-    // Dây kết nối nội bộ từ master_fsm và slave_fsm tới khối Output MUX
+    // Dây nối nội bộ
     //--------------------------------------------------------------------------
     wire w_m_busy;
     wire w_m_tx_pop;

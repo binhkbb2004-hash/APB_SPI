@@ -17,23 +17,23 @@ module slave_fsm (
     input  wire       rstn_sync,      // Reset bất đồng bộ mức thấp
 
     // Tín hiệu cấu hình và trạng thái từ APB_Interface
-    input  wire       SPI_EN,         // Kích hoạt/Vô hiệu hóa lõi SPI (SPI_CTRL[0])
+    input  wire       SPI_EN,         // Bật/tắt SPI (SPI_CTRL[0])
     input  wire       ROLE,           // Vai trò: 1 = Master, 0 = Slave (SPI_CTRL[3])
     input  wire       CPHA,           // Pha lấy mẫu và dịch dữ liệu (SPI_CTRL[5])
     input  wire       CPOL,           // Cực tính xung nhịp SCLK khi rảnh (SPI_CTRL[4])
-    input  wire [4:0] DATA_LEN,       // Độ dài khung N-1: 5'd0 (1-bit) .. 5'd31 (32-bit)
-    input  wire       tx_empty,       // Cờ báo TX_fifo rỗng (điều khiển nạp dự phòng tx_loaded)
+    input  wire [4:0] DATA_LEN,       // Độ dài khung N-1: 5'd0 (1-bit) -> 5'd31 (32-bit)
+    input  wire       tx_empty,       // Cờ báo TX_fifo rỗng
 
     // Tín hiệu từ slave_select và input_conditioner
     input  wire       slave_active,   // Cờ báo Slave đang được Master ngoài chọn (CS_in = 0)
-    input  wire       sclk_in_rise,   // Xung đơn chu kỳ sườn lên SCLK_in từ input_conditioner
-    input  wire       sclk_in_fall,   // Xung đơn chu kỳ sườn xuống SCLK_in từ input_conditioner
+    input  wire       sclk_in_rise,   // Xung báo sườn lên SCLK_in từ input_conditioner
+    input  wire       sclk_in_fall,   // Xung báo sườn xuống SCLK_in từ input_conditioner
 
     // Tín hiệu nội bộ gửi sang bộ MUX của spi_fsm
     output wire       s_busy,         // Cờ báo bận của miền Slave
     output wire       s_tx_pop,       // Xung xác nhận rút TX_fifo tại sườn s_lead đầu tiên
     output wire       s_rx_push,      // Xung đẩy dữ liệu nhận hoàn chỉnh vào RX_fifo
-    output wire       s_load_en,      // Xung nạp dự phòng shift_tx và xóa shift_rx đầu khung
+    output wire       s_load_en,      // Xung nạp shift_tx và xóa shift_rx đầu khung
     output wire       s_shift_en,     // Xung dịch trái shift_tx 1 bit
     output wire       s_sample_en     // Xung lấy mẫu bit nhận vào shift_rx
 );
@@ -42,16 +42,16 @@ module slave_fsm (
     // Thanh ghi trạng thái, bộ đếm bit và cờ nạp dự phòng TX
     //--------------------------------------------------------------------------
     reg  [1:0] s_state;         // Trạng thái hiện tại của slave_fsm
-    reg  [1:0] s_next_state;    // Trạng thái kế tiếp (mạch tổ hợp)
-    reg  [4:0] s_bit_cnt;       // Bộ đếm số bit đã hoàn thành trong khung (0..DATA_LEN)
+    reg  [1:0] s_next_state;    // Trạng thái kế tiếp
+    reg  [4:0] s_bit_cnt;       // Bộ đếm số bit đã hoàn thành trong khung
     reg        tx_loaded;       // Cờ đánh dấu shift_tx đang giữ từ hợp lệ chưa pop khỏi TX_fifo
 
     //--------------------------------------------------------------------------
     // Tín hiệu kích hoạt miền và chuẩn hóa sườn xung nhịp theo CPOL
     //--------------------------------------------------------------------------
-    wire s_en;                  // Cho phép miền Slave hoạt động (SPI_EN & ~ROLE)
-    wire s_lead;                // Sườn thứ nhất của SCLK_in (CPOL -> ~CPOL)
-    wire s_trail;               // Sườn thứ hai của SCLK_in  (~CPOL -> CPOL)
+    wire s_en;                  // Cho phép Slave hoạt động (SPI_EN & ~ROLE)
+    wire s_lead;                // Sườn thứ 1 của SCLK_in (CPOL -> ~CPOL)
+    wire s_trail;               // Sườn thứ 2 của SCLK_in  (~CPOL -> CPOL)
     wire s_frame_end;           // Đánh dấu sườn trail của bit cuối trong khung
 
     assign s_en        = SPI_EN && (!ROLE);
@@ -78,7 +78,7 @@ module slave_fsm (
 
         case (s_state)
             `S_IDLE: begin
-                // Nhảy thẳng S_TRANSFER ngay khi được Master ngoài chọn (nạp MSB tức thì)
+                // Nhảy thẳng S_TRANSFER ngay khi được Master ngoài chọn
                 if (s_en && slave_active) begin
                     s_next_state = `S_TRANSFER;
                 end else begin
@@ -90,7 +90,7 @@ module slave_fsm (
                 if (!s_en) begin
                     s_next_state = `S_IDLE;
                 end else if (s_frame_end) begin
-                    // Ưu tiên hoàn tất khung cuối ngay cả khi slave_active vừa về 0 (t_CSH = 0)
+                    // Ưu tiên hoàn tất khung cuối ngay cả khi slave_active vừa về 0
                     if (CPHA) begin
                         s_next_state = `S_DONE;
                     end else if (slave_active) begin
@@ -137,7 +137,7 @@ module slave_fsm (
     //--------------------------------------------------------------------------
     // 4. Cờ nạp dự phòng tx_loaded (chống rút mất dữ liệu TX_fifo ở cuối Burst)
     //    - Khi s_load_en = 1: chốt ~tx_empty (không rút TX_fifo ngay lúc nạp)
-    //    - Khi s_tx_pop = 1 (sườn s_lead #1) hoặc quay về S_IDLE: xóa về 0
+    //    - Khi s_tx_pop = 1: (sườn s_lead #1) hoặc quay về S_IDLE: xóa về 0
     //--------------------------------------------------------------------------
     always @(posedge gated_clk or negedge rstn_sync) begin
         if (!rstn_sync) begin
