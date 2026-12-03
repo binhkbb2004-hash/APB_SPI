@@ -4,7 +4,7 @@
 // Project     : APB-SPI Hardware IP
 // Description : Configuration registers (SPI_CTRL, SPI_BAUD), status register
 //                 (SPI_STATUS with RX_OVERRUN W1C error flag), and interrupt logic
-// Version     : 25/11/26
+// Version     : 02/12/26
 //==============================================================================
 
 `include "apb_spi_defs.vh"
@@ -56,6 +56,8 @@ module register_bank (
     reg        role_reg;
     reg [1:0]  cs_sel_reg;
     reg        spi_en_reg;
+
+    reg        spi_en_d1;
 
     // Cờ lỗi tràn bộ đệm nhận R/W1C của thanh ghi SPI_STATUS (Offset: 0x04)
     reg        rx_overrun_reg;
@@ -179,9 +181,21 @@ module register_bank (
     assign spi_irq      = spi_en_reg && (irq_tx_empty || irq_rx_ready || irq_rx_ovr);
 
     //--------------------------------------------------------------------------
-    // 6. Xuất các tín hiệu cấu hình tĩnh sang clk_gating và SPI_Core
+    // 6. Xử lý CLK_GATE_EN an toàn khi tắt
     //--------------------------------------------------------------------------
-    assign CLK_GATE_EN  = clk_gate_en_reg;
+    always @(posedge PCLK or negedge rstn_sync) begin
+        if (!rstn_sync) begin
+            spi_en_d1 <= 1'b0;
+        end else begin
+            spi_en_d1 <= spi_en_reg;
+        end
+    end
+
+    assign CLK_GATE_EN = clk_gate_en_reg || spi_en_reg || spi_en_d1;
+
+    //--------------------------------------------------------------------------
+    // 7. Xuất các tín hiệu cấu hình sang clk_gating và SPI_Core
+    //--------------------------------------------------------------------------
     assign DATA_LEN     = data_len_reg;
     assign DIVISOR      = divisor_reg;
     assign SPI_EN       = spi_en_reg;

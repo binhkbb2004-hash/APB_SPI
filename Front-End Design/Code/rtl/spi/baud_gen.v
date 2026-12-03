@@ -5,7 +5,7 @@
 // Description : SPI Master baud rate generator with minimum divisor clamping
 //               (eff_divisor >= 4), glitch-free registered SCLK_out, and
 //               look-ahead leading/trailing edge pulses for spi_fsm
-// Version     : 27/11/26
+// Version     : 02/12/26
 //==============================================================================
 
 `include "apb_spi_defs.vh"
@@ -57,7 +57,7 @@ module baud_gen (
     assign baud_active     = SPI_EN && baud_en;
     
     assign half_period_max = eff_divisor - CNT_ONE;
-    assign half_period_hit = (baud_cnt == half_period_max);
+    assign half_period_hit = (baud_cnt >= half_period_max);
 
     always @(posedge gated_clk or negedge rstn_sync) begin
         if (!rstn_sync) begin
