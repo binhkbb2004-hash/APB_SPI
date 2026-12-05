@@ -1,0 +1,55 @@
+Code/
+├── rtl/                                # Thư mục chứa 16 module RTL và file header apb_spi_defs.vh
+│   ├── apb/							 # 4 sub-module và file top của khối APB_Interface
+│   │   ├── APB_Interface.v			 # File top APB_Interface
+│   │   ├── APB_decoder.v			 	 # Module giải mã giao dịch APB từ APB Master
+│   │   ├── register_bank.v			 # Module xử lý tập thanh ghi cấu hình, trạng thái và tín hiệu yêu cầu ngắt
+│   │   ├── RX_fifo.v					 # Bộ đệm hàng đợi dữ liệu nhận
+│   │   └── TX_fifo.v					 # Bộ đệm hàng đợi dữ liệu truyền
+│   ├── common/						 
+│   │   ├── clk_gating.v 				 # Mạch xử lý tắt bật clock ICG cho module SPI_Core
+│   │   └── reset_sync.v				 # Mạch đồng bộ reset (Asynchronous Assertion, Synchronous De-assertion)
+│   ├── inc/
+│   │   └── apb_spi_defs.vh			 # File header chứa hằng số và macro cho cả hệ thống
+│   ├── spi/							 # 5 sub-module và file top của khối SPI_Core
+│   │   ├── SPI_Core.v 				 # File top SPI_Core
+│   │   ├── baud_gen.v 				 # Module chia tần số hoạt động ở chế độ SPI Master 
+│   │   ├── input_conditioner.v		 # Module xử lý tín hiệu đầu vào
+│   │   ├── slave_select.v				 # Module quản lý toàn bộ tín hiệu chọn chip cho SPI Master và SPI Slave 
+│   │   ├── shift_reg.v				 # Module thanh ghi dịch truyền/nhận cho SPI Master và SPI Slave
+│   │   ├── spi_fsm.v					 # Module máy trạng thái trung tâm cho SPI Master và SPI Slave		 
+│   │   ├── master_fsm.v				 # Sub-module của spi_fsm, xử lý trạng thái cho SPI Master
+│   │   └── slave_fsm.v 				 # Sub-module của spi_fsm, xử lý trạng thái cho SPI Slave
+│   └── tb_top.sv						 # File RTL top của cả hệ thống
+├── tb/									 # Thư mục chứa môi trường kiểm thử của hệ thống
+│   ├── sanity/						 # 3 sanity testbench
+│   │   ├── tb_APB_Interface.sv		 # Sanity test cho module APB_Interface
+│   │   ├── tb_SPI_Core.sv				 # Sanity test cho module SPI_Core
+│   │   └── tb_APB_SPI_top.sv			 # Sanity test cho toàn hệ thống
+│   ├── env/							 # Hạ tầng dùng chung & 3 BFM (SystemVerilog interface)
+│   │   ├── tb_defs.svh				 # Hằng số TB, hàm build_ctrl, task check/log PASS-FAIL
+│   │   ├── apb_master_bfm.sv			 # BFM lái AMBA 3 APB (single, back-to-back, PADDR[31:8])
+│   │   ├── spi_ext_slave_bfm.sv		 # BFM giả lập Slave ngoài (4 Mode, 1-32 bit, Burst, queue TX/RX)
+│   │   └── spi_ext_master_bfm.sv		 # BFM giả lập Master ngoài (4 Mode, 1-32 bit, bơm glitch 1-2 cyc, t_CSH=0, abort)
+│   ├── sva/							 # Khối kiểm tra SystemVerilog Assertions (bind vào APB_SPI_top)
+│   │   └── apb_spi_sva.sv				 # 18 SVA checkers khớp 1-1 với sheet SVA_Checkers
+│   ├── cov/							 # Khối thu thập độ phủ chức năng
+│   │   └── apb_spi_cov.sv				 # 9 covergroups/coverpoints khớp 1-1 với sheet Functional_Coverage
+│   ├── tests/							 # 6 file kịch bản kiểm thử theo 6 Big Item của Vplan
+│   │   ├── tc_bi01_reset_clk.sv		 # BI01: Reset & Clock Gating
+│   │   ├── tc_bi02_apb_reg.sv			 # BI02: AMBA 3 APB & Register Bank
+│   │   ├── tc_bi03_fifo_irq.sv		 # BI03: TX/RX FIFO & Interrupt (IRQ)
+│   │   ├── tc_bi04_spi_master.sv		 # BI04: SPI Master Operation
+│   │   ├── tc_bi05_spi_slave.sv		 # BI05: SPI Slave & Input Conditioning
+│   │   └── tc_bi06_sys_stress.sv		 # BI06: System Integration & Coverage Closure
+│   └── tb_top.sv						 # File top duy nhất: DUT + 3 BFM + SVA + COV + bộ gọi +TEST=...
+└── sim/								 # Thư mục chứa các file hỗ trợ biên dịch và mô phỏng, kết quả mô phỏng
+    ├── filelist/
+    │   ├── rtl_filelist.f              # Danh sách biên dịch 16 module RTL + apb_spi_defs.vh
+    │   └── tb_filelist.f               # Danh sách biên dịch env/, sva/, cov/, tb_top.sv
+    ├── scripts/
+    │   ├── sanity_run.do               # Chạy sanity_test
+    │   ├── run_single.do               # Chạy 1 Big Item
+    │   └── run_all.do                  # Chạy hồi quy BI01 -> BI06, xuất .ucdb, merge & báo cáo HTML
+    ├── cov/							 # Chứa báo cáo về functional coverage và code coverage
+    └── logs/							 # Chứa log PASS/FAIL của mô phỏng
