@@ -1,5 +1,5 @@
 Code/
-├── rtl/                                # Thư mục chứa 16 module RTL và file header apb_spi_defs.vh
+├── rtl/                                # Thư mục chứa các file RTL và file header apb_spi_defs.vh
 │   ├── apb/							 # 4 sub-module và file top của khối APB_Interface
 │   │   ├── APB_Interface.v			 # File top APB_Interface
 │   │   ├── APB_decoder.v			 	 # Module giải mã giao dịch APB từ APB Master
