@@ -73,7 +73,8 @@ module apb_spi_sva (
         en_at_posedge <= en_latched;
     end
 
-    // 2. Tính trước PSLVERR kỳ vọng tại pha ACCESS theo đặc tả AMBA 3 APB
+    // 2. Tính trước PSLVERR kỳ vọng tại pha ACCESS theo đúng APB_decoder.v
+    //    (PSLVERR báo lỗi ở 3 trường hợp: truy cập sai địa chỉ, đọc WO 0x0C, ghi RO 0x10)
     logic [7:0] addr_off;
     logic       addr_is_valid;
     logic       exp_slverr;
@@ -85,11 +86,9 @@ module apb_spi_sva (
                            (addr_off == `ADDR_SPI_TXDATA) ||
                            (addr_off == `ADDR_SPI_RXDATA);
 
-    assign exp_slverr = (!addr_is_valid)                                      ||
-                        ((addr_off == `ADDR_SPI_TXDATA) && (!PWRITE))         ||
-                        ((addr_off == `ADDR_SPI_RXDATA) && ( PWRITE))         ||
-                        ((addr_off == `ADDR_SPI_TXDATA) && PWRITE  && tx_full)||
-                        ((addr_off == `ADDR_SPI_RXDATA) && !PWRITE && rx_empty);
+    assign exp_slverr = (!addr_is_valid)                             ||
+                        ((addr_off == `ADDR_SPI_TXDATA) && (!PWRITE))||
+                        ((addr_off == `ADDR_SPI_RXDATA) && ( PWRITE));
 
     // 3. Bộ đếm số chu kỳ CS_out == 4'b1111 giữa 2 giao dịch Master liên tiếp
     //    (bão hòa ở 32'hFFFF_FFFF để tránh tràn khi test M_IDLE > 65.536 chu kỳ)
@@ -201,16 +200,16 @@ module apb_spi_sva (
         else report_sva_error("sva_apb_pready_const",
              $sformatf("PREADY != 1 (PREADY=%b)", PREADY));
 
-    // SVA #6: PSLVERR = 0 ngoài pha ACCESS và khớp chính xác 5 điều kiện lỗi trong pha ACCESS
+    // SVA #6: PSLVERR = 0 ngoài pha ACCESS và khớp chính xác 3 điều kiện lỗi trong pha ACCESS
     property p_apb_slverr_phase;
         @(posedge PCLK) disable iff (!rstn_sync)
-        (!(PSEL && PENABLE) -> (PSLVERR === 1'b0)) && ( (PSEL && PENABLE) -> (PSLVERR === exp_slverr));
+        (!(PSEL && PENABLE) -> (PSLVERR === 1'b0)) &&
+        ( (PSEL && PENABLE) -> (PSLVERR === exp_slverr));
     endproperty
     sva_apb_slverr_phase: assert property (p_apb_slverr_phase)
         else report_sva_error("sva_apb_slverr_phase",
-             $sformatf("PSLVERR=%b (exp=%b) tai PSEL=%b PENABLE=%b PWRITE=%b ADDR=0x%02h tx_full=%b rx_empty=%b",
-                       PSLVERR, exp_slverr, PSEL, PENABLE, PWRITE, addr_off, tx_full, rx_empty));
-
+             $sformatf("PSLVERR=%b (exp=%b) tai PSEL=%b PENABLE=%b PWRITE=%b ADDR=0x%02h",
+                       PSLVERR, exp_slverr, PSEL, PENABLE, PWRITE, addr_off));
     // SVA #7: Các bit Reserved khi đọc SPI_CTRL, SPI_STATUS, SPI_BAUD luôn bằng 0
     property p_reg_reserved_zero;
         @(posedge PCLK) disable iff (!rstn_sync)

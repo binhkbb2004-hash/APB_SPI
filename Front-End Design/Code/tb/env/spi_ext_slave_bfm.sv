@@ -9,6 +9,7 @@
 // Version     : 04/12/26
 //==============================================================================
 
+`timescale 1ns/1ps
 `include "apb_spi_defs.vh"
 
 interface spi_ext_slave_bfm (

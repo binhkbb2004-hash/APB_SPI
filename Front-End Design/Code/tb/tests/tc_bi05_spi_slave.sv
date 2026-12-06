@@ -1,0 +1,1 @@
+task automatic run_bi05(); endtask

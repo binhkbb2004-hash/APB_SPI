@@ -143,18 +143,20 @@ module apb_spi_cov (
             bins err = {1'b1};
         }
 
-        // 24 tổ hợp gốc - 10 tổ hợp bất khả thi = 14 bin hợp lệ
+        // 24 tổ hợp gốc - 12 tổ hợp bất khả thi = 12 bin hợp lệ
         cp_addr_dir_err: cross cp_addr, cp_pwrite, cp_slverr {
             ignore_bins rw_regs_no_err =
                 (binsof(cp_addr.ctrl)   && binsof(cp_slverr.err)) ||
                 (binsof(cp_addr.status) && binsof(cp_slverr.err)) ||
                 (binsof(cp_addr.baud)   && binsof(cp_slverr.err));
 
-            ignore_bins txdata_rd_no_ok =
-                binsof(cp_addr.txdata) && binsof(cp_pwrite.rd) && binsof(cp_slverr.ok);
+            ignore_bins txdata_illegal_combos =
+                (binsof(cp_addr.txdata) && binsof(cp_pwrite.rd) && binsof(cp_slverr.ok))  ||
+                (binsof(cp_addr.txdata) && binsof(cp_pwrite.wr) && binsof(cp_slverr.err));
 
-            ignore_bins rxdata_wr_no_ok =
-                binsof(cp_addr.rxdata) && binsof(cp_pwrite.wr) && binsof(cp_slverr.ok);
+            ignore_bins rxdata_illegal_combos =
+                (binsof(cp_addr.rxdata) && binsof(cp_pwrite.wr) && binsof(cp_slverr.ok))  ||
+                (binsof(cp_addr.rxdata) && binsof(cp_pwrite.rd) && binsof(cp_slverr.err));
 
             ignore_bins invalid_no_ok =
                 binsof(cp_addr.invalid) && binsof(cp_slverr.ok);

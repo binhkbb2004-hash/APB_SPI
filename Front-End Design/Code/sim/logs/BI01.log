@@ -1,0 +1,268 @@
+# ======================================================================
+#   RUN SINGLE BIG ITEM : BI01
+#   LOG FILE            : Code/sim/logs/BI01.log
+# ======================================================================
+# QuestaSim-64 vmap 2024.1 Lib Mapping Utility 2024.02 Feb  1 2024
+# vmap work work 
+# Copying C:/questasim64_2024.1/win64/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 15:42:08 on Dec 06,2026
+# vlog -reportprogress 300 -timescale 1ns/1ps "+cover=bcesf" -F filelist/rtl_filelist.f 
+# -- Compiling module reset_sync
+# -- Compiling module clk_gating
+# -- Compiling module APB_decoder
+# -- Compiling module register_bank
+# -- Compiling module TX_fifo
+# -- Compiling module RX_fifo
+# -- Compiling module APB_Interface
+# -- Compiling module input_conditioner
+# -- Compiling module baud_gen
+# -- Compiling module slave_select
+# -- Compiling module shift_reg
+# -- Compiling module master_fsm
+# -- Compiling module slave_fsm
+# -- Compiling module spi_fsm
+# -- Compiling module SPI_Core
+# -- Compiling module APB_SPI_top
+# 
+# Top level modules:
+# 	APB_SPI_top
+# End time: 15:42:08 on Dec 06,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 15:42:08 on Dec 06,2026
+# vlog -reportprogress 300 -timescale 1ns/1ps -F filelist/tb_filelist.f 
+# -- Compiling package tb_pkg
+# -- Compiling interface apb_master_bfm
+# -- Importing package tb_pkg
+# -- Compiling interface spi_ext_slave_bfm
+# -- Compiling interface spi_ext_master_bfm
+# -- Compiling module apb_spi_sva
+# -- Compiling module apb_spi_cov
+# -- Compiling module tb_top
+# 
+# Top level modules:
+# 	tb_top
+# End time: 15:42:08 on Dec 06,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -coverage -voptargs=""+acc"" "+TEST=BI01" "+VERBOSE=1" "+GUI" work.tb_top 
+# Start time: 15:42:08 on Dec 06,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
+# Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+# Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+# ** Note: (vopt-143) Recognized 1 FSM in module "master_fsm(fast)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "slave_fsm(fast)".
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading sv_std.std
+# Loading work.tb_pkg(fast)
+# Loading work.tb_top(fast)
+# Loading work.apb_master_bfm(fast__1)
+# Loading work.spi_ext_slave_bfm(fast__1)
+# Loading work.spi_ext_master_bfm(fast__1)
+# Loading work.APB_SPI_top(fast)
+# Loading work.reset_sync(fast)
+# Loading work.clk_gating(fast)
+# Loading work.APB_Interface(fast)
+# Loading work.APB_decoder(fast)
+# Loading work.register_bank(fast)
+# Loading work.TX_fifo(fast)
+# Loading work.RX_fifo(fast)
+# Loading work.SPI_Core(fast)
+# Loading work.input_conditioner(fast)
+# Loading work.baud_gen(fast)
+# Loading work.slave_select(fast)
+# Loading work.shift_reg(fast)
+# Loading work.spi_fsm(fast)
+# Loading work.master_fsm(fast)
+# Loading work.slave_fsm(fast)
+# Loading work.apb_spi_sva(fast)
+# Loading work.apb_spi_cov(fast)
+# 
+# ======================================================================
+#   BAT DAU SYSTEM-LEVEL VERIFICATION — TEST = BI01
+# ======================================================================
+# 
+# ======================================================================
+#   BI01: RESET & CLOCK GATING
+# ======================================================================
+# 
+# --- BI01-1.1: Power-on Reset & Default Values (t=0 ns) ---
+# [PASS] POR_ASSERT [rstn_sync=0] | actual = 0
+# [PASS] POR_ASSERT [CS_out=4'b1111] | actual = 4'b1111
+# [PASS] POR_ASSERT [SCLK_out=0] | actual = 0
+# [PASS] POR_ASSERT [MOSI_out=0] | actual = 0
+# [PASS] POR_ASSERT [MISO_out=0] | actual = 0
+# [PASS] POR_ASSERT [spi_irq=0] | actual = 0
+# [PASS] POR_ASSERT [SPI_BUSY=0] | actual = 0
+# [PASS] POR_ASSERT [tx_empty=1] | actual = 1
+# [PASS] POR_ASSERT [rx_empty=1] | actual = 1
+# [PASS] POR_ASSERT [rx_overrun=0] | actual = 0
+# [PASS] POR_REL_ASYNC [rstn_sync=0 ngay sau nha] | actual = 0
+# [PASS] POR_REL_CYC1 [rstn_sync=0] | actual = 0
+# [PASS] POR_REL_CYC2 [rstn_sync=1] | actual = 1
+# [PASS] POR_DEF_SPI_CTRL [PSLVERR] | actual = 0
+# [PASS] POR_DEF_SPI_CTRL [PRDATA] | actual = 0x00001e48
+# [PASS] POR_DEF_SPI_STATUS [PSLVERR] | actual = 0
+# [PASS] POR_DEF_SPI_STATUS [PRDATA] | actual = 0x00000005
+# [PASS] POR_DEF_SPI_BAUD [PSLVERR] | actual = 0
+# [PASS] POR_DEF_SPI_BAUD [PRDATA] | actual = 0x00000004
+# [PASS] POR_DEF_CS_out | actual = 4'b1111
+# [PASS] POR_DEF_SCLK_out | actual = 0
+# [PASS] POR_DEF_MOSI_out | actual = 0
+# [PASS] POR_DEF_MISO_out | actual = 0
+# [PASS] POR_DEF_spi_irq | actual = 0
+# [PASS] POR_PRE_CLOSE_BAUD [PSLVERR] | actual = 0
+# [PASS] POR_PRE_CLOSE_BAUD [PRDATA] | actual = 0x0000002a
+# [PASS] POR_CLOSE_PRE_EDGE [rstn_sync=0] | actual = 0
+# [PASS] POR_CLOSE_CYC1 [rstn_sync=0] | actual = 0
+# [PASS] POR_CLOSE_CYC2 [rstn_sync=1] | actual = 1
+# [PASS] POR_CLOSE_RESTORE_BAUD [PSLVERR] | actual = 0
+# [PASS] POR_CLOSE_RESTORE_BAUD [PRDATA] | actual = 0x00000004
+# [PASS] POR_PRE_SHORT_BAUD [PSLVERR] | actual = 0
+# [PASS] POR_PRE_SHORT_BAUD [PRDATA] | actual = 0x00000033
+# [PASS] POR_SHORT_ASYNC_ASSERT [rstn_sync=0 tuc thi] | actual = 0
+# [PASS] POR_SHORT_CYC1 [rstn_sync=0] | actual = 0
+# [PASS] POR_SHORT_CYC2 [rstn_sync=1] | actual = 1
+# [PASS] POR_SHORT_RESTORE_BAUD [PSLVERR] | actual = 0
+# [PASS] POR_SHORT_RESTORE_BAUD [PRDATA] | actual = 0x00000004
+# 
+# --- BI01-1.2: On-the-Fly Reset During Master, Slave & APB Activity (t=791000 ns) ---
+# [PASS] MID_MST_PRE [spi_irq=1] | actual = 1
+# [PASS] MID_MST_PRE [CS_out=1110] | actual = 4'b1110
+# [PASS] MID_MST_ASSERT [rstn_sync=0] | actual = 0
+# [PASS] MID_MST_ASSERT [CS_out=4'b1111] | actual = 4'b1111
+# [PASS] MID_MST_ASSERT [SCLK_out=0] | actual = 0
+# [PASS] MID_MST_ASSERT [MOSI_out=0] | actual = 0
+# [PASS] MID_MST_ASSERT [MISO_out=0] | actual = 0
+# [PASS] MID_MST_ASSERT [spi_irq=0] | actual = 0
+# [PASS] MID_MST_ASSERT [SPI_BUSY=0] | actual = 0
+# [PASS] MID_MST_ASSERT [tx_empty=1] | actual = 1
+# [PASS] MID_MST_ASSERT [rx_empty=1] | actual = 1
+# [PASS] MID_MST_ASSERT [rx_overrun=0] | actual = 0
+# [PASS] MID_MST_ASSERT [m_state=M_IDLE]
+# [PASS] MID_MST_REL_CYC2 [rstn_sync=1] | actual = 1
+# [PASS] MID_MST_RECOVERY_RX [PSLVERR] | actual = 0
+# [PASS] MID_MST_RECOVERY_RX [PRDATA] | actual = 0x00005a5a
+# [PASS] MID_MST_RECOVERY_SLV | actual = 0x0000a5a5
+# [PASS] MID_SLV_ASSERT [rstn_sync=0] | actual = 0
+# [PASS] MID_SLV_ASSERT [CS_out=4'b1111] | actual = 4'b1111
+# [PASS] MID_SLV_ASSERT [SCLK_out=0] | actual = 0
+# [PASS] MID_SLV_ASSERT [MOSI_out=0] | actual = 0
+# [PASS] MID_SLV_ASSERT [MISO_out=0] | actual = 0
+# [PASS] MID_SLV_ASSERT [spi_irq=0] | actual = 0
+# [PASS] MID_SLV_ASSERT [SPI_BUSY=0] | actual = 0
+# [PASS] MID_SLV_ASSERT [tx_empty=1] | actual = 1
+# [PASS] MID_SLV_ASSERT [rx_empty=1] | actual = 1
+# [PASS] MID_SLV_ASSERT [rx_overrun=0] | actual = 0
+# [PASS] MID_SLV_ASSERT [s_state=S_IDLE]
+# [PASS] MID_SLV_REL_CYC2 [rstn_sync=1] | actual = 1
+# [PASS] MID_SLV_RECOVERY_MISO | actual = 0x00001234
+# [PASS] MID_SLV_RECOVERY_RX [PSLVERR] | actual = 0
+# [PASS] MID_SLV_RECOVERY_RX [PRDATA] | actual = 0x00005678
+# [PASS] MID_APB_PRE [RX_OVERRUN=1] | actual = 1
+# [PASS] MID_APB_PRE [spi_irq=1] | actual = 1
+# [PASS] MID_APB_ASSERT [rstn_sync=0] | actual = 0
+# [PASS] MID_APB_ASSERT [CS_out=4'b1111] | actual = 4'b1111
+# [PASS] MID_APB_ASSERT [SCLK_out=0] | actual = 0
+# [PASS] MID_APB_ASSERT [MOSI_out=0] | actual = 0
+# [PASS] MID_APB_ASSERT [MISO_out=0] | actual = 0
+# [PASS] MID_APB_ASSERT [spi_irq=0] | actual = 0
+# [PASS] MID_APB_ASSERT [SPI_BUSY=0] | actual = 0
+# [PASS] MID_APB_ASSERT [tx_empty=1] | actual = 1
+# [PASS] MID_APB_ASSERT [rx_empty=1] | actual = 1
+# [PASS] MID_APB_ASSERT [rx_overrun=0] | actual = 0
+# [PASS] MID_APB_REL_CYC2 [rstn_sync=1] | actual = 1
+# [PASS] MID_APB_RESTORE_STATUS [PSLVERR] | actual = 0
+# [PASS] MID_APB_RESTORE_STATUS [PRDATA] | actual = 0x00000005
+# [PASS] MID_APB_RESTORE_BAUD [PSLVERR] | actual = 0
+# [PASS] MID_APB_RESTORE_BAUD [PRDATA] | actual = 0x00000004
+# [PASS] MID_APB_RECOVERY_WR_RD [PSLVERR] | actual = 0
+# [PASS] MID_APB_RECOVERY_WR_RD [PRDATA] | actual = 0x00000010
+# 
+# --- BI01-2.1: Manual Clock Gate Enable/Disable (Idle Mode) (t=25511000 ns) ---
+# [PASS] ICG_MANUAL_OFF [gated_clk frozen at 0] | actual = 0
+# [PASS] ICG_MANUAL_OFF [SPI_CTRL.CLK_GATE_EN=0] | actual = 0
+# [PASS] ICG_MANUAL_ON [gated_clk high when PCLK=1] | actual = 1
+# [PASS] ICG_MANUAL_ON [gated_clk low  when PCLK=0] | actual = 0
+# [PASS] ICG_REENABLE_RX [PSLVERR] | actual = 0
+# [PASS] ICG_REENABLE_RX [PRDATA] | actual = 0x0000abcd
+# [PASS] ICG_REENABLE_SLV | actual = 0x00001234
+# [PASS] ICG_B2B_TOGGLE [so xung gated_clk=6/12] | actual = 6
+# [PASS] ICG_B2B_FINAL [CLK_GATE_EN=1] | actual = 1
+# [PASS] ICG_B2B_FINAL [CS_out=1111] | actual = 4'b1111
+# [PASS] ICG_B2B_FINAL [SPI_BUSY=0] | actual = 0
+# 
+# --- BI01-2.2: Hardware Override Protection (CLK_GATE_EN=0 while SPI_EN=1) (t=29191000 ns) ---
+# [PASS] ICG_OVR_PRE [w_clk_gate_en=1] | actual = 1
+# [PASS] ICG_OVR_PRE [SPI_CTRL.CLK_GATE_EN=0] | actual = 0
+# [PASS] ICG_OVR_PRE [SPI_CTRL.SPI_EN=1] | actual = 1
+# [PASS] ICG_OVR_PRE_RX [PSLVERR] | actual = 0
+# [PASS] ICG_OVR_PRE_RX [PRDATA] | actual = 0x00005aa5
+# [PASS] ICG_OVR_PRE_SLV | actual = 0x0000a55a
+# [PASS] ICG_OVR_MID [w_clk_gate_en=1] | actual = 1
+# [PASS] ICG_OVR_MID_RX [PSLVERR] | actual = 0
+# [PASS] ICG_OVR_MID_RX [PRDATA] | actual = 0x0000beef
+# [PASS] ICG_OVR_MID_SLV | actual = 0x0000dead
+# 
+# --- BI01-2.3: Safe Shutdown (spi_en_d1) & Wake-up (Master + Slave) (t=34931000 ns) ---
+# [PASS] SD_MST_PRE [CS_out=1110] | actual = 4'b1110
+# [PASS] SD_MST_PRE [SPI_BUSY=1] | actual = 1
+# [PASS] SD_MST_T0 [SPI_EN=0] | actual = 0
+# [PASS] SD_MST_T0 [spi_en_d1=1] | actual = 1
+# [PASS] SD_MST_T0 [CLK_GATE_EN=1] | actual = 1
+# [PASS] SD_MST_T1 [CS_out=1111] | actual = 4'b1111
+# [PASS] SD_MST_T1 [SCLK_out=CPOL1] | actual = 1
+# [PASS] SD_MST_T1 [SPI_BUSY=0] | actual = 0
+# [PASS] SD_MST_T1 [MOSI_out=0] | actual = 0
+# [PASS] SD_MST_T1 [spi_en_d1=0] | actual = 0
+# [PASS] SD_MST_T1 [CLK_GATE_EN=0] | actual = 0
+# [PASS] SD_MST_OFF [gated_clk frozen at 0] | actual = 0
+# [PASS] WAKE_GATE0_MST_RX [PSLVERR] | actual = 0
+# [PASS] WAKE_GATE0_MST_RX [PRDATA] | actual = 0x00001357
+# [PASS] WAKE_GATE0_MST_SLV | actual = 0x00002468
+# [PASS] SD_MST2_T1 [CS_out=1111] | actual = 4'b1111
+# [PASS] SD_MST2_OFF [gated_clk frozen at 0] | actual = 0
+# [PASS] WAKE_GATE1_MST_RX [PSLVERR] | actual = 0
+# [PASS] WAKE_GATE1_MST_RX [PRDATA] | actual = 0x00009bdf
+# [PASS] WAKE_GATE1_MST_SLV | actual = 0x00008ace
+# [PASS] SD_SLV_T0 [spi_en_d1=1] | actual = 1
+# [PASS] SD_SLV_T0 [CLK_GATE_EN=1] | actual = 1
+# [PASS] SD_SLV_T1 [SPI_BUSY=0] | actual = 0
+# [PASS] SD_SLV_T1 [MISO_out=0] | actual = 0
+# [PASS] SD_SLV_T1 [s_state=S_IDLE]
+# [PASS] SD_SLV_T1 [CLK_GATE_EN=0] | actual = 0
+# [PASS] SD_SLV_OFF [gated_clk frozen at 0] | actual = 0
+# [PASS] WAKE_GATE0_SLV_MISO | actual = 0x00007788
+# [PASS] WAKE_GATE0_SLV_RX [PSLVERR] | actual = 0
+# [PASS] WAKE_GATE0_SLV_RX [PRDATA] | actual = 0x00003344
+# [PASS] SD_SLV2_OFF [gated_clk frozen at 0] | actual = 0
+# [PASS] WAKE_GATE1_SLV_MISO | actual = 0x000099aa
+# [PASS] WAKE_GATE1_SLV_RX [PSLVERR] | actual = 0
+# [PASS] WAKE_GATE1_SLV_RX [PRDATA] | actual = 0x00005566
+# ----------------------------------------------------------------------
+#   FUNCTIONAL COVERAGE SUMMARY (INSTANCE):
+#     cg_reset_icg  : 100.00 %
+#     cg_apb_bus    :  72.92 %
+#     cg_fifo_irq   :  56.25 %
+#     cg_spi_cfg    :  55.56 %
+#     cg_spi_master :  25.00 %
+#     cg_spi_slave  :   0.00 %
+#     cg_system     :   0.00 %
+# ----------------------------------------------------------------------
+# 
+# ======================================================================
+#   KET QUA KIEM THU HE THONG : BI01
+#     TONG SO PASS            : 144
+#     TONG SO FAIL (DIRECTED) : 0
+#     TONG SO FAIL (SVA)      : 0
+#     TRANG THAI              : >>> ALL TESTS PASSED <<<
+# ======================================================================
+# 
+# ** Note: $stop    : D:/APB_SPI/Front-End Design/Code/sim/filelist/../../tb/tb_top.sv(337)
+#    Time: 66770 ns  Iteration: 1  Instance: /tb_top
+# Break in Module tb_top at D:/APB_SPI/Front-End Design/Code/sim/filelist/../../tb/tb_top.sv line 337
+# 0 ps
+# 70108500 ps
+# Da luu log tai: Code/sim/logs/BI01.log

@@ -8,6 +8,7 @@
 // Version     : 04/12/26
 //==============================================================================
 
+`timescale 1ns/1ps
 `include "apb_spi_defs.vh"
 
 interface apb_master_bfm (

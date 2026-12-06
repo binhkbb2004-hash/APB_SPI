@@ -4,12 +4,13 @@
 // Project     : APB-SPI Hardware IP
 // Description : External SPI Master Bus Functional Model (SystemVerilog interface)
 //               supporting all 4 SPI modes (CPOL/CPHA), 1-32 bit frames,
-//               continuous Burst transfers, zero hold time (t_CSH = 0),
-//               1/2-cycle glitch injection (CS_in, SCLK_in, MOSI_in),
-//               empty CS pulse, and premature CS_in de-assertion abort
-// Version     : 05/12/26
+//               continuous Burst transfers, zero hold time (t_CSH = 0) with
+//               MOSI_in hold-time compliance, 1/2-cycle glitch injection
+//               (CS_in, SCLK_in, MOSI_in), empty CS pulse, and early CS abort
+// Version     : 06/12/26
 //==============================================================================
 
+`timescale 1ns/1ps
 `include "apb_spi_defs.vh"
 
 interface spi_ext_master_bfm (
@@ -139,8 +140,9 @@ interface spi_ext_master_bfm (
 
     //--------------------------------------------------------------------------
     // 5. Task truyền 1 khung 1 -> 32 bit (dùng chung cho Single, Burst & t_CSH = 0)
-    //    - release_cs_on_trail = 1: nhả CS_in = 1 đồng thời ngay tại sườn s_trail
-    //      cuối cùng của khung -> tạo chính xác điều kiện t_CSH = 0
+    //    - release_cs_on_trail = 1: chỉ nhả CS_in = 1 ngay tại sườn s_trail cuối
+    //      cùng của khung (t_CSH = 0); giữ nguyên MOSI_in để đảm bảo hold-time
+    //      tối thiểu 20 ns quanh sườn lấy mẫu CPHA = 1
     //--------------------------------------------------------------------------
     task automatic xfer_word_raw (
         input  logic [31:0] tx_word,
@@ -166,8 +168,7 @@ interface spi_ext_master_bfm (
                 wait_pclk(cfg_half_period);
                 SCLK_in   = cfg_cpol;           // Trailing Edge (Slave dịch bit kế / kết thúc khung)
                 if (release_cs_on_trail && is_last_bit) begin
-                    CS_in   = 1'b1;             // Nhả CS_in đồng thời tại s_trail cuối (t_CSH = 0)
-                    MOSI_in = 1'b0;
+                    CS_in = 1'b1;               // Nhả CS_in tại s_trail cuối (t_CSH = 0)
                 end
             end
         end else begin
@@ -181,8 +182,7 @@ interface spi_ext_master_bfm (
                 rx_acc[b] = MISO_out;
                 SCLK_in   = cfg_cpol;           // Trailing Edge (Slave lấy mẫu MOSI_in)
                 if (release_cs_on_trail && is_last_bit) begin
-                    CS_in   = 1'b1;             // Nhả CS_in đồng thời tại s_trail cuối (t_CSH = 0)
-                    MOSI_in = 1'b0;
+                    CS_in = 1'b1;               // Nhả CS_in tại s_trail cuối (t_CSH = 0), giữ MOSI_in
                 end else begin
                     wait_pclk(cfg_half_period);
                 end
@@ -216,7 +216,10 @@ interface spi_ext_master_bfm (
         xfer_word_raw(tx_word, rx_word, t_csh_zero);
 
         if (t_csh_zero) begin
-            wait_pclk(cfg_flush_cycles);
+            // Giữ MOSI_in ổn định 2 chu kỳ PCLK (40 ns >= 20 ns spec) sau sườn s_trail cuối
+            wait_pclk(2);
+            MOSI_in = 1'b0;
+            wait_pclk((cfg_flush_cycles > 2) ? (cfg_flush_cycles - 2) : 6);
         end else begin
             wait_pclk(cfg_hold_cycles);
             CS_in   = 1'b1;
@@ -257,7 +260,10 @@ interface spi_ext_master_bfm (
         end
 
         if (t_csh_zero) begin
-            wait_pclk(cfg_flush_cycles);
+            // Giữ MOSI_in ổn định 2 chu kỳ PCLK (40 ns >= 20 ns spec) sau sườn s_trail cuối
+            wait_pclk(2);
+            MOSI_in = 1'b0;
+            wait_pclk((cfg_flush_cycles > 2) ? (cfg_flush_cycles - 2) : 6);
         end else begin
             wait_pclk(cfg_hold_cycles);
             CS_in   = 1'b1;
@@ -316,7 +322,7 @@ interface spi_ext_master_bfm (
     endtask
 
     // (d) Truyền 1 khung có chủ động bơm nhiễu 1-2 chu kỳ trên MOSI_in ngay giữa bit
-    //     (kiểm chứng bộ lọc 3/4 triệt tiêu glitch cả mức 0->1->0 và 1->0->1 trong khung)
+    //     (pre_w = 5 đảm bảo bộ lọc 3/4 chốt ổn định bit mới trước khi gặp xung glitch)
     task automatic xfer_single_with_mosi_glitch (
         input  logic [31:0] tx_word,
         output logic [31:0] rx_word,
@@ -329,9 +335,9 @@ interface spi_ext_master_bfm (
         int          post_w;
         logic [31:0] rx_acc;
 
-        // Đảm bảo nửa chu kỳ đủ rộng để cửa sổ 4 mẫu ổn định hoàn toàn sau glitch
-        half_use = (cfg_half_period < (glitch_width + 10)) ? (glitch_width + 10) : cfg_half_period;
-        pre_w    = 2;
+        // Đảm bảo đủ 5 chu kỳ chốt trước glitch và >= 7 chu kỳ hồi phục sau glitch
+        half_use = (cfg_half_period < (glitch_width + 12)) ? (glitch_width + 12) : cfg_half_period;
+        pre_w    = 5;
         post_w   = half_use - pre_w - glitch_width;
         rx_acc   = 32'h0000_0000;
 
