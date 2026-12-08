@@ -1,0 +1,229 @@
+# ======================================================================
+#   RUN SINGLE BIG ITEM : BI03
+#   LOG FILE            : Code/sim/logs/BI03.log
+# ======================================================================
+# QuestaSim-64 vmap 2024.1 Lib Mapping Utility 2024.02 Feb  1 2024
+# vmap work work 
+# Modifying modelsim.ini
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 15:41:56 on Dec 08,2026
+# vlog -reportprogress 300 -timescale 1ns/1ps "+cover=bcesf" -F filelist/rtl_filelist.f 
+# -- Compiling module reset_sync
+# -- Compiling module clk_gating
+# -- Compiling module APB_decoder
+# -- Compiling module register_bank
+# -- Compiling module TX_fifo
+# -- Compiling module RX_fifo
+# -- Compiling module APB_Interface
+# -- Compiling module input_conditioner
+# -- Compiling module baud_gen
+# -- Compiling module slave_select
+# -- Compiling module shift_reg
+# -- Compiling module master_fsm
+# -- Compiling module slave_fsm
+# -- Compiling module spi_fsm
+# -- Compiling module SPI_Core
+# -- Compiling module APB_SPI_top
+# 
+# Top level modules:
+# 	APB_SPI_top
+# End time: 15:41:56 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 15:41:57 on Dec 08,2026
+# vlog -reportprogress 300 -timescale 1ns/1ps -F filelist/tb_filelist.f 
+# -- Compiling package tb_pkg
+# -- Compiling interface apb_master_bfm
+# -- Importing package tb_pkg
+# -- Compiling interface spi_ext_slave_bfm
+# -- Compiling interface spi_ext_master_bfm
+# -- Compiling module apb_spi_sva
+# -- Compiling module apb_spi_cov
+# -- Compiling module tb_top
+# 
+# Top level modules:
+# 	tb_top
+# End time: 15:41:57 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -coverage -voptargs=""+acc"" "+TEST=BI03" "+VERBOSE=1" "+GUI" work.tb_top 
+# Start time: 15:41:57 on Dec 08,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
+# Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+# Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+# ** Note: (vopt-143) Recognized 1 FSM in module "master_fsm(fast)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "slave_fsm(fast)".
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading sv_std.std
+# Loading work.tb_pkg(fast)
+# Loading work.tb_top(fast)
+# Loading work.apb_master_bfm(fast__1)
+# Loading work.spi_ext_slave_bfm(fast__1)
+# Loading work.spi_ext_master_bfm(fast__1)
+# Loading work.APB_SPI_top(fast)
+# Loading work.reset_sync(fast)
+# Loading work.clk_gating(fast)
+# Loading work.APB_Interface(fast)
+# Loading work.APB_decoder(fast)
+# Loading work.register_bank(fast)
+# Loading work.TX_fifo(fast)
+# Loading work.RX_fifo(fast)
+# Loading work.SPI_Core(fast)
+# Loading work.input_conditioner(fast)
+# Loading work.baud_gen(fast)
+# Loading work.slave_select(fast)
+# Loading work.shift_reg(fast)
+# Loading work.spi_fsm(fast)
+# Loading work.master_fsm(fast)
+# Loading work.slave_fsm(fast)
+# Loading work.apb_spi_sva(fast)
+# Loading work.apb_spi_cov(fast)
+# 
+# ======================================================================
+#   BAT DAU SYSTEM-LEVEL VERIFICATION — TEST = BI03
+# ======================================================================
+# 
+# ======================================================================
+#   BI03: TX/RX FIFO & INTERRUPT (IRQ)
+# ======================================================================
+# 
+# --- BI03-1.1: TX/RX FIFO Fill-to-Full, Drain-to-Empty, FWFT & Wraparound (t=131000 ns) ---
+# [PASS] FIFO_INIT [tx_data=0 khi rong] | actual = 0x00000000
+# [PASS] FIFO_INIT [STATUS=0x05] [PSLVERR] | actual = 0
+# [PASS] FIFO_INIT [STATUS=0x05] [PRDATA] | actual = 0x00000005
+# [PASS] TX_FILL_16 [TX_FULL=1] | actual = 1
+# [PASS] TX_FILL_16 [TX_EMPTY=0] | actual = 0
+# [PASS] TX_FILL_16 [FWFT=W0] | actual = 0xa0000001
+# [PASS] FIFO_POST_16 [STATUS=0x09] [PSLVERR] | actual = 0
+# [PASS] FIFO_POST_16 [STATUS=0x09] [PRDATA] | actual = 0x00000009
+# [INFO] Hoan tat Fill-to-Full / Drain-to-Empty 16 words 32-bit va FWFT (t=86391000 ns)
+# [PASS] WRAP_PRE [TX/RX ptr=16, MSB=1]
+# [PASS] WRAP_A_POST [ptr=28]
+# [PASS] WRAP_B_TX_FULL [MSB 0!=1] | actual = 1
+# [PASS] WRAP_B_TX_PTR [wr=12, rd=28]
+# [PASS] WRAP_B_RX_FULL [MSB 0!=1] | actual = 1
+# [PASS] WRAP_B_RX_PTR [wr=12, rd=28]
+# [PASS] WRAP_B_POST [STATUS=0x05] [PSLVERR] | actual = 0
+# [PASS] WRAP_B_POST [STATUS=0x05] [PRDATA] | actual = 0x00000005
+# [PASS] WRAP_C_POST [ptr=20, da xoay qua ca 2 pha MSB]
+# 
+# --- BI03-1.2: Overflow/Underflow Protection & Simultaneous Push/Pop (t=136851000 ns) ---
+# [PASS] RX_UDF_RD1 [PSLVERR] | actual = 0
+# [PASS] RX_UDF_RD1 [PRDATA] | actual = 0x00000000
+# [PASS] RX_UDF_RD2 [PSLVERR] | actual = 0
+# [PASS] RX_UDF_RD2 [PRDATA] | actual = 0x00000000
+# [PASS] RX_UDF [rd_ptr giu nguyen, rx_empty=1]
+# [PASS] TX_OVF_PRE [TX_FULL=1] | actual = 1
+# [PASS] TX_OVF_W17 [PSLVERR] | actual = 0
+# [PASS] TX_OVF_W18 [PSLVERR] | actual = 0
+# [PASS] TX_OVF [wr_ptr khong doi, tx_full=1]
+# [PASS] TX_OVF_SLV_CNT [dung 16 word] | actual = 16
+# [INFO] Xac minh bao toan nguyen ven 16 words TX_fifo khi ghi tran (t=158911000 ns)
+# [PASS] TX_SIMUL_MID_PRE [count=8] | actual = 8
+# [PASS] TX_SIMUL_MID [trung chu ky push&pop] | actual = 1
+# [PASS] TX_SIMUL_MID [PSLVERR=0] | actual = 0
+# [PASS] TX_SIMUL_MID [wr+1, rd+1, count=8]
+# [PASS] TX_SIMUL_FULL_PRE [tx_full=1] | actual = 1
+# [PASS] TX_SIMUL_FULL [trung chu ky push&pop khi day] | actual = 1
+# [PASS] TX_SIMUL_FULL [PSLVERR=0] | actual = 0
+# [PASS] TX_SIMUL_FULL [tx_full ha 1->0] | actual = 0
+# [PASS] TX_SIMUL_FULL [wr giu nguyen, rd+1, count=15]
+# [PASS] TX_SIMUL_FULL_SLV_CNT [dung 17 word, 0xEE bi drop] | actual = 17
+# [PASS] RX_SIMUL_MID_PRE [count=8] | actual = 8
+# [PASS] RX_SIMUL_MID [trung chu ky push&pop] | actual = 1
+# [PASS] RX_SIMUL_MID [PSLVERR=0] | actual = 0
+# [PASS] RX_SIMUL_MID [PRDATA=0xB0] | actual = 0x000000b0
+# [PASS] RX_SIMUL_MID [wr+1, rd+1, count=8]
+# [PASS] RX_SIMUL_FULL_PRE [rx_full=1] | actual = 1
+# [PASS] RX_SIMUL_FULL_PRE [rx_overrun=0] | actual = 0
+# [PASS] RX_SIMUL_FULL [trung chu ky push&pop khi day] | actual = 1
+# [PASS] RX_SIMUL_FULL [PSLVERR=0] | actual = 0
+# [PASS] RX_SIMUL_FULL [PRDATA=0xC0] | actual = 0x000000c0
+# [PASS] RX_SIMUL_FULL [rx_full ha 1->0] | actual = 0
+# [PASS] RX_SIMUL_FULL [RX_OVERRUN=1] | actual = 1
+# [PASS] RX_SIMUL_FULL [wr giu nguyen, rd+1, count=15]
+# [PASS] RX_SIMUL_EMPTY_PRE [rx_empty=1] | actual = 1
+# [PASS] RX_SIMUL_EMPTY [trung chu ky push&pop khi rong] | actual = 1
+# [PASS] RX_SIMUL_EMPTY [PSLVERR=0] | actual = 0
+# [PASS] RX_SIMUL_EMPTY [PRDATA=0] | actual = 0x00000000
+# [PASS] RX_SIMUL_EMPTY [rx_empty ha 1->0] | actual = 0
+# [PASS] RX_SIMUL_EMPTY [wr+1, rd giu nguyen]
+# [PASS] RX_SIMUL_EMPTY_NEXT_RD [PSLVERR] | actual = 0
+# [PASS] RX_SIMUL_EMPTY_NEXT_RD [PRDATA] | actual = 0x00000077
+# [PASS] RX_SIMUL_EMPTY_FINAL [rx_empty=1] | actual = 1
+# 
+# --- BI03-2.1: RX_OVERRUN Detection, Data Preservation & HW/SW Collision (t=235211000 ns) ---
+# [PASS] OVR_PRE [RX_FULL=1, OVR=0] [PSLVERR] | actual = 0
+# [PASS] OVR_PRE [RX_FULL=1, OVR=0] [PRDATA] | actual = 0x00000009
+# [PASS] OVR_SET [RX_OVERRUN=1] [PSLVERR] | actual = 0
+# [PASS] OVR_SET [RX_OVERRUN=1] [PRDATA] | actual = 0x00000029
+# [PASS] OVR_COL [trung dung 1 chu ky HW Set & SW W1C] | actual = 1
+# [PASS] OVR_COL [PSLVERR=0] | actual = 0
+# [PASS] OVR_COL [HW uu tien thang -> RX_OVERRUN=1] | actual = 1
+# [PASS] OVR_COL_STATUS [van la 0x29] [PSLVERR] | actual = 0
+# [PASS] OVR_COL_STATUS [van la 0x29] [PRDATA] | actual = 0x00000029
+# [PASS] OVR_W1C_CLEAR [PSLVERR] | actual = 0
+# [PASS] OVR_AFTER_CLR [PSLVERR] | actual = 0
+# [PASS] OVR_AFTER_CLR [PRDATA] | actual = 0x00000009
+# [PASS] OVR_POST_DRAIN [STATUS=0x05] [PSLVERR] | actual = 0
+# [PASS] OVR_POST_DRAIN [STATUS=0x05] [PRDATA] | actual = 0x00000005
+# [INFO] Xac minh bao toan 16 words cu va uu tien HW > SW W1C cho RX_OVERRUN (t=261151000 ns)
+# 
+# --- BI03-3.1: Individual IRQ Sources, Masking & Level-Sensitive OR (t=261151000 ns) ---
+# [PASS] IRQ_TX_MASKED [TX_INT_EN=0 -> irq=0] | actual = 0
+# [PASS] IRQ_TX_ASSERT [TX_EMPTY=1  -> irq=1] | actual = 1
+# [PASS] IRQ_TX_RE_MASK [TX_INT_EN=0 -> irq=0] | actual = 0
+# [PASS] IRQ_TX_RE_EN   [TX_INT_EN=1 -> irq=1] | actual = 1
+# [PASS] IRQ_TX_CLEAR_BY_PUSH [TX_EMPTY=0 -> irq=0] | actual = 0
+# [PASS] IRQ_RX_MASKED [RX_INT_EN=0 -> irq=0] | actual = 0
+# [PASS] IRQ_RX_ASSERT [RX_EMPTY=0  -> irq=1] | actual = 1
+# [PASS] IRQ_RX_RE_MASK [RX_INT_EN=0 -> irq=0] | actual = 0
+# [PASS] IRQ_RX_RE_EN   [RX_INT_EN=1 -> irq=1] | actual = 1
+# [PASS] IRQ_RX_DRAIN [PSLVERR] | actual = 0
+# [PASS] IRQ_RX_DRAIN [PRDATA] | actual = 0x0000005b
+# [PASS] IRQ_RX_CLEAR_BY_POP [RX_EMPTY=1 -> irq=0] | actual = 0
+# [PASS] IRQ_OVR_PRE [RX_FULL=1, OVR=0 -> irq=0] | actual = 0
+# [PASS] IRQ_OVR_ASSERT [OVR=1, masks=0 -> irq=1] | actual = 1
+# [PASS] IRQ_OVR_CLEAR [W1C -> irq=0] | actual = 0
+# [PASS] IRQ_MULTI_3SRC [3/3 nguon -> irq=1] | actual = 1
+# [PASS] IRQ_MULTI_2SRC [xoa TX, con RX+OVR -> irq=1] | actual = 1
+# [PASS] IRQ_MULTI_1SRC [xoa OVR, con RX -> irq=1] | actual = 1
+# [PASS] IRQ_MULTI_LAST_WORD [con 1 word -> irq=1] | actual = 1
+# [PASS] IRQ_MULTI_0SRC [giai phong nguon cuoi -> irq=0] | actual = 0
+# 
+# --- BI03-3.2: Master Interrupt Gating by SPI_EN (t=289831000 ns) ---
+# [PASS] IRQ_GATE_PRE [SPI_EN=1, 3 nguon -> irq=1] | actual = 1
+# [PASS] IRQ_GATE_DIS [SPI_EN=0 -> irq=0] | actual = 0
+# [PASS] IRQ_GATE_DIS [RX_OVERRUN van doc=1] | actual = 1
+# [PASS] IRQ_GATE_DIS [TX_EMPTY van doc=1] | actual = 1
+# [PASS] IRQ_GATE_DIS [RX_EMPTY van doc=0] | actual = 0
+# [PASS] IRQ_GATE_REEN [SPI_EN=1 -> irq=1] | actual = 1
+# [PASS] IRQ_GATE_OVR_EN1 [SPI_EN=1 -> irq=1] | actual = 1
+# [PASS] IRQ_GATE_OVR_EN0 [SPI_EN=0 -> irq=0] | actual = 0
+# [PASS] IRQ_GATE_OVR_RE1 [SPI_EN=1 -> irq=1] | actual = 1
+# [PASS] IRQ_GATE_OVR_CLR [W1C -> irq=0] | actual = 0
+# ----------------------------------------------------------------------
+#   FUNCTIONAL COVERAGE SUMMARY (INSTANCE):
+#     cg_reset_icg  :   0.00 %
+#     cg_apb_bus    :  70.83 %
+#     cg_fifo_irq   : 100.00 %
+#     cg_spi_cfg    :  35.00 %
+#     cg_spi_master :  16.67 %
+#     cg_spi_slave  :   0.00 %
+#     cg_system     :   0.00 %
+# ----------------------------------------------------------------------
+# 
+# ======================================================================
+#   KET QUA KIEM THU HE THONG : BI03
+#     TONG SO PASS            : 495
+#     TONG SO FAIL (DIRECTED) : 0
+#     TONG SO FAIL (SVA)      : 0
+#     TRANG THAI              : >>> ALL TESTS PASSED <<<
+# ======================================================================
+# 
+# ** Note: $stop    : D:/APB_SPI/Front-End Design/Code/sim/filelist/../../tb/tb_top.sv(337)
+#    Time: 313810 ns  Iteration: 1  Instance: /tb_top
+# Break in Module tb_top at D:/APB_SPI/Front-End Design/Code/sim/filelist/../../tb/tb_top.sv line 337
+# 0 ps
+# 329500500 ps
+# Da luu log tai: Code/sim/logs/BI03.log
