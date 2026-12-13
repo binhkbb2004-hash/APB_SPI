@@ -323,7 +323,7 @@ module apb_spi_cov (
     cg_system     u_cg_system     = new();
 
     //--------------------------------------------------------------------------
-    // Lấy mẫu phần cứng tự động (miền PCLK và miền gated_clk)
+    // Lấy mẫu phần cứng miền PCLK và miền gated_clk
     //--------------------------------------------------------------------------
     logic prev_tx_wr_msb;
     logic prev_rx_wr_msb;

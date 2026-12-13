@@ -48,6 +48,7 @@ Code/
     │   ├── rtl_filelist.f              # Danh sách biên dịch 16 module RTL + apb_spi_defs.vh
     │   └── tb_filelist.f               # Danh sách biên dịch env/, sva/, cov/, tb_top.sv
     ├── scripts/
+    │   ├── cov_exclude.do 			 # exclude các trường hợp không thể phủ code coverage 
     │   ├── sanity_run.do               # Chạy sanity_test
     │   ├── run_single.do               # Chạy 1 Big Item
     │   └── run_all.do                  # Chạy hồi quy BI01 -> BI06, xuất .ucdb, merge & báo cáo HTML

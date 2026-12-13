@@ -1,0 +1,2627 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /tb_top/u_dut/u_reset_sync
+=== Design Unit: work.reset_sync
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_top/u_dut/u_reset_sync
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File filelist/../../rtl/common/reset_sync.v
+------------------------------------IF Branch------------------------------------
+    19                                       494     Count coming in to IF
+    19              1                        197     
+    22              1                        297     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       5         5         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_top/u_dut/u_reset_sync --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File filelist/../../rtl/common/reset_sync.v
+    18              1                        494     
+    20              1                        197     
+    21              1                        197     
+    23              1                        297     
+    24              1                        297     
+
+=================================================================================
+=== Instance: /tb_top/u_dut/u_clk_gating
+=== Design Unit: work.clk_gating
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_top/u_dut/u_clk_gating
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File filelist/../../rtl/common/clk_gating.v
+------------------------------------IF Branch------------------------------------
+    19                                       102     Count coming in to IF
+    19              1                         74     
+                                              28     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      2         2         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /tb_top/u_dut/u_clk_gating --
+
+  File filelist/../../rtl/common/clk_gating.v
+----------------Focused Expression View-----------------
+Line       24 Item    1  (PCLK & en_latched)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       3         3         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_top/u_dut/u_clk_gating --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File filelist/../../rtl/common/clk_gating.v
+    18              1                        102     
+    20              1                         74     
+    24              1                     539726     
+
+=================================================================================
+=== Instance: /tb_top/u_dut/u_apb_interface/u_apb_decoder
+=== Design Unit: work.APB_decoder
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         4         4         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_top/u_dut/u_apb_interface/u_apb_decoder
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File filelist/../../rtl/apb/APB_decoder.v
+------------------------------------IF Branch------------------------------------
+    86                                     28387     Count coming in to IF
+    86              1                      15383     
+    87              1                      13004     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    86                                     15383     Count coming in to IF
+    86              2                       1417     
+    86              3                      13966     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       4         4         0   100.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /tb_top/u_dut/u_apb_interface/u_apb_decoder --
+
+  File filelist/../../rtl/apb/APB_decoder.v
+----------------Focused Condition View-------------------
+Line       85 Item    1  (((PSEL && ~PWRITE) && addr_valid) && ~rd_illegal)
+Condition totals: 4 of 4 input terms covered = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                     30        30         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /tb_top/u_dut/u_apb_interface/u_apb_decoder --
+
+  File filelist/../../rtl/apb/APB_decoder.v
+----------------Focused Expression View-----------------
+Line       49 Item    1  (PSEL && PENABLE)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       52 Item    1  (addr_offset == 0)
+Expression totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       53 Item    1  (addr_offset == 4)
+Expression totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       54 Item    1  (addr_offset == 8)
+Expression totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       55 Item    1  (addr_offset == 12)
+Expression totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       56 Item    1  (addr_offset == 16)
+Expression totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       58 Item    1  ((sel_ctrl || sel_status) || sel_baud)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       59 Item    1  ((sel_reg_bank || sel_txdata) || sel_rxdata)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       64 Item    1  (PWRITE && sel_rxdata)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       65 Item    1  (~PWRITE && sel_txdata)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       71 Item    1  (access_phase && ((~addr_valid || wr_illegal) || rd_illegal))
+Expression totals: 4 of 4 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       77 Item    1  ((access_phase && PWRITE) && sel_reg_bank)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       78 Item    1  ((access_phase && PWRITE) && sel_txdata)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       79 Item    1  ((access_phase && ~PWRITE) && sel_rxdata)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      15        15         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_top/u_dut/u_apb_interface/u_apb_decoder --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File filelist/../../rtl/apb/APB_decoder.v
+    49              1                      25044     
+    52              1                       7745     
+    53              1                       7745     
+    54              1                       7745     
+    55              1                       7745     
+    56              1                       7745     
+    58              1                       7619     
+    59              1                       1953     
+    64              1                       2690     
+    65              1                       2722     
+    71              1                      18242     
+    77              1                      19744     
+    78              1                      19424     
+    79              1                      19392     
+    85              1                      28393     
+
+=================================================================================
+=== Instance: /tb_top/u_dut/u_apb_interface/u_register_bank
+=== Design Unit: work.register_bank
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        16        16         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_top/u_dut/u_apb_interface/u_register_bank
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File filelist/../../rtl/apb/register_bank.v
+------------------------------------IF Branch------------------------------------
+    90                                      2424     Count coming in to IF
+    90              1                        198     
+    100             1                        379     
+                                            1847     All False Count
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    119                                     1891     Count coming in to IF
+    119             1                        198     
+    121             1                          8     
+    123             1                          9     
+                                            1676     All False Count
+Branch totals: 4 hits of 4 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    132                                     1873     Count coming in to IF
+    132             1                        198     
+    134             1                         99     
+                                            1576     All False Count
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    143                                     9664     Count coming in to CASE
+    144             1                       2765     
+    156             1                       3458     
+    165             1                       1837     
+    168             1                       1604     
+Branch totals: 4 hits of 4 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    187                                      767     Count coming in to IF
+    187             1                        198     
+    189             1                        569     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       4         4         0   100.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /tb_top/u_dut/u_apb_interface/u_register_bank --
+
+  File filelist/../../rtl/apb/register_bank.v
+----------------Focused Condition View-------------------
+Line       121 Item    1  (rx_full && rx_push)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       123 Item    1  (wr_status && PWDATA[5])
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                     17        17         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /tb_top/u_dut/u_apb_interface/u_register_bank --
+
+  File filelist/../../rtl/apb/register_bank.v
+----------------Focused Expression View-----------------
+Line       82 Item    1  (reg_wr_en && (addr_offset == 0))
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       83 Item    1  (reg_wr_en && (addr_offset == 4))
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       84 Item    1  (reg_wr_en && (addr_offset == 8))
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       177 Item    1  (tx_int_en_reg && tx_empty)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       178 Item    1  (rx_int_en_reg && ~rx_empty)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       181 Item    1  (spi_en_reg && ((irq_tx_empty || irq_rx_ready) || irq_rx_ovr))
+Expression totals: 4 of 4 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       194 Item    1  ((clk_gate_en_reg || spi_en_reg) || spi_en_d1)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      41        41         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_top/u_dut/u_apb_interface/u_register_bank --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File filelist/../../rtl/apb/register_bank.v
+    82              1                       8743     
+    83              1                       8743     
+    84              1                       8743     
+    89              1                       2424     
+    91              1                        198     
+    92              1                        198     
+    93              1                        198     
+    94              1                        198     
+    95              1                        198     
+    96              1                        198     
+    97              1                        198     
+    98              1                        198     
+    99              1                        198     
+    101             1                        379     
+    102             1                        379     
+    103             1                        379     
+    104             1                        379     
+    105             1                        379     
+    106             1                        379     
+    107             1                        379     
+    108             1                        379     
+    109             1                        379     
+    118             1                       1891     
+    120             1                        198     
+    122             1                          8     
+    124             1                          9     
+    131             1                       1873     
+    133             1                        198     
+    135             1                         99     
+    142             1                       9664     
+    145             1                       2765     
+    157             1                       3458     
+    166             1                       1837     
+    169             1                       1604     
+    177             1                        542     
+    178             1                        584     
+    181             1                        533     
+    186             1                        767     
+    188             1                        198     
+    190             1                        569     
+    194             1                        579     
+
+=================================================================================
+=== Instance: /tb_top/u_dut/u_apb_interface/u_tx_fifo
+=== Design Unit: work.TX_fifo
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        10        10         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_top/u_dut/u_apb_interface/u_tx_fifo
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File filelist/../../rtl/apb/TX_fifo.v
+------------------------------------IF Branch------------------------------------
+    54                                      1121     Count coming in to IF
+    54              1                        557     
+                                             564     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    65                                      2499     Count coming in to IF
+    65              1                        198     
+    68              1                       2301     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    69                                      2301     Count coming in to IF
+    69              1                        557     
+                                            1744     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    72                                      2301     Count coming in to IF
+    72              1                        547     
+                                            1754     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    91                                      1591     Count coming in to IF
+    91              1                        563     
+    91              2                       1028     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      7         7         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /tb_top/u_dut/u_apb_interface/u_tx_fifo --
+
+  File filelist/../../rtl/apb/TX_fifo.v
+----------------Focused Expression View-----------------
+Line       47 Item    1  (tx_push && ~tx_full)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       48 Item    1  (tx_pop && ~tx_empty)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       82 Item    1  (wr_ptr == rd_ptr)
+Expression totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       85 Item    1  ((wr_ptr[4] != rd_ptr[4]) && (wr_ptr[3:0] == rd_ptr[3:0]))
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      12        12         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_top/u_dut/u_apb_interface/u_tx_fifo --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File filelist/../../rtl/apb/TX_fifo.v
+    47              1                       1252     
+    48              1                       1622     
+    53              1                       1121     
+    55              1                        557     
+    64              1                       2499     
+    66              1                        198     
+    67              1                        198     
+    70              1                        557     
+    73              1                        547     
+    82              1                       1192     
+    85              1                       1192     
+    91              1                       1603     
+
+=================================================================================
+=== Instance: /tb_top/u_dut/u_apb_interface/u_rx_fifo
+=== Design Unit: work.RX_fifo
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        10        10         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_top/u_dut/u_apb_interface/u_rx_fifo
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File filelist/../../rtl/apb/RX_fifo.v
+------------------------------------IF Branch------------------------------------
+    54                                      1053     Count coming in to IF
+    54              1                        522     
+                                             531     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    66                                      2158     Count coming in to IF
+    66              1                        198     
+    69              1                       1960     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    70                                      1960     Count coming in to IF
+    70              1                        522     
+                                            1438     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    73                                      1960     Count coming in to IF
+    73              1                        440     
+                                            1520     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    92                                      1522     Count coming in to IF
+    92              1                        600     
+    92              2                        922     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      7         7         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /tb_top/u_dut/u_apb_interface/u_rx_fifo --
+
+  File filelist/../../rtl/apb/RX_fifo.v
+----------------Focused Expression View-----------------
+Line       47 Item    1  (rx_push && ~rx_full)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       48 Item    1  (rx_pop && ~rx_empty)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       83 Item    1  (wr_ptr == rd_ptr)
+Expression totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       86 Item    1  ((wr_ptr[4] != rd_ptr[4]) && (wr_ptr[3:0] == rd_ptr[3:0]))
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      12        12         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_top/u_dut/u_apb_interface/u_rx_fifo --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File filelist/../../rtl/apb/RX_fifo.v
+    47              1                       1102     
+    48              1                       1450     
+    53              1                       1053     
+    55              1                        522     
+    65              1                       2158     
+    67              1                        198     
+    68              1                        198     
+    71              1                        522     
+    74              1                        440     
+    83              1                       1046     
+    86              1                       1046     
+    92              1                       1534     
+
+=================================================================================
+=== Instance: /tb_top/u_dut/u_spi_core/u_input_conditioner
+=== Design Unit: work.input_conditioner
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        17        17         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_top/u_dut/u_spi_core/u_input_conditioner
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File filelist/../../rtl/spi/input_conditioner.v
+------------------------------------IF Branch------------------------------------
+    40                                     21748     Count coming in to IF
+    40              1                        198     
+    49              1                      21550     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    83                                     25464     Count coming in to IF
+    83              1                        198     
+    87              1                      25266     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    106                                    20409     Count coming in to IF
+    106             1                        198     
+    110             1                      20211     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    112                                    20211     Count coming in to IF
+    112             1                        484     
+    114             1                      19521     
+                                             206     All False Count
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    119                                    20211     Count coming in to IF
+    119             1                       7481     
+    121             1                       7909     
+                                            4821     All False Count
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    126                                    20211     Count coming in to IF
+    126             1                       9689     
+    128             1                       9163     
+                                            1359     All False Count
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    143                                     9934     Count coming in to IF
+    143             1                        198     
+    145             1                       9736     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       6         6         0   100.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /tb_top/u_dut/u_spi_core/u_input_conditioner --
+
+  File filelist/../../rtl/spi/input_conditioner.v
+----------------Focused Condition View-------------------
+Line       112 Item    1  (cs_ones_cnt >= 3)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       114 Item    1  (cs_ones_cnt <= 1)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       119 Item    1  (sclk_ones_cnt >= 3)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       121 Item    1  (sclk_ones_cnt <= 1)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       126 Item    1  (mosi_ones_cnt >= 3)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       128 Item    1  (mosi_ones_cnt <= 1)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      4         4         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /tb_top/u_dut/u_spi_core/u_input_conditioner --
+
+  File filelist/../../rtl/spi/input_conditioner.v
+----------------Focused Expression View-----------------
+Line       151 Item    1  (sclk_clean_reg && ~delayed_sclk)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       152 Item    1  (~sclk_clean_reg && delayed_sclk)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      42        42         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_top/u_dut/u_spi_core/u_input_conditioner --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File filelist/../../rtl/spi/input_conditioner.v
+    39              1                      21748     
+    41              1                        198     
+    42              1                        198     
+    43              1                        198     
+    44              1                        198     
+    45              1                        198     
+    46              1                        198     
+    47              1                        198     
+    48              1                        198     
+    50              1                      21550     
+    51              1                      21550     
+    53              1                      21550     
+    54              1                      21550     
+    56              1                      21550     
+    57              1                      21550     
+    59              1                      21550     
+    60              1                      21550     
+    82              1                      25464     
+    84              1                        198     
+    85              1                        198     
+    86              1                        198     
+    88              1                      25266     
+    89              1                      25266     
+    90              1                      25266     
+    95              1                        854     
+    98              1                      19317     
+    101             1                       5463     
+    105             1                      20409     
+    107             1                        198     
+    108             1                        198     
+    109             1                        198     
+    113             1                        484     
+    115             1                      19521     
+    120             1                       7481     
+    122             1                       7909     
+    127             1                       9689     
+    129             1                       9163     
+    142             1                       9934     
+    144             1                        198     
+    146             1                       9736     
+    151             1                       9657     
+    152             1                       9657     
+
+=================================================================================
+=== Instance: /tb_top/u_dut/u_spi_core/u_baud_gen
+=== Design Unit: work.baud_gen
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         6         6         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_top/u_dut/u_spi_core/u_baud_gen
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File filelist/../../rtl/spi/baud_gen.v
+------------------------------------IF Branch------------------------------------
+    50                                       102     Count coming in to IF
+    50              1                          7     
+    50              2                         95     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    63                                    104677     Count coming in to IF
+    63              1                        198     
+    66              1                        341     
+    69              1                       8649     
+    72              1                      95489     
+Branch totals: 4 hits of 4 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       1         1         0   100.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /tb_top/u_dut/u_spi_core/u_baud_gen --
+
+  File filelist/../../rtl/spi/baud_gen.v
+----------------Focused Condition View-------------------
+Line       50 Item    1  (DIVISOR < 4)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      9         9         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /tb_top/u_dut/u_spi_core/u_baud_gen --
+
+  File filelist/../../rtl/spi/baud_gen.v
+----------------Focused Expression View-----------------
+Line       57 Item    1  (SPI_EN && baud_en)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       60 Item    1  (baud_cnt >= half_period_max)
+Expression totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       84 Item    1  ((baud_active && half_period_hit) && (sclk_out_reg == CPOL))
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       85 Item    1  ((baud_active && half_period_hit) && (sclk_out_reg != CPOL))
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      14        14         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_top/u_dut/u_spi_core/u_baud_gen --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File filelist/../../rtl/spi/baud_gen.v
+    50              1                        108     
+    57              1                        676     
+    59              1                         97     
+    60              1                     104245     
+    62              1                     104677     
+    64              1                        198     
+    65              1                        198     
+    67              1                        341     
+    68              1                        341     
+    70              1                       8649     
+    71              1                       8649     
+    73              1                      95489     
+    84              1                      26418     
+    85              1                      26418     
+
+=================================================================================
+=== Instance: /tb_top/u_dut/u_spi_core/u_slave_select
+=== Design Unit: work.slave_select
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         8         8         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_top/u_dut/u_spi_core/u_slave_select
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File filelist/../../rtl/spi/slave_select.v
+------------------------------------IF Branch------------------------------------
+    41                                       684     Count coming in to IF
+    41              1                        160     
+    49              1                        524     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    42                                       160     Count coming in to CASE
+    43              1                        155     
+    44              1                          2     
+    45              1                          1     
+    46              1                          2     
+Branch totals: 4 hits of 4 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    59                                       928     Count coming in to IF
+    59              1                        198     
+    61              1                        730     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       3         3         0   100.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /tb_top/u_dut/u_spi_core/u_slave_select --
+
+  File filelist/../../rtl/spi/slave_select.v
+----------------Focused Condition View-------------------
+Line       41 Item    1  ((SPI_EN && ROLE) && cs_active)
+Condition totals: 3 of 3 input terms covered = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      3         3         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /tb_top/u_dut/u_spi_core/u_slave_select --
+
+  File filelist/../../rtl/spi/slave_select.v
+----------------Focused Expression View-----------------
+Line       72 Item    1  ((SPI_EN && ~ROLE) && ~cs_in_clean)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      10        10         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_top/u_dut/u_spi_core/u_slave_select --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File filelist/../../rtl/spi/slave_select.v
+    40              1                        684     
+    43              1                        155     
+    44              1                          2     
+    45              1                          1     
+    46              1                          2     
+    50              1                        524     
+    58              1                        928     
+    60              1                        198     
+    62              1                        730     
+    72              1                        581     
+
+=================================================================================
+=== Instance: /tb_top/u_dut/u_spi_core/u_shift_reg
+=== Design Unit: work.shift_reg
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        14        14         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_top/u_dut/u_spi_core/u_shift_reg
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File filelist/../../rtl/spi/shift_reg.v
+------------------------------------IF Branch------------------------------------
+    55                                     18286     Count coming in to IF
+    55              1                        198     
+    57              1                        630     
+    59              1                       6190     
+                                           11268     All False Count
+Branch totals: 4 hits of 4 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    69                                      3563     Count coming in to IF
+    69              1                       2160     
+    69              2                       1403     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    72                                     22333     Count coming in to IF
+    72              1                        198     
+    76              1                        630     
+    78              1                       6727     
+                                           14778     All False Count
+Branch totals: 4 hits of 4 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    86                                      3717     Count coming in to IF
+    86              1                       2125     
+    86              2                       1592     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    87                                      3717     Count coming in to IF
+    87              1                       1394     
+    87              2                       2323     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      9         9         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /tb_top/u_dut/u_spi_core/u_shift_reg --
+
+  File filelist/../../rtl/spi/shift_reg.v
+-----------Focused Expression View (Bimodal)------------
+Line       69 Item    1  (ROLE? miso_clean: mosi_clean)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       86 Item    1  ((SPI_EN && ROLE)? shift_tx[31]: 1'b0)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       87 Item    1  ((SPI_EN && ~ROLE)? shift_tx[31]: 1'b0)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      13        13         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_top/u_dut/u_spi_core/u_shift_reg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File filelist/../../rtl/spi/shift_reg.v
+    51              1                        213     
+    52              1                       1275     
+    54              1                      18286     
+    56              1                        198     
+    58              1                        630     
+    60              1                       6190     
+    69              1                       3575     
+    71              1                      22333     
+    73              1                        198     
+    77              1                        630     
+    79              1                       6727     
+    86              1                       3729     
+    87              1                       3729     
+
+=================================================================================
+=== Instance: /tb_top/u_dut/u_spi_core/u_spi_fsm/u_master_fsm
+=== Design Unit: work.master_fsm
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        31        31         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_top/u_dut/u_spi_core/u_spi_fsm/u_master_fsm
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File filelist/../../rtl/spi/master_fsm.v
+------------------------------------IF Branch------------------------------------
+    76                                      1719     Count coming in to IF
+    76              1                        198     
+    78              1                       1521     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    89                                      2164     Count coming in to CASE
+    90              1                       1058     
+    99              1                        160     
+    108             1                        778     
+    123             1                        168     
+Branch totals: 4 hits of 4 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    92                                      1058     Count coming in to IF
+    92              1                        160     
+    94              1                        898     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    101                                      160     Count coming in to IF
+    101             1                          1     
+    103             1                        159     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    109                                      778     Count coming in to IF
+    109             1                          4     
+    111             1                        383     
+    118             1                        391     
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    113                                      383     Count coming in to IF
+    113             1                        215     
+    115             1                        168     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    125                                      168     Count coming in to IF
+    125             1                         14     
+    127             1                        154     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    142                                    14015     Count coming in to IF
+    142             1                        198     
+    144             1                        840     
+    146             1                       4324     
+                                            8653     All False Count
+Branch totals: 4 hits of 4 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    147                                     4324     Count coming in to IF
+    147             1                        383     
+    149             1                       3941     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    161                                   165344     Count coming in to IF
+    161             1                        198     
+    163             1                        501     
+    165             1                     164644     
+                                               1     All False Count
+Branch totals: 4 hits of 4 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    206                                    31265     Count coming in to IF
+    206             1                       4209     
+    207             1                      27056     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    212                                    26911     Count coming in to IF
+    212             1                       3627     
+    212             2                      23284     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                      13        13         0   100.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /tb_top/u_dut/u_spi_core/u_spi_fsm/u_master_fsm --
+
+  File filelist/../../rtl/spi/master_fsm.v
+----------------Focused Condition View-------------------
+Line       92 Item    1  ((m_en && ~tx_empty) && m_gap_done)
+Condition totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       113 Item    1  (CPHA ~| tx_empty)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       125 Item    1  ((m_en && CPHA) && ~tx_empty)
+Condition totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       144 Item    1  (~m_en || (m_state != 2))
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       147 Item    1  (m_bit_cnt == DATA_LEN)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       163 Item    1  (m_state != 0)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       165 Item    1  (m_gap_cnt < 65535)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                     43        43         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /tb_top/u_dut/u_spi_core/u_spi_fsm/u_master_fsm --
+
+  File filelist/../../rtl/spi/master_fsm.v
+----------------Focused Expression View-----------------
+Line       67 Item    1  (SPI_EN && ROLE)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       68 Item    1  (sclk_out_trail && (m_bit_cnt == DATA_LEN))
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       70 Item    1  (m_gap_cnt >= gap_threshold)
+Expression totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       174 Item    1  (m_en && (m_state == 2))
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       177 Item    1  (m_en && (((m_state == 1) || (m_state == 2)) || (((m_state == 3) && CPHA) && ~tx_empty)))
+Expression totals: 6 of 6 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       184 Item    1  (m_en && ((m_state != 0) || ~tx_empty))
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+-----------Focused Expression View (Bimodal)------------
+Line       187 Item    1  (m_en && (((m_state == 1) || ((((m_state == 2) && ~CPHA) && m_frame_end) && ~tx_empty)) || (((m_state == 3) && CPHA) && ~tx_empty)))
+Expression totals: 7 of 7 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       194 Item    1  (m_load_en && ~tx_empty)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       197 Item    1  (m_en && ((m_state == 3) || ((((m_state == 2) && ~CPHA) && m_frame_end) && ~tx_empty)))
+Expression totals: 6 of 6 input terms covered = 100.00%
+
+-----------Focused Expression View (Bimodal)------------
+Line       205 Item    1  ((m_en && (m_state == 2)) && (CPHA? (sclk_out_lead && (m_bit_cnt != 0)): (sclk_out_trail && (m_bit_cnt != DATA_LEN))))
+Expression totals: 7 of 7 input terms covered = 100.00%
+
+-----------Focused Expression View (Bimodal)------------
+Line       211 Item    1  ((m_en && (m_state == 2)) && (CPHA? sclk_out_trail: sclk_out_lead))
+Expression totals: 5 of 5 input terms covered = 100.00%
+
+
+FSM Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    FSM States                       4         4         0   100.00%
+    FSM Transitions                  7         7         0   100.00%
+
+================================FSM Details================================
+
+FSM Coverage for instance /tb_top/u_dut/u_spi_core/u_spi_fsm/u_master_fsm --
+
+FSM_ID: m_state
+    Current State Object : m_state
+    ----------------------
+    State Value MapInfo :
+    ---------------------
+Line          State Name               Value
+----          ----------               -----
+  90                 st0                   0
+  99                 st1                   1
+ 108                 st2                   2
+ 123                 st3                   3
+    Covered States :
+    ----------------
+                   State           Hit_count
+                   -----           ---------
+                     st0                 612          
+                     st1                 160          
+                     st2                 779          
+                     st3                 168          
+    Covered Transitions :
+    ---------------------
+Line            Trans_ID           Hit_count          Transition          
+----            --------           ---------          ----------          
+  93                   0                 160          st0 -> st1                    
+ 104                   1                 159          st1 -> st2                    
+ 102                   2                   1          st1 -> st0                    
+ 116                   3                 168          st2 -> st3                    
+ 110                   4                   5          st2 -> st0                    
+ 128                   5                 154          st3 -> st0                    
+ 126                   6                  14          st3 -> st2                    
+
+
+    Summary                       Bins      Hits    Misses  Coverage
+    -------                       ----      ----    ------  --------
+        FSM States                   4         4         0   100.00%
+        FSM Transitions              7         7         0   100.00%
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      36        36         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_top/u_dut/u_spi_core/u_spi_fsm/u_master_fsm --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File filelist/../../rtl/spi/master_fsm.v
+    67              1                        367     
+    68              1                      13191     
+    69              1                         97     
+    70              1                     164902     
+    75              1                       1719     
+    77              1                        198     
+    79              1                       1521     
+    86              1                       2164     
+    87              1                       2164     
+    93              1                        160     
+    95              1                        898     
+    102             1                          1     
+    104             1                        159     
+    110             1                          4     
+    114             1                        215     
+    116             1                        168     
+    119             1                        391     
+    126             1                         14     
+    128             1                        154     
+    141             1                      14015     
+    143             1                        198     
+    145             1                        840     
+    148             1                        383     
+    150             1                       3941     
+    160             1                     165344     
+    162             1                        198     
+    164             1                        501     
+    166             1                     164644     
+    174             1                        902     
+    177             1                       1481     
+    184             1                       1407     
+    187             1                       2247     
+    194             1                       1304     
+    197             1                       2247     
+    205             1                      31295     
+    211             1                      26935     
+
+=================================================================================
+=== Instance: /tb_top/u_dut/u_spi_core/u_spi_fsm/u_slave_fsm
+=== Design Unit: work.slave_fsm
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        33        33         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_top/u_dut/u_spi_core/u_spi_fsm/u_slave_fsm
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File filelist/../../rtl/spi/slave_fsm.v
+------------------------------------IF Branch------------------------------------
+    58                                      9692     Count coming in to IF
+    58              1                       2532     
+    58              2                       7160     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    59                                      9692     Count coming in to IF
+    59              1                       2532     
+    59              2                       7160     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    66                                      1038     Count coming in to IF
+    66              1                        198     
+    68              1                        840     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    79                                       904     Count coming in to CASE
+    80              1                        370     
+    89              1                        483     
+    109             1                         51     
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    82                                       370     Count coming in to IF
+    82              1                        106     
+    84              1                        264     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    90                                       483     Count coming in to IF
+    90              1                          4     
+    92              1                        150     
+    101             1                         87     
+    104             1                        242     
+Branch totals: 4 hits of 4 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    94                                       150     Count coming in to IF
+    94              1                         51     
+    96              1                         93     
+    98              1                          6     
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    111                                       51     Count coming in to IF
+    111             1                         43     
+    113             1                          8     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    128                                     5633     Count coming in to IF
+    128             1                        198     
+    130             1                        690     
+    132             1                       2252     
+                                            2493     All False Count
+Branch totals: 4 hits of 4 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    143                                     1741     Count coming in to IF
+    143             1                        198     
+    145             1                        470     
+    147             1                        242     
+    149             1                        379     
+                                             452     All False Count
+Branch totals: 5 hits of 5 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    179                                    12875     Count coming in to IF
+    179             1                       4285     
+    180             1                       8590     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    186                                    10629     Count coming in to IF
+    186             1                       3589     
+    187             1                       7040     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                      10        10         0   100.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /tb_top/u_dut/u_spi_core/u_spi_fsm/u_slave_fsm --
+
+  File filelist/../../rtl/spi/slave_fsm.v
+----------------Focused Condition View-------------------
+Line       82 Item    1  (s_en && slave_active)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       111 Item    1  (s_en && slave_active)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       130 Item    1  (((~s_en || (s_state != 1)) || ~slave_active) || s_frame_end)
+Condition totals: 4 of 4 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       149 Item    1  (s_tx_pop || (s_next_state == 0))
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                     45        45         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /tb_top/u_dut/u_spi_core/u_spi_fsm/u_slave_fsm --
+
+  File filelist/../../rtl/spi/slave_fsm.v
+----------------Focused Expression View-----------------
+Line       57 Item    1  (SPI_EN && ~ROLE)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+-----------Focused Expression View (Bimodal)------------
+Line       58 Item    1  (CPOL? sclk_in_fall: sclk_in_rise)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+-----------Focused Expression View (Bimodal)------------
+Line       59 Item    1  (CPOL? sclk_in_rise: sclk_in_fall)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       60 Item    1  (s_trail && (s_bit_cnt == DATA_LEN))
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       158 Item    1  (s_en && (s_state != 0))
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       161 Item    1  ((s_en && slave_active) && (((s_state == 0) || (((s_state == 1) && ~CPHA) && s_frame_end)) || (s_state == 2)))
+Expression totals: 7 of 7 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       168 Item    1  (((((s_en && (s_state == 1)) && slave_active) && (s_bit_cnt == 0)) && s_lead) && tx_loaded)
+Expression totals: 6 of 6 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       172 Item    1  (s_en && ((s_state == 2) || (((s_state == 1) && ~CPHA) && s_frame_end)))
+Expression totals: 5 of 5 input terms covered = 100.00%
+
+-----------Focused Expression View (Bimodal)------------
+Line       178 Item    1  (((s_en && (s_state == 1)) && slave_active) && (CPHA? (s_lead && (s_bit_cnt != 0)): (s_trail && (s_bit_cnt != DATA_LEN))))
+Expression totals: 8 of 8 input terms covered = 100.00%
+
+-----------Focused Expression View (Bimodal)------------
+Line       185 Item    1  ((s_en && (s_state == 1)) && (CPHA? (s_trail && (slave_active || s_frame_end)): (s_lead && slave_active)))
+Expression totals: 7 of 7 input terms covered = 100.00%
+
+
+FSM Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    FSM States                       3         3         0   100.00%
+    FSM Transitions                  5         5         0   100.00%
+
+================================FSM Details================================
+
+FSM Coverage for instance /tb_top/u_dut/u_spi_core/u_spi_fsm/u_slave_fsm --
+
+FSM_ID: s_state
+    Current State Object : s_state
+    ----------------------
+    State Value MapInfo :
+    ---------------------
+Line          State Name               Value
+----          ----------               -----
+  80                 st0                   0
+  89                 st1                   1
+ 109                 st2                   2
+    Covered States :
+    ----------------
+                   State           Hit_count
+                   -----           ---------
+                     st0                 503          
+                     st1                 484          
+                     st2                  51          
+    Covered Transitions :
+    ---------------------
+Line            Trans_ID           Hit_count          Transition          
+----            --------           ---------          ----------          
+  83                   0                 106          st0 -> st1                    
+ 103                   1                  98          st1 -> st0                    
+  95                   2                  51          st1 -> st2                    
+ 114                   3                   8          st2 -> st0                    
+ 112                   4                  43          st2 -> st1                    
+
+
+    Summary                       Bins      Hits    Misses  Coverage
+    -------                       ----      ----    ------  --------
+        FSM States                   3         3         0   100.00%
+        FSM Transitions              5         5         0   100.00%
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      34        34         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_top/u_dut/u_spi_core/u_spi_fsm/u_slave_fsm --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File filelist/../../rtl/spi/slave_fsm.v
+    57              1                        367     
+    58              1                       9698     
+    59              1                       9698     
+    60              1                       5056     
+    65              1                       1038     
+    67              1                        198     
+    69              1                        840     
+    76              1                        904     
+    77              1                        904     
+    83              1                        106     
+    85              1                        264     
+    91              1                          4     
+    95              1                         51     
+    97              1                         93     
+    99              1                          6     
+    103             1                         87     
+    105             1                        242     
+    112             1                         43     
+    114             1                          8     
+    127             1                       5633     
+    129             1                        198     
+    131             1                        690     
+    133             1                       2252     
+    142             1                       1741     
+    144             1                        198     
+    146             1                        470     
+    148             1                        242     
+    150             1                        379     
+    158             1                        429     
+    161             1                       1003     
+    168             1                       7951     
+    172             1                        811     
+    178             1                      12899     
+    185             1                      10647     
+
+=================================================================================
+=== Instance: /tb_top/u_dut/u_spi_core/u_spi_fsm
+=== Design Unit: work.spi_fsm
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        12        12         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_top/u_dut/u_spi_core/u_spi_fsm
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File filelist/../../rtl/spi/spi_fsm.v
+------------------------------------IF Branch------------------------------------
+    111                                      629     Count coming in to IF
+    111             1                        374     
+    111             2                        255     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    112                                     1189     Count coming in to IF
+    112             1                        827     
+    112             2                        362     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    113                                     1157     Count coming in to IF
+    113             1                        814     
+    113             2                        343     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    114                                     1367     Count coming in to IF
+    114             1                        835     
+    114             2                        532     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    115                                    20957     Count coming in to IF
+    115             1                      16237     
+    115             2                       4720     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    116                                    21943     Count coming in to IF
+    116             1                      17093     
+    116             2                       4850     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                     18        18         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /tb_top/u_dut/u_spi_core/u_spi_fsm --
+
+  File filelist/../../rtl/spi/spi_fsm.v
+-----------Focused Expression View (Bimodal)------------
+Line       111 Item    1  (ROLE? w_m_busy: w_s_busy)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+-----------Focused Expression View (Bimodal)------------
+Line       112 Item    1  (ROLE? w_m_tx_pop: w_s_tx_pop)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+-----------Focused Expression View (Bimodal)------------
+Line       113 Item    1  (ROLE? w_m_rx_push: w_s_rx_push)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+-----------Focused Expression View (Bimodal)------------
+Line       114 Item    1  (ROLE? w_m_load_en: w_s_load_en)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+-----------Focused Expression View (Bimodal)------------
+Line       115 Item    1  (ROLE? w_m_shift_en: w_s_shift_en)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+-----------Focused Expression View (Bimodal)------------
+Line       116 Item    1  (ROLE? w_m_sample_en: w_s_sample_en)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       6         6         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_top/u_dut/u_spi_core/u_spi_fsm --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File filelist/../../rtl/spi/spi_fsm.v
+    111             1                        641     
+    112             1                       1207     
+    113             1                       1169     
+    114             1                       1379     
+    115             1                      20969     
+    116             1                      21955     
+
+=================================================================================
+=== Instance: /tb_top/u_dut/u_sva
+=== Design Unit: work.apb_spi_sva
+=================================================================================
+
+Assertion Coverage:
+    Assertions                      20        20         0   100.00%
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/tb_top/u_dut/u_sva/sva_rst_defaults
+                     filelist/../../tb/sva/apb_spi_sva.sv(134)
+                                                        0          6
+/tb_top/u_dut/u_sva/sva_rst_defaults_sync
+                     filelist/../../tb/sva/apb_spi_sva.sv(146)
+                                                        0          6
+/tb_top/u_dut/u_sva/sva_icg_low_phase
+                     filelist/../../tb/sva/apb_spi_sva.sv(155)
+                                                        0          6
+/tb_top/u_dut/u_sva/sva_icg
+                     filelist/../../tb/sva/apb_spi_sva.sv(165)
+                                                        0          6
+/tb_top/u_dut/u_sva/sva_icg_en_override
+                     filelist/../../tb/sva/apb_spi_sva.sv(175)
+                                                        0          6
+/tb_top/u_dut/u_sva/sva_icg_spi_en_d1
+                     filelist/../../tb/sva/apb_spi_sva.sv(185)
+                                                        0          3
+/tb_top/u_dut/u_sva/sva_apb_pready_const
+                     filelist/../../tb/sva/apb_spi_sva.sv(199)
+                                                        0          6
+/tb_top/u_dut/u_sva/sva_apb_slverr_phase
+                     filelist/../../tb/sva/apb_spi_sva.sv(209)
+                                                        0          6
+/tb_top/u_dut/u_sva/sva_reg_reserved_zero
+                     filelist/../../tb/sva/apb_spi_sva.sv(221)
+                                                        0          6
+/tb_top/u_dut/u_sva/sva_fifo_flag_excl
+                     filelist/../../tb/sva/apb_spi_sva.sv(235)
+                                                        0          6
+/tb_top/u_dut/u_sva/sva_fifo_no_pop_empty
+                     filelist/../../tb/sva/apb_spi_sva.sv(245)
+                                                        0          6
+/tb_top/u_dut/u_sva/sva_rx_overrun_hw_prio
+                     filelist/../../tb/sva/apb_spi_sva.sv(254)
+                                                        0          3
+/tb_top/u_dut/u_sva/sva_irq_gate_spi_en
+                     filelist/../../tb/sva/apb_spi_sva.sv(265)
+                                                        0          6
+/tb_top/u_dut/u_sva/sva_m_sclk_idle_cpol
+                     filelist/../../tb/sva/apb_spi_sva.sv(280)
+                                                        0          6
+/tb_top/u_dut/u_sva/sva_m_cs_onehot
+                     filelist/../../tb/sva/apb_spi_sva.sv(289)
+                                                        0          6
+/tb_top/u_dut/u_sva/sva_cs_idle_when_dis
+                     filelist/../../tb/sva/apb_spi_sva.sv(298)
+                                                        0          6
+/tb_top/u_dut/u_sva/sva_m_cs_gap_min
+                     filelist/../../tb/sva/apb_spi_sva.sv(308)
+                                                        0          4
+/tb_top/u_dut/u_sva/sva_baud_eff_min
+                     filelist/../../tb/sva/apb_spi_sva.sv(318)
+                                                        0          6
+/tb_top/u_dut/u_sva/sva_serial_gate_en
+                     filelist/../../tb/sva/apb_spi_sva.sv(328)
+                                                        0          6
+/tb_top/u_dut/u_sva/sva_sclk_edges_excl
+                     filelist/../../tb/sva/apb_spi_sva.sv(338)
+                                                        0          6
+
+=================================================================================
+=== Instance: /tb_top/u_cov
+=== Design Unit: work.apb_spi_cov
+=================================================================================
+
+Covergroup Coverage:
+    Covergroups                      7        na        na   100.00%
+        Coverpoints/Crosses         18        na        na        na
+            Covergroup Bins        164       164         0   100.00%
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /tb_top/u_cov/cg_reset_icg                      100.00%        100          -    Covered              
+    covered/total bins:                                     8          8          -                      
+    missing/total bins:                                     0          8          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_reset_ctx                           100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_icg_modes                           100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance \/tb_top/u_cov/u_cg_reset_icg  
+                                                      100.00%        100          -    Covered              
+    covered/total bins:                                     8          8          -                      
+    missing/total bins:                                     0          8          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_reset_ctx                           100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin por_idle                                        1          1          -    Covered              
+        bin mid_master_xfer                                 1          1          -    Covered              
+        bin mid_slave_xfer                                  1          1          -    Covered              
+        bin mid_apb                                         1          1          -    Covered              
+    Coverpoint cp_icg_modes                           100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin idle_gate_off                                   1          1          -    Covered              
+        bin active_override_en1_gate0                       1          1          -    Covered              
+        bin safe_shutdown_d1                                1          1          -    Covered              
+        bin wakeup_from_gate0                               1          1          -    Covered              
+ TYPE /tb_top/u_cov/cg_apb_bus                        100.00%        100          -    Covered              
+    covered/total bins:                                    22         22          -                      
+    missing/total bins:                                     0         22          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_addr                                100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_pwrite                              100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_slverr                              100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross cp_addr_dir_err                             100.00%        100          -    Covered              
+        covered/total bins:                                12         12          -                      
+        missing/total bins:                                 0         12          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance \/tb_top/u_cov/u_cg_apb_bus      100.00%        100          -    Covered              
+    covered/total bins:                                    22         22          -                      
+    missing/total bins:                                     0         22          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_addr                                100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin ctrl                                         2091          1          -    Covered              
+        bin status                                       3418          1          -    Covered              
+        bin baud                                         1819          1          -    Covered              
+        bin txdata                                        561          1          -    Covered              
+        bin rxdata                                        444          1          -    Covered              
+        bin invalid                                        14          1          -    Covered              
+    Coverpoint cp_pwrite                              100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin rd                                           7286          1          -    Covered              
+        bin wr                                           1061          1          -    Covered              
+    Coverpoint cp_slverr                              100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin ok                                           8331          1          -    Covered              
+        bin err                                            16          1          -    Covered              
+    Cross cp_addr_dir_err                             100.00%        100          -    Covered              
+        covered/total bins:                                12         12          -                      
+        missing/total bins:                                 0         12          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <invalid,wr,err>                            7          1          -    Covered              
+            bin <rxdata,wr,err>                             1          1          -    Covered              
+            bin <invalid,rd,err>                            7          1          -    Covered              
+            bin <txdata,rd,err>                             1          1          -    Covered              
+            bin <status,wr,ok>                             15          1          -    Covered              
+            bin <txdata,wr,ok>                            560          1          -    Covered              
+            bin <baud,wr,ok>                               99          1          -    Covered              
+            bin <ctrl,wr,ok>                              379          1          -    Covered              
+            bin <rxdata,rd,ok>                            443          1          -    Covered              
+            bin <baud,rd,ok>                             1720          1          -    Covered              
+            bin <status,rd,ok>                           3403          1          -    Covered              
+            bin <ctrl,rd,ok>                             1712          1          -    Covered              
+        Illegal and Ignore Bins:
+            ignore_bin invalid_no_ok                        0                     -    ZERO                 
+            ignore_bin rxdata_illegal_combos                0                     -    ZERO                 
+            ignore_bin txdata_illegal_combos                0                     -    ZERO                 
+            ignore_bin rw_regs_no_err                       0                     -    ZERO                 
+ TYPE /tb_top/u_cov/cg_fifo_irq                       100.00%        100          -    Covered              
+    covered/total bins:                                    16         16          -                      
+    missing/total bins:                                     0         16          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_fifo_events                         100.00%        100          -    Covered              
+        covered/total bins:                                 8          8          -                      
+        missing/total bins:                                 0          8          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_overrun_irq                         100.00%        100          -    Covered              
+        covered/total bins:                                 8          8          -                      
+        missing/total bins:                                 0          8          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance \/tb_top/u_cov/u_cg_fifo_irq     100.00%        100          -    Covered              
+    covered/total bins:                                    16         16          -                      
+    missing/total bins:                                     0         16          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_fifo_events                         100.00%        100          -    Covered              
+        covered/total bins:                                 8          8          -                      
+        missing/total bins:                                 0          8          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin tx_full                                     11822          1          -    Covered              
+        bin tx_empty                                   180842          1          -    Covered              
+        bin tx_simul_rw                                     1          1          -    Covered              
+        bin tx_wrap                                        19          1          -    Covered              
+        bin rx_full                                       565          1          -    Covered              
+        bin rx_empty                                   236234          1          -    Covered              
+        bin rx_simul_rw                                     1          1          -    Covered              
+        bin rx_wrap                                        18          1          -    Covered              
+    Coverpoint cp_overrun_irq                         100.00%        100          -    Covered              
+        covered/total bins:                                 8          8          -                      
+        missing/total bins:                                 0          8          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin ovr_set                                         8          1          -    Covered              
+        bin ovr_w1c_clear                                   6          1          -    Covered              
+        bin ovr_hw_sw_collision                             1          1          -    Covered              
+        bin irq_tx_emp                                    180          1          -    Covered              
+        bin irq_rx_rdy                                    557          1          -    Covered              
+        bin irq_rx_ovr                                    200          1          -    Covered              
+        bin irq_multi_src                                  12          1          -    Covered              
+        bin irq_gated_by_spi_en0                           41          1          -    Covered              
+ TYPE /tb_top/u_cov/cg_spi_cfg                        100.00%        100          -    Covered              
+    covered/total bins:                                    87         87          -                      
+    missing/total bins:                                     0         87          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_role                                100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_cpol                                100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_cpha                                100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_data_len                            100.00%        100          -    Covered              
+        covered/total bins:                                 9          9          -                      
+        missing/total bins:                                 0          9          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross cx_role_mode_len                            100.00%        100          -    Covered              
+        covered/total bins:                                72         72          -                      
+        missing/total bins:                                 0         72          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance \/tb_top/u_cov/u_cg_spi_cfg      100.00%        100          -    Covered              
+    covered/total bins:                                    87         87          -                      
+    missing/total bins:                                     0         87          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_role                                100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin slave                                         148          1          -    Covered              
+        bin master                                        382          1          -    Covered              
+    Coverpoint cp_cpol                                100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin cpol0                                         449          1          -    Covered              
+        bin cpol1                                          81          1          -    Covered              
+    Coverpoint cp_cpha                                100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin cpha0                                         440          1          -    Covered              
+        bin cpha1                                          90          1          -    Covered              
+    Coverpoint cp_data_len                            100.00%        100          -    Covered              
+        covered/total bins:                                 9          9          -                      
+        missing/total bins:                                 0          9          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin len_1b                                         59          1          -    Covered              
+        bin len_2_7b                                       12          1          -    Covered              
+        bin len_8b                                        202          1          -    Covered              
+        bin len_9_15b                                       8          1          -    Covered              
+        bin len_16b                                       187          1          -    Covered              
+        bin len_17_23b                                      8          1          -    Covered              
+        bin len_24b                                        10          1          -    Covered              
+        bin len_25_31b                                      8          1          -    Covered              
+        bin len_32b                                        36          1          -    Covered              
+    Cross cx_role_mode_len                            100.00%        100          -    Covered              
+        covered/total bins:                                72         72          -                      
+        missing/total bins:                                 0         72          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <slave,cpol1,cpha1,len_32b>                 1          1          -    Covered              
+            bin <slave,cpol0,cpha1,len_32b>                 1          1          -    Covered              
+            bin <slave,cpol1,cpha0,len_32b>                 1          1          -    Covered              
+            bin <slave,cpol0,cpha0,len_32b>                 6          1          -    Covered              
+            bin <slave,cpol1,cpha1,len_25_31b>              1          1          -    Covered              
+            bin <slave,cpol0,cpha1,len_25_31b>              1          1          -    Covered              
+            bin <slave,cpol1,cpha0,len_25_31b>              1          1          -    Covered              
+            bin <slave,cpol0,cpha0,len_25_31b>              1          1          -    Covered              
+            bin <slave,cpol1,cpha1,len_24b>                 1          1          -    Covered              
+            bin <slave,cpol0,cpha1,len_24b>                 3          1          -    Covered              
+            bin <slave,cpol1,cpha0,len_24b>                 1          1          -    Covered              
+            bin <slave,cpol0,cpha0,len_24b>                 1          1          -    Covered              
+            bin <slave,cpol1,cpha1,len_17_23b>              1          1          -    Covered              
+            bin <slave,cpol0,cpha1,len_17_23b>              1          1          -    Covered              
+            bin <slave,cpol1,cpha0,len_17_23b>              1          1          -    Covered              
+            bin <slave,cpol0,cpha0,len_17_23b>              1          1          -    Covered              
+            bin <slave,cpol1,cpha1,len_16b>                12          1          -    Covered              
+            bin <slave,cpol0,cpha1,len_16b>                15          1          -    Covered              
+            bin <slave,cpol1,cpha0,len_16b>                10          1          -    Covered              
+            bin <slave,cpol1,cpha1,len_9_15b>               1          1          -    Covered              
+            bin <slave,cpol0,cpha1,len_9_15b>               1          1          -    Covered              
+            bin <slave,cpol1,cpha0,len_9_15b>               1          1          -    Covered              
+            bin <slave,cpol0,cpha0,len_9_15b>               1          1          -    Covered              
+            bin <slave,cpol1,cpha1,len_8b>                  1          1          -    Covered              
+            bin <slave,cpol0,cpha1,len_8b>                  1          1          -    Covered              
+            bin <slave,cpol1,cpha0,len_8b>                  1          1          -    Covered              
+            bin <slave,cpol0,cpha0,len_8b>                  6          1          -    Covered              
+            bin <slave,cpol1,cpha1,len_2_7b>                1          1          -    Covered              
+            bin <slave,cpol0,cpha1,len_2_7b>                1          1          -    Covered              
+            bin <slave,cpol1,cpha0,len_2_7b>                1          1          -    Covered              
+            bin <slave,cpol0,cpha0,len_2_7b>                1          1          -    Covered              
+            bin <slave,cpol1,cpha1,len_1b>                  3          1          -    Covered              
+            bin <slave,cpol0,cpha1,len_1b>                  3          1          -    Covered              
+            bin <slave,cpol1,cpha0,len_1b>                  3          1          -    Covered              
+            bin <slave,cpol0,cpha0,len_1b>                  3          1          -    Covered              
+            bin <master,cpol1,cpha1,len_32b>                1          1          -    Covered              
+            bin <master,cpol0,cpha1,len_32b>                1          1          -    Covered              
+            bin <master,cpol1,cpha0,len_32b>                1          1          -    Covered              
+            bin <master,cpol1,cpha1,len_25_31b>             1          1          -    Covered              
+            bin <master,cpol0,cpha1,len_25_31b>             1          1          -    Covered              
+            bin <master,cpol1,cpha0,len_25_31b>             1          1          -    Covered              
+            bin <master,cpol0,cpha0,len_25_31b>             1          1          -    Covered              
+            bin <master,cpol1,cpha1,len_24b>                1          1          -    Covered              
+            bin <master,cpol0,cpha1,len_24b>                1          1          -    Covered              
+            bin <master,cpol1,cpha0,len_24b>                1          1          -    Covered              
+            bin <master,cpol0,cpha0,len_24b>                1          1          -    Covered              
+            bin <master,cpol1,cpha1,len_17_23b>             1          1          -    Covered              
+            bin <master,cpol0,cpha1,len_17_23b>             1          1          -    Covered              
+            bin <master,cpol1,cpha0,len_17_23b>             1          1          -    Covered              
+            bin <master,cpol0,cpha0,len_17_23b>             1          1          -    Covered              
+            bin <master,cpol1,cpha1,len_16b>                8          1          -    Covered              
+            bin <master,cpol0,cpha1,len_16b>                8          1          -    Covered              
+            bin <master,cpol1,cpha1,len_9_15b>              1          1          -    Covered              
+            bin <master,cpol0,cpha1,len_9_15b>              1          1          -    Covered              
+            bin <master,cpol1,cpha0,len_9_15b>              1          1          -    Covered              
+            bin <master,cpol0,cpha0,len_9_15b>              1          1          -    Covered              
+            bin <master,cpol1,cpha1,len_8b>                 1          1          -    Covered              
+            bin <master,cpol0,cpha1,len_8b>                 4          1          -    Covered              
+            bin <master,cpol1,cpha0,len_8b>                 3          1          -    Covered              
+            bin <master,cpol1,cpha1,len_2_7b>               2          1          -    Covered              
+            bin <master,cpol0,cpha1,len_2_7b>               2          1          -    Covered              
+            bin <master,cpol1,cpha0,len_2_7b>               2          1          -    Covered              
+            bin <master,cpol0,cpha0,len_2_7b>               2          1          -    Covered              
+            bin <master,cpol1,cpha1,len_1b>                 1          1          -    Covered              
+            bin <master,cpol0,cpha1,len_1b>                 5          1          -    Covered              
+            bin <master,cpol1,cpha0,len_1b>                 1          1          -    Covered              
+            bin <master,cpol0,cpha0,len_32b>               24          1          -    Covered              
+            bin <master,cpol0,cpha0,len_8b>               185          1          -    Covered              
+            bin <master,cpol1,cpha0,len_16b>               11          1          -    Covered              
+            bin <master,cpol0,cpha0,len_16b>               64          1          -    Covered              
+            bin <slave,cpol0,cpha0,len_16b>                59          1          -    Covered              
+            bin <master,cpol0,cpha0,len_1b>                40          1          -    Covered              
+ TYPE /tb_top/u_cov/cg_spi_master                     100.00%        100          -    Covered              
+    covered/total bins:                                    13         13          -                      
+    missing/total bins:                                     0         13          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_cs_sel                              100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_divisor                             100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_cs_baud_burst                       100.00%        100          -    Covered              
+        covered/total bins:                                 5          5          -                      
+        missing/total bins:                                 0          5          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance \/tb_top/u_cov/u_cg_spi_master  
+                                                      100.00%        100          -    Covered              
+    covered/total bins:                                    13         13          -                      
+    missing/total bins:                                     0         13          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_cs_sel                              100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin cs0                                           376          1          -    Covered              
+        bin cs1                                             2          1          -    Covered              
+        bin cs2                                             1          1          -    Covered              
+        bin cs3                                             3          1          -    Covered              
+    Coverpoint cp_divisor                             100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin clamped_0_3                                     4          1          -    Covered              
+        bin min_4                                         350          1          -    Covered              
+        bin mid_5_50                                       27          1          -    Covered              
+        bin high_bit_8001                                   1          1          -    Covered              
+    Coverpoint cp_cs_baud_burst                       100.00%        100          -    Covered              
+        covered/total bins:                                 5          5          -                      
+        missing/total bins:                                 0          5          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin dyn_reduce                                      1          1          -    Covered              
+        bin div_high_bit                                    1          1          -    Covered              
+        bin burst_cpha0                                     2          1          -    Covered              
+        bin burst_cpha1                                     2          1          -    Covered              
+        bin gap_sat_ffff                                    1          1          -    Covered              
+ TYPE /tb_top/u_cov/cg_spi_slave                      100.00%        100          -    Covered              
+    covered/total bins:                                    12         12          -                      
+    missing/total bins:                                     0         12          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_slave_corners                       100.00%        100          -    Covered              
+        covered/total bins:                                12         12          -                      
+        missing/total bins:                                 0         12          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance \/tb_top/u_cov/u_cg_spi_slave  
+                                                      100.00%        100          -    Covered              
+    covered/total bins:                                    12         12          -                      
+    missing/total bins:                                     0         12          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_slave_corners                       100.00%        100          -    Covered              
+        covered/total bins:                                12         12          -                      
+        missing/total bins:                                 0         12          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin glitch_cs_1c                                    1          1          -    Covered              
+        bin glitch_cs_2c                                    1          1          -    Covered              
+        bin glitch_sclk_1c                                  2          1          -    Covered              
+        bin glitch_sclk_2c                                  2          1          -    Covered              
+        bin glitch_mosi_1c                                  1          1          -    Covered              
+        bin glitch_mosi_2c                                  1          1          -    Covered              
+        bin burst_txload_c0                                 2          1          -    Covered              
+        bin burst_txload_c1                                 2          1          -    Covered              
+        bin tcsh0_cpha0                                     2          1          -    Covered              
+        bin tcsh0_cpha1                                     2          1          -    Covered              
+        bin premature_cs                                    1          1          -    Covered              
+        bin tx_empty_xfer                                   2          1          -    Covered              
+ TYPE /tb_top/u_cov/cg_system                         100.00%        100          -    Covered              
+    covered/total bins:                                     6          6          -                      
+    missing/total bins:                                     0          6          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_sys_scenarios                       100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance \/tb_top/u_cov/u_cg_system       100.00%        100          -    Covered              
+    covered/total bins:                                     6          6          -                      
+    missing/total bins:                                     0          6          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_sys_scenarios                       100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin stream_gt_16_master                             1          1          -    Covered              
+        bin stream_gt_16_slave                              1          1          -    Covered              
+        bin dyn_role_m2s                                    1          1          -    Covered              
+        bin dyn_role_s2m                                    1          1          -    Covered              
+        bin abort_spi_en0_master                            1          1          -    Covered              
+        bin abort_spi_en0_slave                             1          1          -    Covered              
+
+COVERGROUP COVERAGE:
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /tb_top/u_cov/cg_reset_icg                      100.00%        100          -    Covered              
+    covered/total bins:                                     8          8          -                      
+    missing/total bins:                                     0          8          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_reset_ctx                           100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_icg_modes                           100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance \/tb_top/u_cov/u_cg_reset_icg  
+                                                      100.00%        100          -    Covered              
+    covered/total bins:                                     8          8          -                      
+    missing/total bins:                                     0          8          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_reset_ctx                           100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin por_idle                                        1          1          -    Covered              
+        bin mid_master_xfer                                 1          1          -    Covered              
+        bin mid_slave_xfer                                  1          1          -    Covered              
+        bin mid_apb                                         1          1          -    Covered              
+    Coverpoint cp_icg_modes                           100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin idle_gate_off                                   1          1          -    Covered              
+        bin active_override_en1_gate0                       1          1          -    Covered              
+        bin safe_shutdown_d1                                1          1          -    Covered              
+        bin wakeup_from_gate0                               1          1          -    Covered              
+ TYPE /tb_top/u_cov/cg_apb_bus                        100.00%        100          -    Covered              
+    covered/total bins:                                    22         22          -                      
+    missing/total bins:                                     0         22          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_addr                                100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_pwrite                              100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_slverr                              100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross cp_addr_dir_err                             100.00%        100          -    Covered              
+        covered/total bins:                                12         12          -                      
+        missing/total bins:                                 0         12          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance \/tb_top/u_cov/u_cg_apb_bus      100.00%        100          -    Covered              
+    covered/total bins:                                    22         22          -                      
+    missing/total bins:                                     0         22          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_addr                                100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin ctrl                                         2091          1          -    Covered              
+        bin status                                       3418          1          -    Covered              
+        bin baud                                         1819          1          -    Covered              
+        bin txdata                                        561          1          -    Covered              
+        bin rxdata                                        444          1          -    Covered              
+        bin invalid                                        14          1          -    Covered              
+    Coverpoint cp_pwrite                              100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin rd                                           7286          1          -    Covered              
+        bin wr                                           1061          1          -    Covered              
+    Coverpoint cp_slverr                              100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin ok                                           8331          1          -    Covered              
+        bin err                                            16          1          -    Covered              
+    Cross cp_addr_dir_err                             100.00%        100          -    Covered              
+        covered/total bins:                                12         12          -                      
+        missing/total bins:                                 0         12          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <invalid,wr,err>                            7          1          -    Covered              
+            bin <rxdata,wr,err>                             1          1          -    Covered              
+            bin <invalid,rd,err>                            7          1          -    Covered              
+            bin <txdata,rd,err>                             1          1          -    Covered              
+            bin <status,wr,ok>                             15          1          -    Covered              
+            bin <txdata,wr,ok>                            560          1          -    Covered              
+            bin <baud,wr,ok>                               99          1          -    Covered              
+            bin <ctrl,wr,ok>                              379          1          -    Covered              
+            bin <rxdata,rd,ok>                            443          1          -    Covered              
+            bin <baud,rd,ok>                             1720          1          -    Covered              
+            bin <status,rd,ok>                           3403          1          -    Covered              
+            bin <ctrl,rd,ok>                             1712          1          -    Covered              
+        Illegal and Ignore Bins:
+            ignore_bin invalid_no_ok                        0                     -    ZERO                 
+            ignore_bin rxdata_illegal_combos                0                     -    ZERO                 
+            ignore_bin txdata_illegal_combos                0                     -    ZERO                 
+            ignore_bin rw_regs_no_err                       0                     -    ZERO                 
+ TYPE /tb_top/u_cov/cg_fifo_irq                       100.00%        100          -    Covered              
+    covered/total bins:                                    16         16          -                      
+    missing/total bins:                                     0         16          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_fifo_events                         100.00%        100          -    Covered              
+        covered/total bins:                                 8          8          -                      
+        missing/total bins:                                 0          8          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_overrun_irq                         100.00%        100          -    Covered              
+        covered/total bins:                                 8          8          -                      
+        missing/total bins:                                 0          8          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance \/tb_top/u_cov/u_cg_fifo_irq     100.00%        100          -    Covered              
+    covered/total bins:                                    16         16          -                      
+    missing/total bins:                                     0         16          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_fifo_events                         100.00%        100          -    Covered              
+        covered/total bins:                                 8          8          -                      
+        missing/total bins:                                 0          8          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin tx_full                                     11822          1          -    Covered              
+        bin tx_empty                                   180842          1          -    Covered              
+        bin tx_simul_rw                                     1          1          -    Covered              
+        bin tx_wrap                                        19          1          -    Covered              
+        bin rx_full                                       565          1          -    Covered              
+        bin rx_empty                                   236234          1          -    Covered              
+        bin rx_simul_rw                                     1          1          -    Covered              
+        bin rx_wrap                                        18          1          -    Covered              
+    Coverpoint cp_overrun_irq                         100.00%        100          -    Covered              
+        covered/total bins:                                 8          8          -                      
+        missing/total bins:                                 0          8          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin ovr_set                                         8          1          -    Covered              
+        bin ovr_w1c_clear                                   6          1          -    Covered              
+        bin ovr_hw_sw_collision                             1          1          -    Covered              
+        bin irq_tx_emp                                    180          1          -    Covered              
+        bin irq_rx_rdy                                    557          1          -    Covered              
+        bin irq_rx_ovr                                    200          1          -    Covered              
+        bin irq_multi_src                                  12          1          -    Covered              
+        bin irq_gated_by_spi_en0                           41          1          -    Covered              
+ TYPE /tb_top/u_cov/cg_spi_cfg                        100.00%        100          -    Covered              
+    covered/total bins:                                    87         87          -                      
+    missing/total bins:                                     0         87          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_role                                100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_cpol                                100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_cpha                                100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_data_len                            100.00%        100          -    Covered              
+        covered/total bins:                                 9          9          -                      
+        missing/total bins:                                 0          9          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross cx_role_mode_len                            100.00%        100          -    Covered              
+        covered/total bins:                                72         72          -                      
+        missing/total bins:                                 0         72          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance \/tb_top/u_cov/u_cg_spi_cfg      100.00%        100          -    Covered              
+    covered/total bins:                                    87         87          -                      
+    missing/total bins:                                     0         87          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_role                                100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin slave                                         148          1          -    Covered              
+        bin master                                        382          1          -    Covered              
+    Coverpoint cp_cpol                                100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin cpol0                                         449          1          -    Covered              
+        bin cpol1                                          81          1          -    Covered              
+    Coverpoint cp_cpha                                100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin cpha0                                         440          1          -    Covered              
+        bin cpha1                                          90          1          -    Covered              
+    Coverpoint cp_data_len                            100.00%        100          -    Covered              
+        covered/total bins:                                 9          9          -                      
+        missing/total bins:                                 0          9          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin len_1b                                         59          1          -    Covered              
+        bin len_2_7b                                       12          1          -    Covered              
+        bin len_8b                                        202          1          -    Covered              
+        bin len_9_15b                                       8          1          -    Covered              
+        bin len_16b                                       187          1          -    Covered              
+        bin len_17_23b                                      8          1          -    Covered              
+        bin len_24b                                        10          1          -    Covered              
+        bin len_25_31b                                      8          1          -    Covered              
+        bin len_32b                                        36          1          -    Covered              
+    Cross cx_role_mode_len                            100.00%        100          -    Covered              
+        covered/total bins:                                72         72          -                      
+        missing/total bins:                                 0         72          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <slave,cpol1,cpha1,len_32b>                 1          1          -    Covered              
+            bin <slave,cpol0,cpha1,len_32b>                 1          1          -    Covered              
+            bin <slave,cpol1,cpha0,len_32b>                 1          1          -    Covered              
+            bin <slave,cpol0,cpha0,len_32b>                 6          1          -    Covered              
+            bin <slave,cpol1,cpha1,len_25_31b>              1          1          -    Covered              
+            bin <slave,cpol0,cpha1,len_25_31b>              1          1          -    Covered              
+            bin <slave,cpol1,cpha0,len_25_31b>              1          1          -    Covered              
+            bin <slave,cpol0,cpha0,len_25_31b>              1          1          -    Covered              
+            bin <slave,cpol1,cpha1,len_24b>                 1          1          -    Covered              
+            bin <slave,cpol0,cpha1,len_24b>                 3          1          -    Covered              
+            bin <slave,cpol1,cpha0,len_24b>                 1          1          -    Covered              
+            bin <slave,cpol0,cpha0,len_24b>                 1          1          -    Covered              
+            bin <slave,cpol1,cpha1,len_17_23b>              1          1          -    Covered              
+            bin <slave,cpol0,cpha1,len_17_23b>              1          1          -    Covered              
+            bin <slave,cpol1,cpha0,len_17_23b>              1          1          -    Covered              
+            bin <slave,cpol0,cpha0,len_17_23b>              1          1          -    Covered              
+            bin <slave,cpol1,cpha1,len_16b>                12          1          -    Covered              
+            bin <slave,cpol0,cpha1,len_16b>                15          1          -    Covered              
+            bin <slave,cpol1,cpha0,len_16b>                10          1          -    Covered              
+            bin <slave,cpol1,cpha1,len_9_15b>               1          1          -    Covered              
+            bin <slave,cpol0,cpha1,len_9_15b>               1          1          -    Covered              
+            bin <slave,cpol1,cpha0,len_9_15b>               1          1          -    Covered              
+            bin <slave,cpol0,cpha0,len_9_15b>               1          1          -    Covered              
+            bin <slave,cpol1,cpha1,len_8b>                  1          1          -    Covered              
+            bin <slave,cpol0,cpha1,len_8b>                  1          1          -    Covered              
+            bin <slave,cpol1,cpha0,len_8b>                  1          1          -    Covered              
+            bin <slave,cpol0,cpha0,len_8b>                  6          1          -    Covered              
+            bin <slave,cpol1,cpha1,len_2_7b>                1          1          -    Covered              
+            bin <slave,cpol0,cpha1,len_2_7b>                1          1          -    Covered              
+            bin <slave,cpol1,cpha0,len_2_7b>                1          1          -    Covered              
+            bin <slave,cpol0,cpha0,len_2_7b>                1          1          -    Covered              
+            bin <slave,cpol1,cpha1,len_1b>                  3          1          -    Covered              
+            bin <slave,cpol0,cpha1,len_1b>                  3          1          -    Covered              
+            bin <slave,cpol1,cpha0,len_1b>                  3          1          -    Covered              
+            bin <slave,cpol0,cpha0,len_1b>                  3          1          -    Covered              
+            bin <master,cpol1,cpha1,len_32b>                1          1          -    Covered              
+            bin <master,cpol0,cpha1,len_32b>                1          1          -    Covered              
+            bin <master,cpol1,cpha0,len_32b>                1          1          -    Covered              
+            bin <master,cpol1,cpha1,len_25_31b>             1          1          -    Covered              
+            bin <master,cpol0,cpha1,len_25_31b>             1          1          -    Covered              
+            bin <master,cpol1,cpha0,len_25_31b>             1          1          -    Covered              
+            bin <master,cpol0,cpha0,len_25_31b>             1          1          -    Covered              
+            bin <master,cpol1,cpha1,len_24b>                1          1          -    Covered              
+            bin <master,cpol0,cpha1,len_24b>                1          1          -    Covered              
+            bin <master,cpol1,cpha0,len_24b>                1          1          -    Covered              
+            bin <master,cpol0,cpha0,len_24b>                1          1          -    Covered              
+            bin <master,cpol1,cpha1,len_17_23b>             1          1          -    Covered              
+            bin <master,cpol0,cpha1,len_17_23b>             1          1          -    Covered              
+            bin <master,cpol1,cpha0,len_17_23b>             1          1          -    Covered              
+            bin <master,cpol0,cpha0,len_17_23b>             1          1          -    Covered              
+            bin <master,cpol1,cpha1,len_16b>                8          1          -    Covered              
+            bin <master,cpol0,cpha1,len_16b>                8          1          -    Covered              
+            bin <master,cpol1,cpha1,len_9_15b>              1          1          -    Covered              
+            bin <master,cpol0,cpha1,len_9_15b>              1          1          -    Covered              
+            bin <master,cpol1,cpha0,len_9_15b>              1          1          -    Covered              
+            bin <master,cpol0,cpha0,len_9_15b>              1          1          -    Covered              
+            bin <master,cpol1,cpha1,len_8b>                 1          1          -    Covered              
+            bin <master,cpol0,cpha1,len_8b>                 4          1          -    Covered              
+            bin <master,cpol1,cpha0,len_8b>                 3          1          -    Covered              
+            bin <master,cpol1,cpha1,len_2_7b>               2          1          -    Covered              
+            bin <master,cpol0,cpha1,len_2_7b>               2          1          -    Covered              
+            bin <master,cpol1,cpha0,len_2_7b>               2          1          -    Covered              
+            bin <master,cpol0,cpha0,len_2_7b>               2          1          -    Covered              
+            bin <master,cpol1,cpha1,len_1b>                 1          1          -    Covered              
+            bin <master,cpol0,cpha1,len_1b>                 5          1          -    Covered              
+            bin <master,cpol1,cpha0,len_1b>                 1          1          -    Covered              
+            bin <master,cpol0,cpha0,len_32b>               24          1          -    Covered              
+            bin <master,cpol0,cpha0,len_8b>               185          1          -    Covered              
+            bin <master,cpol1,cpha0,len_16b>               11          1          -    Covered              
+            bin <master,cpol0,cpha0,len_16b>               64          1          -    Covered              
+            bin <slave,cpol0,cpha0,len_16b>                59          1          -    Covered              
+            bin <master,cpol0,cpha0,len_1b>                40          1          -    Covered              
+ TYPE /tb_top/u_cov/cg_spi_master                     100.00%        100          -    Covered              
+    covered/total bins:                                    13         13          -                      
+    missing/total bins:                                     0         13          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_cs_sel                              100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_divisor                             100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_cs_baud_burst                       100.00%        100          -    Covered              
+        covered/total bins:                                 5          5          -                      
+        missing/total bins:                                 0          5          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance \/tb_top/u_cov/u_cg_spi_master  
+                                                      100.00%        100          -    Covered              
+    covered/total bins:                                    13         13          -                      
+    missing/total bins:                                     0         13          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_cs_sel                              100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin cs0                                           376          1          -    Covered              
+        bin cs1                                             2          1          -    Covered              
+        bin cs2                                             1          1          -    Covered              
+        bin cs3                                             3          1          -    Covered              
+    Coverpoint cp_divisor                             100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin clamped_0_3                                     4          1          -    Covered              
+        bin min_4                                         350          1          -    Covered              
+        bin mid_5_50                                       27          1          -    Covered              
+        bin high_bit_8001                                   1          1          -    Covered              
+    Coverpoint cp_cs_baud_burst                       100.00%        100          -    Covered              
+        covered/total bins:                                 5          5          -                      
+        missing/total bins:                                 0          5          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin dyn_reduce                                      1          1          -    Covered              
+        bin div_high_bit                                    1          1          -    Covered              
+        bin burst_cpha0                                     2          1          -    Covered              
+        bin burst_cpha1                                     2          1          -    Covered              
+        bin gap_sat_ffff                                    1          1          -    Covered              
+ TYPE /tb_top/u_cov/cg_spi_slave                      100.00%        100          -    Covered              
+    covered/total bins:                                    12         12          -                      
+    missing/total bins:                                     0         12          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_slave_corners                       100.00%        100          -    Covered              
+        covered/total bins:                                12         12          -                      
+        missing/total bins:                                 0         12          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance \/tb_top/u_cov/u_cg_spi_slave  
+                                                      100.00%        100          -    Covered              
+    covered/total bins:                                    12         12          -                      
+    missing/total bins:                                     0         12          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_slave_corners                       100.00%        100          -    Covered              
+        covered/total bins:                                12         12          -                      
+        missing/total bins:                                 0         12          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin glitch_cs_1c                                    1          1          -    Covered              
+        bin glitch_cs_2c                                    1          1          -    Covered              
+        bin glitch_sclk_1c                                  2          1          -    Covered              
+        bin glitch_sclk_2c                                  2          1          -    Covered              
+        bin glitch_mosi_1c                                  1          1          -    Covered              
+        bin glitch_mosi_2c                                  1          1          -    Covered              
+        bin burst_txload_c0                                 2          1          -    Covered              
+        bin burst_txload_c1                                 2          1          -    Covered              
+        bin tcsh0_cpha0                                     2          1          -    Covered              
+        bin tcsh0_cpha1                                     2          1          -    Covered              
+        bin premature_cs                                    1          1          -    Covered              
+        bin tx_empty_xfer                                   2          1          -    Covered              
+ TYPE /tb_top/u_cov/cg_system                         100.00%        100          -    Covered              
+    covered/total bins:                                     6          6          -                      
+    missing/total bins:                                     0          6          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_sys_scenarios                       100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance \/tb_top/u_cov/u_cg_system       100.00%        100          -    Covered              
+    covered/total bins:                                     6          6          -                      
+    missing/total bins:                                     0          6          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_sys_scenarios                       100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin stream_gt_16_master                             1          1          -    Covered              
+        bin stream_gt_16_slave                              1          1          -    Covered              
+        bin dyn_role_m2s                                    1          1          -    Covered              
+        bin dyn_role_s2m                                    1          1          -    Covered              
+        bin abort_spi_en0_master                            1          1          -    Covered              
+        bin abort_spi_en0_slave                             1          1          -    Covered              
+
+TOTAL COVERGROUP COVERAGE: 100.00%  COVERGROUP TYPES: 7
+
+ASSERTION RESULTS:
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/tb_top/u_dut/u_sva/sva_rst_defaults
+                     filelist/../../tb/sva/apb_spi_sva.sv(134)
+                                                        0          6
+/tb_top/u_dut/u_sva/sva_rst_defaults_sync
+                     filelist/../../tb/sva/apb_spi_sva.sv(146)
+                                                        0          6
+/tb_top/u_dut/u_sva/sva_icg_low_phase
+                     filelist/../../tb/sva/apb_spi_sva.sv(155)
+                                                        0          6
+/tb_top/u_dut/u_sva/sva_icg
+                     filelist/../../tb/sva/apb_spi_sva.sv(165)
+                                                        0          6
+/tb_top/u_dut/u_sva/sva_icg_en_override
+                     filelist/../../tb/sva/apb_spi_sva.sv(175)
+                                                        0          6
+/tb_top/u_dut/u_sva/sva_icg_spi_en_d1
+                     filelist/../../tb/sva/apb_spi_sva.sv(185)
+                                                        0          3
+/tb_top/u_dut/u_sva/sva_apb_pready_const
+                     filelist/../../tb/sva/apb_spi_sva.sv(199)
+                                                        0          6
+/tb_top/u_dut/u_sva/sva_apb_slverr_phase
+                     filelist/../../tb/sva/apb_spi_sva.sv(209)
+                                                        0          6
+/tb_top/u_dut/u_sva/sva_reg_reserved_zero
+                     filelist/../../tb/sva/apb_spi_sva.sv(221)
+                                                        0          6
+/tb_top/u_dut/u_sva/sva_fifo_flag_excl
+                     filelist/../../tb/sva/apb_spi_sva.sv(235)
+                                                        0          6
+/tb_top/u_dut/u_sva/sva_fifo_no_pop_empty
+                     filelist/../../tb/sva/apb_spi_sva.sv(245)
+                                                        0          6
+/tb_top/u_dut/u_sva/sva_rx_overrun_hw_prio
+                     filelist/../../tb/sva/apb_spi_sva.sv(254)
+                                                        0          3
+/tb_top/u_dut/u_sva/sva_irq_gate_spi_en
+                     filelist/../../tb/sva/apb_spi_sva.sv(265)
+                                                        0          6
+/tb_top/u_dut/u_sva/sva_m_sclk_idle_cpol
+                     filelist/../../tb/sva/apb_spi_sva.sv(280)
+                                                        0          6
+/tb_top/u_dut/u_sva/sva_m_cs_onehot
+                     filelist/../../tb/sva/apb_spi_sva.sv(289)
+                                                        0          6
+/tb_top/u_dut/u_sva/sva_cs_idle_when_dis
+                     filelist/../../tb/sva/apb_spi_sva.sv(298)
+                                                        0          6
+/tb_top/u_dut/u_sva/sva_m_cs_gap_min
+                     filelist/../../tb/sva/apb_spi_sva.sv(308)
+                                                        0          4
+/tb_top/u_dut/u_sva/sva_baud_eff_min
+                     filelist/../../tb/sva/apb_spi_sva.sv(318)
+                                                        0          6
+/tb_top/u_dut/u_sva/sva_serial_gate_en
+                     filelist/../../tb/sva/apb_spi_sva.sv(328)
+                                                        0          6
+/tb_top/u_dut/u_sva/sva_sclk_edges_excl
+                     filelist/../../tb/sva/apb_spi_sva.sv(338)
+                                                        0          6
+
+Total Coverage By Instance (filtered view): 100.00%
+

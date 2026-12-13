@@ -1,0 +1,50 @@
+# End time: 23:54:36 on Dec 13,2026, Elapsed time: 0:00:06
+# Errors: 0, Warnings: 0
+# cov/ucdb/merged_all.ucdb
+# QuestaSim-64 vcover 2024.1 Coverage Utility 2024.02 Feb  1 2024
+# Start time: 23:54:36 on Dec 13,2026
+# vcover merge -out cov/ucdb/merged_all.ucdb cov/ucdb/BI01.ucdb cov/ucdb/BI02.ucdb cov/ucdb/BI03.ucdb cov/ucdb/BI04.ucdb cov/ucdb/BI05.ucdb cov/ucdb/BI06.ucdb 
+# QuestaSim-64 vcover 2024.1 Coverage Utility 2024.02 Feb  1 2024
+# Merging file cov/ucdb/BI01.ucdb
+# Merging file cov/ucdb/BI02.ucdb
+# Merging file cov/ucdb/BI03.ucdb
+# Merging file cov/ucdb/BI04.ucdb
+# Merging file cov/ucdb/BI05.ucdb
+# Merging file cov/ucdb/BI06.ucdb
+# Writing merged result to cov/ucdb/merged_all.ucdb
+# 
+# End time: 23:54:37 on Dec 13,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# coverage read -dataset merged_all cov/ucdb/merged_all.ucdb
+# cov/ucdb/merged_all.ucdb opened as coverage dataset "merged_all"
+# QuestaSim-64 vcover 2024.1 Coverage Utility 2024.02 Feb  1 2024
+# Start time: 23:54:39 on Dec 13,2026
+# vcover report -summary -code bcesf -cvg -assert -output cov/cov_summary.txt cov/ucdb/merged_all.ucdb 
+# Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+# Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+# End time: 23:54:39 on Dec 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vcover 2024.1 Coverage Utility 2024.02 Feb  1 2024
+# Start time: 23:54:39 on Dec 13,2026
+# vcover report -details -code bcesf -cvg -assert -output cov/cov_details.txt cov/ucdb/merged_all.ucdb 
+# Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+# Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+# End time: 23:54:39 on Dec 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vcover 2024.1 Coverage Utility 2024.02 Feb  1 2024
+# Start time: 23:54:39 on Dec 13,2026
+# vcover report -html -htmldir cov/cov_html -code bcesf -cvg -assert cov/ucdb/merged_all.ucdb 
+# Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+# Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+# ** Warning: (vcover-19053) Option '-htmldir' has been deprecated. Please use option '-output' instead.
+# 
+# End time: 23:54:40 on Dec 13,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 1
+# ======================================================================
+#   HOAN TAT REGRESSION & COVERAGE CLOSURE!
+#   - Logs        : Code/sim/logs/ (compile, BI01..BI06, cov_merge)
+#   - Merged UCDB : Code/sim/cov/ucdb/merged_all.ucdb
+#   - Summary TXT : Code/sim/cov/cov_summary.txt
+#   - Details TXT : Code/sim/cov/cov_details.txt
+#   - HTML Report : Code/sim/cov/cov_html/index.html
+# ======================================================================
