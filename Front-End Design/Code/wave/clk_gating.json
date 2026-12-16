@@ -1,0 +1,72 @@
+{
+  "signal": [
+    [
+      "Inputs",
+      {
+        "name": "PCLK",
+        "wave": "P.......",
+        "period": 2
+      },
+      {
+        "name": "CLK_GATE_EN",
+        "wave": "0....1.......0.....1.......0....",
+        "period": 0.5,
+        "node": ".....a.......c.....e.......g...."
+      }
+    ],
+    {},
+    [
+      "Internal",
+      {
+        "name": "en_latched",
+        "wave": "0.....1.......0....1.......0....",
+        "period": 0.5,
+        "node": "......b.......d....f.......h...."
+      }
+    ],
+    {},
+    [
+      "Output",
+      {
+        "name": "gated_clk",
+        "wave": "0.......1.0.1.0.....1.0.1.0.....",
+        "period": 0.5
+      }
+    ],
+    {},
+    {
+      "name": "Mode",
+      "wave": "2.345.34245..42.",
+      "data": [
+        "Gated",
+        "Hold",
+        "Cap 1",
+        "Active",
+        "Hold",
+        "Cap 0",
+        "Off",
+        "Pass 1",
+        "Active",
+        "Pass 0",
+        "Gated"
+      ]
+    }
+  ],
+  "edge": [
+    "a~>b Latched at PCLK=0",
+    "c~>d Hold while PCLK=1",
+    "e->f Transparent",
+    "g->h Transparent"
+  ],
+  "head": {
+    "text": "clk_gating.v — Glitch-Free ICG (Active-Low D-Latch + AND)",
+    "tick": 0,
+    "every": 2
+  },
+  "foot": {
+    "text": "en_latched updates only when PCLK == 0; gated_clk = PCLK & en_latched"
+  },
+  "config": {
+    "hscale": 1
+  }
+}

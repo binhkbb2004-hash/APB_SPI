@@ -1,8 +1,12 @@
 Diagram/
 Waveform/
+Document_Cadence/
 cov_html/
 ucdb/
 work/
 modelsim.ini
 vsim.wlf
+genus.cmd
+genus.log
+script_layout_innovus.txt
 Note_ĐATN.docx

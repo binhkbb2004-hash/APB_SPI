@@ -5,9 +5,10 @@
 # ======================================================================
 # QuestaSim-64 vmap 2024.1 Lib Mapping Utility 2024.02 Feb  1 2024
 # vmap work work 
+# Copying C:/questasim64_2024.1/win64/../modelsim.ini to modelsim.ini
 # Modifying modelsim.ini
 # QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
-# Start time: 23:53:54 on Dec 13,2026
+# Start time: 10:47:48 on Dec 15,2026
 # vlog -reportprogress 300 -timescale 1ns/1ps "+cover=bcesf" -F filelist/rtl_filelist.f 
 # -- Compiling module reset_sync
 # -- Compiling module clk_gating
@@ -28,10 +29,10 @@
 # 
 # Top level modules:
 # 	APB_SPI_top
-# End time: 23:53:54 on Dec 13,2026, Elapsed time: 0:00:00
+# End time: 10:47:48 on Dec 15,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
-# Start time: 23:53:54 on Dec 13,2026
+# Start time: 10:47:48 on Dec 15,2026
 # vlog -reportprogress 300 -timescale 1ns/1ps -F filelist/tb_filelist.f 
 # -- Compiling package tb_pkg
 # -- Compiling interface apb_master_bfm
@@ -44,6 +45,6 @@
 # 
 # Top level modules:
 # 	tb_top
-# End time: 23:53:55 on Dec 13,2026, Elapsed time: 0:00:01
+# End time: 10:47:48 on Dec 15,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # BI01 BI02 BI03 BI04 BI05 BI06

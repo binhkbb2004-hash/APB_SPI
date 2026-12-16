@@ -2,7 +2,7 @@
 #   Dang chay BI01 -> logs/BI01.log & cov/ucdb/BI01.ucdb
 # ----------------------------------------------------------------------
 # vsim -coverage -voptargs=""+acc"" "+TEST=BI01" "+VERBOSE=0" work.tb_top 
-# Start time: 23:53:55 on Dec 13,2026
+# Start time: 10:47:48 on Dec 15,2026
 # ** Note: (vsim-3812) Design is being optimized...
 # ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
 # Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.

@@ -1,0 +1,523 @@
+
+ 	 Check Design Report (c)
+	 ------------------- 
+No subdesign's name is greater than 1.5k in length.
+
+ Feedthrough Module(s)
+ -------------------------
+No feed through module in 'APB_SPI_top'
+
+  Unresolved References & Empty Modules
+  ------------------------------------- 
+No unresolved references in design 'APB_SPI_top'
+
+No empty modules in design 'APB_SPI_top'
+
+ Unloaded Pin(s), Port(s)
+ -------------------------
+No unloaded sequential element in 'APB_SPI_top'
+
+design 'APB_SPI_top' has the following unloaded port(s)
+port:APB_SPI_top/PADDR[31]
+port:APB_SPI_top/PADDR[30]
+port:APB_SPI_top/PADDR[29]
+port:APB_SPI_top/PADDR[28]
+port:APB_SPI_top/PADDR[27]
+port:APB_SPI_top/PADDR[26]
+port:APB_SPI_top/PADDR[25]
+port:APB_SPI_top/PADDR[24]
+port:APB_SPI_top/PADDR[23]
+port:APB_SPI_top/PADDR[22]
+port:APB_SPI_top/PADDR[21]
+port:APB_SPI_top/PADDR[20]
+port:APB_SPI_top/PADDR[19]
+port:APB_SPI_top/PADDR[18]
+port:APB_SPI_top/PADDR[17]
+port:APB_SPI_top/PADDR[16]
+port:APB_SPI_top/PADDR[15]
+port:APB_SPI_top/PADDR[14]
+port:APB_SPI_top/PADDR[13]
+port:APB_SPI_top/PADDR[12]
+port:APB_SPI_top/PADDR[11]
+port:APB_SPI_top/PADDR[10]
+port:APB_SPI_top/PADDR[9]
+port:APB_SPI_top/PADDR[8]
+Total number of unloaded ports in design 'APB_SPI_top' : 24
+
+ Unloaded Combinational Pin(s)
+ -------------------------------
+No unloaded combinational element in 'APB_SPI_top'
+
+ Assigns
+ ------- 
+Encountered an assign statement at hport 'hport:APB_SPI_top/u_apb_interface/u_apb_decoder/PREADY' in module APB_decoder
+Encountered an assign statement at hport 'hport:APB_SPI_top/u_apb_interface/u_register_bank/reg_rdata[31]' in module register_bank
+Encountered an assign statement at hport 'hport:APB_SPI_top/u_apb_interface/u_register_bank/reg_rdata[30]' in module register_bank
+Encountered an assign statement at hport 'hport:APB_SPI_top/u_apb_interface/u_register_bank/reg_rdata[29]' in module register_bank
+Encountered an assign statement at hport 'hport:APB_SPI_top/u_apb_interface/u_register_bank/reg_rdata[28]' in module register_bank
+Encountered an assign statement at hport 'hport:APB_SPI_top/u_apb_interface/u_register_bank/reg_rdata[27]' in module register_bank
+Encountered an assign statement at hport 'hport:APB_SPI_top/u_apb_interface/u_register_bank/reg_rdata[26]' in module register_bank
+Encountered an assign statement at hport 'hport:APB_SPI_top/u_apb_interface/u_register_bank/reg_rdata[25]' in module register_bank
+Encountered an assign statement at hport 'hport:APB_SPI_top/u_apb_interface/u_register_bank/reg_rdata[24]' in module register_bank
+Encountered an assign statement at hport 'hport:APB_SPI_top/u_apb_interface/u_register_bank/reg_rdata[23]' in module register_bank
+Encountered an assign statement at hport 'hport:APB_SPI_top/u_apb_interface/u_register_bank/reg_rdata[22]' in module register_bank
+Encountered an assign statement at hport 'hport:APB_SPI_top/u_apb_interface/u_register_bank/reg_rdata[21]' in module register_bank
+Encountered an assign statement at hport 'hport:APB_SPI_top/u_apb_interface/u_register_bank/reg_rdata[20]' in module register_bank
+Encountered an assign statement at hport 'hport:APB_SPI_top/u_apb_interface/u_register_bank/reg_rdata[19]' in module register_bank
+Encountered an assign statement at hport 'hport:APB_SPI_top/u_apb_interface/u_register_bank/reg_rdata[18]' in module register_bank
+Encountered an assign statement at hport 'hport:APB_SPI_top/u_apb_interface/u_register_bank/reg_rdata[17]' in module register_bank
+Encountered an assign statement at hport 'hport:APB_SPI_top/u_apb_interface/u_register_bank/reg_rdata[16]' in module register_bank
+Encountered an assign statement at hport 'hport:APB_SPI_top/u_apb_interface/u_tx_fifo/ctl_wr_ptr_56_13/out_0[0]' in module case_box_61
+Encountered an assign statement at hport 'hport:APB_SPI_top/u_apb_interface/u_rx_fifo/ctl_wr_ptr_56_13/out_0[0]' in module case_box_82
+Total number of assign statements in design 'APB_SPI_top' : 19
+
+ Undriven Port(s)/Pin(s)
+ ------------------------
+No undriven combinational pin in 'APB_SPI_top'
+
+No undriven sequential pin in 'APB_SPI_top'
+
+No undriven hierarchical pin in 'APB_SPI_top'
+
+No undriven port in 'APB_SPI_top'
+
+ Multidriven Port(s)/Pin(s)
+--------------------------
+
+No multidriven combinational pin in 'APB_SPI_top'
+
+No multidriven sequential pin in 'APB_SPI_top'
+
+No multidriven hierarchical pin in 'APB_SPI_top'
+
+No multidriven ports in 'APB_SPI_top'
+
+No multidriven unloaded nets in 'APB_SPI_top'
+
+  Constant Pin(s)
+  ----------------
+No constant combinational pin(s) in design 'APB_SPI_top'
+
+No constant sequential pin(s) in design 'APB_SPI_top'
+
+design 'APB_SPI_top' has the following constant input hierarchical pin(s)
+hpin:APB_SPI_top/u_apb_interface/u_apb_decoder/mux_86_54/in_0[31] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_apb_decoder/mux_86_54/in_0[30] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_apb_decoder/mux_86_54/in_0[29] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_apb_decoder/mux_86_54/in_0[28] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_apb_decoder/mux_86_54/in_0[27] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_apb_decoder/mux_86_54/in_0[26] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_apb_decoder/mux_86_54/in_0[25] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_apb_decoder/mux_86_54/in_0[24] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_apb_decoder/mux_86_54/in_0[23] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_apb_decoder/mux_86_54/in_0[22] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_apb_decoder/mux_86_54/in_0[21] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_apb_decoder/mux_86_54/in_0[20] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_apb_decoder/mux_86_54/in_0[19] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_apb_decoder/mux_86_54/in_0[18] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_apb_decoder/mux_86_54/in_0[17] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_apb_decoder/mux_86_54/in_0[16] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_apb_decoder/mux_86_54/in_0[15] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_apb_decoder/mux_86_54/in_0[14] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_apb_decoder/mux_86_54/in_0[13] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_apb_decoder/mux_86_54/in_0[12] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_apb_decoder/mux_86_54/in_0[11] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_apb_decoder/mux_86_54/in_0[10] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_apb_decoder/mux_86_54/in_0[9] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_apb_decoder/mux_86_54/in_0[8] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_apb_decoder/mux_86_54/in_0[7] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_apb_decoder/mux_86_54/in_0[6] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_apb_decoder/mux_86_54/in_0[5] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_apb_decoder/mux_86_54/in_0[4] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_apb_decoder/mux_86_54/in_0[3] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_apb_decoder/mux_86_54/in_0[2] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_apb_decoder/mux_86_54/in_0[1] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_apb_decoder/mux_86_54/in_0[0] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_register_bank/mux_reg_rdata_144_15/in_0[15] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_register_bank/mux_reg_rdata_144_15/in_0[14] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_register_bank/mux_reg_rdata_144_15/in_1[15] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_register_bank/mux_reg_rdata_144_15/in_1[14] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_register_bank/mux_reg_rdata_144_15/in_1[13] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_register_bank/mux_reg_rdata_144_15/in_1[12] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_register_bank/mux_reg_rdata_144_15/in_1[11] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_register_bank/mux_reg_rdata_144_15/in_1[10] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_register_bank/mux_reg_rdata_144_15/in_1[9] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_register_bank/mux_reg_rdata_144_15/in_1[8] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_register_bank/mux_reg_rdata_144_15/in_1[7] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_register_bank/mux_reg_rdata_144_15/in_1[6] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_register_bank/mux_reg_rdata_144_15/in_3[15] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_register_bank/mux_reg_rdata_144_15/in_3[14] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_register_bank/mux_reg_rdata_144_15/in_3[13] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_register_bank/mux_reg_rdata_144_15/in_3[12] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_register_bank/mux_reg_rdata_144_15/in_3[11] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_register_bank/mux_reg_rdata_144_15/in_3[10] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_register_bank/mux_reg_rdata_144_15/in_3[9] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_register_bank/mux_reg_rdata_144_15/in_3[8] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_register_bank/mux_reg_rdata_144_15/in_3[7] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_register_bank/mux_reg_rdata_144_15/in_3[6] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_register_bank/mux_reg_rdata_144_15/in_3[5] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_register_bank/mux_reg_rdata_144_15/in_3[4] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_register_bank/mux_reg_rdata_144_15/in_3[3] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_register_bank/mux_reg_rdata_144_15/in_3[2] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_register_bank/mux_reg_rdata_144_15/in_3[1] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_register_bank/mux_reg_rdata_144_15/in_3[0] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_tx_fifo/add_71_34/B 	 (fanout : 2)
+hpin:APB_SPI_top/u_apb_interface/u_tx_fifo/add_74_34/B 	 (fanout : 2)
+hpin:APB_SPI_top/u_apb_interface/u_tx_fifo/mux_92_23/in_1[31] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_tx_fifo/mux_92_23/in_1[30] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_tx_fifo/mux_92_23/in_1[29] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_tx_fifo/mux_92_23/in_1[28] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_tx_fifo/mux_92_23/in_1[27] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_tx_fifo/mux_92_23/in_1[26] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_tx_fifo/mux_92_23/in_1[25] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_tx_fifo/mux_92_23/in_1[24] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_tx_fifo/mux_92_23/in_1[23] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_tx_fifo/mux_92_23/in_1[22] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_tx_fifo/mux_92_23/in_1[21] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_tx_fifo/mux_92_23/in_1[20] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_tx_fifo/mux_92_23/in_1[19] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_tx_fifo/mux_92_23/in_1[18] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_tx_fifo/mux_92_23/in_1[17] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_tx_fifo/mux_92_23/in_1[16] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_tx_fifo/mux_92_23/in_1[15] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_tx_fifo/mux_92_23/in_1[14] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_tx_fifo/mux_92_23/in_1[13] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_tx_fifo/mux_92_23/in_1[12] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_tx_fifo/mux_92_23/in_1[11] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_tx_fifo/mux_92_23/in_1[10] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_tx_fifo/mux_92_23/in_1[9] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_tx_fifo/mux_92_23/in_1[8] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_tx_fifo/mux_92_23/in_1[7] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_tx_fifo/mux_92_23/in_1[6] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_tx_fifo/mux_92_23/in_1[5] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_tx_fifo/mux_92_23/in_1[4] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_tx_fifo/mux_92_23/in_1[3] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_tx_fifo/mux_92_23/in_1[2] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_tx_fifo/mux_92_23/in_1[1] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_tx_fifo/mux_92_23/in_1[0] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_rx_fifo/add_72_34/B 	 (fanout : 2)
+hpin:APB_SPI_top/u_apb_interface/u_rx_fifo/add_75_34/B 	 (fanout : 2)
+hpin:APB_SPI_top/u_apb_interface/u_rx_fifo/mux_93_28/in_1[31] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_rx_fifo/mux_93_28/in_1[30] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_rx_fifo/mux_93_28/in_1[29] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_rx_fifo/mux_93_28/in_1[28] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_rx_fifo/mux_93_28/in_1[27] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_rx_fifo/mux_93_28/in_1[26] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_rx_fifo/mux_93_28/in_1[25] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_rx_fifo/mux_93_28/in_1[24] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_rx_fifo/mux_93_28/in_1[23] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_rx_fifo/mux_93_28/in_1[22] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_rx_fifo/mux_93_28/in_1[21] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_rx_fifo/mux_93_28/in_1[20] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_rx_fifo/mux_93_28/in_1[19] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_rx_fifo/mux_93_28/in_1[18] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_rx_fifo/mux_93_28/in_1[17] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_rx_fifo/mux_93_28/in_1[16] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_rx_fifo/mux_93_28/in_1[15] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_rx_fifo/mux_93_28/in_1[14] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_rx_fifo/mux_93_28/in_1[13] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_rx_fifo/mux_93_28/in_1[12] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_rx_fifo/mux_93_28/in_1[11] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_rx_fifo/mux_93_28/in_1[10] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_rx_fifo/mux_93_28/in_1[9] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_rx_fifo/mux_93_28/in_1[8] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_rx_fifo/mux_93_28/in_1[7] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_rx_fifo/mux_93_28/in_1[6] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_rx_fifo/mux_93_28/in_1[5] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_rx_fifo/mux_93_28/in_1[4] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_rx_fifo/mux_93_28/in_1[3] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_rx_fifo/mux_93_28/in_1[2] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_rx_fifo/mux_93_28/in_1[1] 	 (fanout : 1)
+hpin:APB_SPI_top/u_apb_interface/u_rx_fifo/mux_93_28/in_1[0] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_input_conditioner/gte_113_29/B[1] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_input_conditioner/gte_113_29/B[0] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_input_conditioner/lte_115_38/B 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_input_conditioner/gte_120_31/B[1] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_input_conditioner/gte_120_31/B[0] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_input_conditioner/lte_122_40/B 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_input_conditioner/gte_127_31/B[1] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_input_conditioner/gte_127_31/B[0] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_input_conditioner/lte_129_40/B 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_input_conditioner/add_96_55/A[2] 	 (fanout : 2)
+hpin:APB_SPI_top/u_spi_core/u_input_conditioner/add_96_55/A[1] 	 (fanout : 2)
+hpin:APB_SPI_top/u_spi_core/u_input_conditioner/add_96_55/B[2] 	 (fanout : 2)
+hpin:APB_SPI_top/u_spi_core/u_input_conditioner/add_96_55/B[1] 	 (fanout : 2)
+hpin:APB_SPI_top/u_spi_core/u_input_conditioner/add_96_84/B[2] 	 (fanout : 2)
+hpin:APB_SPI_top/u_spi_core/u_input_conditioner/add_96_84/B[1] 	 (fanout : 2)
+hpin:APB_SPI_top/u_spi_core/u_input_conditioner/add_97_55/B[2] 	 (fanout : 2)
+hpin:APB_SPI_top/u_spi_core/u_input_conditioner/add_97_55/B[1] 	 (fanout : 2)
+hpin:APB_SPI_top/u_spi_core/u_input_conditioner/add_99_55/A[2] 	 (fanout : 2)
+hpin:APB_SPI_top/u_spi_core/u_input_conditioner/add_99_55/A[1] 	 (fanout : 2)
+hpin:APB_SPI_top/u_spi_core/u_input_conditioner/add_99_55/B[2] 	 (fanout : 2)
+hpin:APB_SPI_top/u_spi_core/u_input_conditioner/add_99_55/B[1] 	 (fanout : 2)
+hpin:APB_SPI_top/u_spi_core/u_input_conditioner/add_99_84/B[2] 	 (fanout : 2)
+hpin:APB_SPI_top/u_spi_core/u_input_conditioner/add_99_84/B[1] 	 (fanout : 2)
+hpin:APB_SPI_top/u_spi_core/u_input_conditioner/add_100_55/B[2] 	 (fanout : 2)
+hpin:APB_SPI_top/u_spi_core/u_input_conditioner/add_100_55/B[1] 	 (fanout : 2)
+hpin:APB_SPI_top/u_spi_core/u_input_conditioner/add_102_55/A[2] 	 (fanout : 2)
+hpin:APB_SPI_top/u_spi_core/u_input_conditioner/add_102_55/A[1] 	 (fanout : 2)
+hpin:APB_SPI_top/u_spi_core/u_input_conditioner/add_102_55/B[2] 	 (fanout : 2)
+hpin:APB_SPI_top/u_spi_core/u_input_conditioner/add_102_55/B[1] 	 (fanout : 2)
+hpin:APB_SPI_top/u_spi_core/u_input_conditioner/add_102_84/B[2] 	 (fanout : 2)
+hpin:APB_SPI_top/u_spi_core/u_input_conditioner/add_102_84/B[1] 	 (fanout : 2)
+hpin:APB_SPI_top/u_spi_core/u_input_conditioner/add_103_55/B[2] 	 (fanout : 2)
+hpin:APB_SPI_top/u_spi_core/u_input_conditioner/add_103_55/B[1] 	 (fanout : 2)
+hpin:APB_SPI_top/u_spi_core/u_baud_gen/sub_60_42/B 	 (fanout : 2)
+hpin:APB_SPI_top/u_spi_core/u_baud_gen/add_74_38/B 	 (fanout : 2)
+hpin:APB_SPI_top/u_spi_core/u_baud_gen/lt_51_39/B[2] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_baud_gen/lt_51_39/B[1] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_baud_gen/lt_51_39/B[0] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_baud_gen/mux_51_39/in_1[15] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_baud_gen/mux_51_39/in_1[14] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_baud_gen/mux_51_39/in_1[13] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_baud_gen/mux_51_39/in_1[12] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_baud_gen/mux_51_39/in_1[11] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_baud_gen/mux_51_39/in_1[10] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_baud_gen/mux_51_39/in_1[9] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_baud_gen/mux_51_39/in_1[8] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_baud_gen/mux_51_39/in_1[7] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_baud_gen/mux_51_39/in_1[6] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_baud_gen/mux_51_39/in_1[5] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_baud_gen/mux_51_39/in_1[4] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_baud_gen/mux_51_39/in_1[3] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_baud_gen/mux_51_39/in_1[2] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_baud_gen/mux_51_39/in_1[1] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_baud_gen/mux_51_39/in_1[0] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_baud_gen/mux_baud_cnt_70_22/in_1[15] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_baud_gen/mux_baud_cnt_70_22/in_1[14] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_baud_gen/mux_baud_cnt_70_22/in_1[13] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_baud_gen/mux_baud_cnt_70_22/in_1[12] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_baud_gen/mux_baud_cnt_70_22/in_1[11] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_baud_gen/mux_baud_cnt_70_22/in_1[10] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_baud_gen/mux_baud_cnt_70_22/in_1[9] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_baud_gen/mux_baud_cnt_70_22/in_1[8] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_baud_gen/mux_baud_cnt_70_22/in_1[7] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_baud_gen/mux_baud_cnt_70_22/in_1[6] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_baud_gen/mux_baud_cnt_70_22/in_1[5] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_baud_gen/mux_baud_cnt_70_22/in_1[4] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_baud_gen/mux_baud_cnt_70_22/in_1[3] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_baud_gen/mux_baud_cnt_70_22/in_1[2] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_baud_gen/mux_baud_cnt_70_22/in_1[1] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_baud_gen/mux_baud_cnt_70_22/in_1[0] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_slave_select/mux_cs_out_next_43_19/in_0[3] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_slave_select/mux_cs_out_next_43_19/in_0[2] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_slave_select/mux_cs_out_next_43_19/in_0[1] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_slave_select/mux_cs_out_next_43_19/in_0[0] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_slave_select/mux_cs_out_next_43_19/in_1[3] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_slave_select/mux_cs_out_next_43_19/in_1[2] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_slave_select/mux_cs_out_next_43_19/in_1[1] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_slave_select/mux_cs_out_next_43_19/in_1[0] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_slave_select/mux_cs_out_next_43_19/in_2[3] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_slave_select/mux_cs_out_next_43_19/in_2[2] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_slave_select/mux_cs_out_next_43_19/in_2[1] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_slave_select/mux_cs_out_next_43_19/in_2[0] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_slave_select/mux_cs_out_next_43_19/in_3[3] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_slave_select/mux_cs_out_next_43_19/in_3[2] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_slave_select/mux_cs_out_next_43_19/in_3[1] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_slave_select/mux_cs_out_next_43_19/in_3[0] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_slave_select/mux_cs_out_next_42_28/in_0[3] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_slave_select/mux_cs_out_next_42_28/in_0[2] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_slave_select/mux_cs_out_next_42_28/in_0[1] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_slave_select/mux_cs_out_next_42_28/in_0[0] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/sub_52_31/A[4] 	 (fanout : 2)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/sub_52_31/A[3] 	 (fanout : 2)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/sub_52_31/A[2] 	 (fanout : 2)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/sub_52_31/A[1] 	 (fanout : 2)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/sub_52_31/A[0] 	 (fanout : 2)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_77_22/in_1[31] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_77_22/in_1[30] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_77_22/in_1[29] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_77_22/in_1[28] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_77_22/in_1[27] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_77_22/in_1[26] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_77_22/in_1[25] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_77_22/in_1[24] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_77_22/in_1[23] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_77_22/in_1[22] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_77_22/in_1[21] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_77_22/in_1[20] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_77_22/in_1[19] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_77_22/in_1[18] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_77_22/in_1[17] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_77_22/in_1[16] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_77_22/in_1[15] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_77_22/in_1[14] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_77_22/in_1[13] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_77_22/in_1[12] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_77_22/in_1[11] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_77_22/in_1[10] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_77_22/in_1[9] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_77_22/in_1[8] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_77_22/in_1[7] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_77_22/in_1[6] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_77_22/in_1[5] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_77_22/in_1[4] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_77_22/in_1[3] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_77_22/in_1[2] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_77_22/in_1[1] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_77_22/in_1[0] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_75_30/in_1[31] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_75_30/in_1[30] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_75_30/in_1[29] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_75_30/in_1[28] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_75_30/in_1[27] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_75_30/in_1[26] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_75_30/in_1[25] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_75_30/in_1[24] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_75_30/in_1[23] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_75_30/in_1[22] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_75_30/in_1[21] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_75_30/in_1[20] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_75_30/in_1[19] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_75_30/in_1[18] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_75_30/in_1[17] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_75_30/in_1[16] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_75_30/in_1[15] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_75_30/in_1[14] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_75_30/in_1[13] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_75_30/in_1[12] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_75_30/in_1[11] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_75_30/in_1[10] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_75_30/in_1[9] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_75_30/in_1[8] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_75_30/in_1[7] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_75_30/in_1[6] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_75_30/in_1[5] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_75_30/in_1[4] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_75_30/in_1[3] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_75_30/in_1[2] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_rx_75_30/in_1[1] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_shift_tx_58_22/in_0[0] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_88_31/in_0 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_shift_reg/mux_87_31/in_0 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_master_fsm/sub_70_40/B[1] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_master_fsm/sub_70_40/B[0] 	 (fanout : 2)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_master_fsm/add_151_40/B 	 (fanout : 2)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_master_fsm/lt_166_32/B[15] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_master_fsm/lt_166_32/B[14] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_master_fsm/lt_166_32/B[13] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_master_fsm/lt_166_32/B[12] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_master_fsm/lt_166_32/B[11] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_master_fsm/lt_166_32/B[10] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_master_fsm/lt_166_32/B[9] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_master_fsm/lt_166_32/B[8] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_master_fsm/lt_166_32/B[7] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_master_fsm/lt_166_32/B[6] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_master_fsm/lt_166_32/B[5] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_master_fsm/lt_166_32/B[4] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_master_fsm/lt_166_32/B[3] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_master_fsm/lt_166_32/B[2] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_master_fsm/lt_166_32/B[1] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_master_fsm/lt_166_32/B[0] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_master_fsm/add_167_36/B 	 (fanout : 2)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_master_fsm/mux_m_next_state_93_41/in_0 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_master_fsm/mux_m_next_state_93_41/in_1 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_master_fsm/mux_m_next_state_102_21/in_0 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_master_fsm/mux_m_next_state_102_21/in_1 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_master_fsm/mux_m_bit_cnt_148_27/in_1[4] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_master_fsm/mux_m_bit_cnt_148_27/in_1[3] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_master_fsm/mux_m_bit_cnt_148_27/in_1[2] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_master_fsm/mux_m_bit_cnt_148_27/in_1[1] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_master_fsm/mux_m_bit_cnt_148_27/in_1[0] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_master_fsm/mux_m_next_state_114_33/in_0 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_master_fsm/mux_m_next_state_114_33/in_1 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_master_fsm/mux_m_next_state_112_30/in_0 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_master_fsm/mux_m_next_state_110_21/in_0[1] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_master_fsm/mux_m_next_state_110_21/in_1[1] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_master_fsm/mux_m_next_state_110_21/in_1[0] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_master_fsm/mux_m_next_state_126_34/in_0 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_master_fsm/mux_m_next_state_126_34/in_1 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_master_fsm/mux_m_next_state_90_15/in_0[1] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_master_fsm/mux_m_next_state_90_15/in_1[0] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_master_fsm/mux_m_next_state_90_15/in_3[0] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_slave_fsm/add_134_36/B 	 (fanout : 2)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_slave_fsm/mux_s_next_state_83_26/in_0 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_slave_fsm/mux_s_next_state_83_26/in_1 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_slave_fsm/mux_s_next_state_97_34/in_0 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_slave_fsm/mux_s_next_state_97_34/in_1 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_slave_fsm/mux_s_next_state_95_25/in_0[1] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_slave_fsm/mux_s_next_state_95_25/in_1[1] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_slave_fsm/mux_s_next_state_95_25/in_1[0] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_slave_fsm/mux_s_next_state_102_30/in_0 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_slave_fsm/mux_s_next_state_102_30/in_1 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_slave_fsm/mux_s_next_state_93_30/in_0[1] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_slave_fsm/mux_s_next_state_91_21/in_1[1] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_slave_fsm/mux_s_next_state_91_21/in_1[0] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_slave_fsm/mux_s_next_state_80_15/in_0[1] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_slave_fsm/mux_s_next_state_80_15/in_2[1] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_slave_fsm/mux_s_next_state_80_15/in_3[1] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_slave_fsm/mux_s_next_state_80_15/in_3[0] 	 (fanout : 1)
+hpin:APB_SPI_top/u_spi_core/u_spi_fsm/u_slave_fsm/mux_tx_loaded_148_22/in_0 	 (fanout : 1)
+Total number of constant hierarchical pins in design 'APB_SPI_top' : 347
+
+design 'APB_SPI_top' has the following constant port(s)
+port:APB_SPI_top/PREADY
+Total number of constant port(s) in design 'APB_SPI_top' : 1
+
+  Preserved instances(s)
+  ----------------
+No preserved combinational instance(s) in design 'APB_SPI_top'
+design 'APB_SPI_top' has the following preserved sequential instance(s)
+inst:APB_SPI_top/u_clk_gating/u_icg
+Total number of preserved sequential instances in design 'APB_SPI_top' : 1
+No preserved hierarchical instance(s) in design 'APB_SPI_top'
+
+  Physical only instances(s)
+  ----------------
+No physical only instance(s) in design 'APB_SPI_top'
+
+  Logical only instance(s) and linked libcells
+    -----------------------------------------
+No logical only instance(s) in design 'APB_SPI_top'
+
+Libcells with no corresponding LEF
+----------------------------------
+No libcell(s) found.
+
+LEF cells with no corresponding libcell
+---------------------------------------
+lib_cell:default_emulate_libset_max/physical_cells/ANTENNA
+lib_cell:default_emulate_libset_max/physical_cells/FILL1
+lib_cell:default_emulate_libset_max/physical_cells/FILL16
+lib_cell:default_emulate_libset_max/physical_cells/FILL2
+lib_cell:default_emulate_libset_max/physical_cells/FILL32
+lib_cell:default_emulate_libset_max/physical_cells/FILL4
+lib_cell:default_emulate_libset_max/physical_cells/FILL64
+lib_cell:default_emulate_libset_max/physical_cells/FILL8
+lib_cell:default_emulate_libset_max/physical_cells/FILL_DECAP16
+lib_cell:default_emulate_libset_max/physical_cells/FILL_DECAP8
+lib_cell:default_emulate_libset_max/physical_cells/TIEHI
+lib_cell:default_emulate_libset_max/physical_cells/TIELO
+Total number cell(s) with only physical (LEF) Info : 12
+
+ Summary
+ ------- 
+
+              Name                       Total
+----------------------------------------------
+Unresolved References                        0
+Empty Modules                                0
+Unloaded Port(s)                            24
+Unloaded Sequential Pin(s)                   0
+Unloaded Combinational Pin(s)                0
+Assigns                                     19
+Undriven Port(s)                             0
+Undriven Leaf Pin(s)                         0
+Undriven hierarchical pin(s)                 0
+Multidriven Port(s)                          0
+Multidriven Leaf Pin(s)                      0
+Multidriven hierarchical Pin(s)              0
+Multidriven unloaded net(s)                  0
+Constant Port(s)                             1
+Constant Leaf Pin(s)                         0
+Constant hierarchical Pin(s)               347
+Preserved leaf instance(s)                   1
+Preserved hierarchical instance(s)           0
+Feedthrough Modules(s)                       0
+Libcells with no LEF cell                    0
+Physical (LEF) cells with no libcell        12
+Subdesigns with long module name             0
+Physical only instance(s)                    0
+Logical only instance(s)                     0
+
+  Done Checking the design.

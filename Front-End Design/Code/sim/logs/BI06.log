@@ -1,10 +1,10 @@
-# End time: 23:54:30 on Dec 13,2026, Elapsed time: 0:00:05
+# End time: 10:48:07 on Dec 15,2026, Elapsed time: 0:00:03
 # Errors: 0, Warnings: 0
 # ----------------------------------------------------------------------
 #   Dang chay BI06 -> logs/BI06.log & cov/ucdb/BI06.ucdb
 # ----------------------------------------------------------------------
 # vsim -coverage -voptargs=""+acc"" "+TEST=BI06" "+VERBOSE=0" work.tb_top 
-# Start time: 23:54:30 on Dec 13,2026
+# Start time: 10:48:07 on Dec 15,2026
 # ** Note: (vsim-8009) Loading existing optimized design _opt
 # Loading sv_std.std
 # Loading work.tb_pkg(fast)
