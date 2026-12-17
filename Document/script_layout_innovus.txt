@@ -1,0 +1,37 @@
+Add netlist, lef, name VDD VSS. file mmmc.view
+Create power ring, power stripe
+1. connect_global_net VDD -type pg_pin -pin_base_name VDD -inst_base_name *
+2. connect_global_net VSS -type pg_pin -pin_base_name VSS -inst_base_name *
+Route -> Special Route -> Deselect all options except Follow Pins
+Click Via Generation and select Stripe in the Make Via Connections To Field -> OK
+2.5 write_db floorplanning
+3. place_opt_design
+4. write_db placeOpt
+	set_db cts_buffer_cells {CLKBUFX4 CLKBUFX8}
+	set_db cts_inverter_cells {CLKINVX4 CLKINVX8}
+5. create_clock_tree_spec
+6. clock_opt_design
+7. write_db postCTSOpt
+GUI: Route -> NanoRoute-> Route
+     Choose Timing Driven and SI Driven -> OK 
+GUI:  Timing -> Extract RC -> Enter name your design -> OK
+8. set_db timing_analysis_type ocv
+9. time_design -post_route
+   time_design -post_route -hold
+10. check_drc
+    check-connectivity
+11. GUI: Place -> Physical Cell -> Add Filler
+    check_drc
+    check_connectivity
+Fix DRC:
+set_db route_detail_end_iteration 19
+route_design
+check_drc
+12. report_power  > reports/report_power.rpt
+    report_area   > reports/report_area.rpt
+    report_gates  > reports/report_gates.rpt
+    report_timing > reports/report_timing.rpt
+13. write_db postRouteOpt
+14. read_db postRouteOpt
+15. File -> Save -> GDS/OASIS -> Enter name your design in Output file -> OK
+16. exit

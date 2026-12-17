@@ -1,0 +1,99 @@
+#==============================================================================
+# File        : apb_spi_mmmc.view
+# Location    : Back-End Design/layout/
+# Project     : APB-SPI Hardware IP
+# Description : Multi-Mode Multi-Corner (MMMC) View Definition for
+#               Cadence Innovus Stylus (Common UI: innovus -stylus)
+#               Target Library : Sky130 9T (SS 1.62V 125C, TT 1.8V 25C, FF 1.98V 0C)
+#               Parasitic      : Sky130 9T QRC TechFile (qrcTechFile_RCgen)
+#               Constraints    : ../constraints/constraints.sdc (PCLK = 50 MHz)
+#               Run Directory  : Back-End Design/layout/ (Linux)
+# Version     : 17/12/26
+#==============================================================================
+
+#------------------------------------------------------------------------------
+# 1. Library Sets (3 PVT Corners: Worst-Case SS, Typical TT, Best-Case FF)
+#------------------------------------------------------------------------------
+create_library_set -name lib_ss \
+    -timing [list ../Sky130/lib/sky130_ss_1.62_125_nldm.lib]
+
+create_library_set -name lib_tt \
+    -timing [list ../Sky130/lib/sky130_tt_1.8_25_nldm.lib]
+
+create_library_set -name lib_ff \
+    -timing [list ../Sky130/lib/sky130_ff_1.98_0_nldm.lib]
+
+#------------------------------------------------------------------------------
+# 2. Timing Conditions (Bat buoc trong Innovus Stylus / Common UI)
+#------------------------------------------------------------------------------
+# Moi file .lib Sky130 chi co 1 default_operating_conditions tuong ung
+# (ss_1.62_125, tt_1.8_25, ff_1.98_0) nen Innovus tu dong nhan opcond chuan.
+create_timing_condition -name tc_ss \
+    -library_sets [list lib_ss]
+
+create_timing_condition -name tc_tt \
+    -library_sets [list lib_tt]
+
+create_timing_condition -name tc_ff \
+    -library_sets [list lib_ff]
+
+#------------------------------------------------------------------------------
+# 3. RC Corners (Innovus Stylus CUI dung -temperature va -qrc_tech)
+#------------------------------------------------------------------------------
+create_rc_corner -name rc_worst \
+    -temperature 125 \
+    -qrc_tech ../Sky130/qrc/qrcTechFile_RCgen
+
+create_rc_corner -name rc_typ \
+    -temperature 25 \
+    -qrc_tech ../Sky130/qrc/qrcTechFile_RCgen
+
+create_rc_corner -name rc_best \
+    -temperature 0 \
+    -qrc_tech ../Sky130/qrc/qrcTechFile_RCgen
+
+#------------------------------------------------------------------------------
+# 4. Delay Corners (Ket hop Timing Condition va RC Corner)
+#------------------------------------------------------------------------------
+create_delay_corner -name dc_ss \
+    -timing_condition tc_ss \
+    -rc_corner        rc_worst
+
+create_delay_corner -name dc_tt \
+    -timing_condition tc_tt \
+    -rc_corner        rc_typ
+
+create_delay_corner -name dc_ff \
+    -timing_condition tc_ff \
+    -rc_corner        rc_best
+
+#------------------------------------------------------------------------------
+# 5. Constraint Mode (Functional Mode - PCLK = 50 MHz)
+#------------------------------------------------------------------------------
+# Dung ../constraints/constraints.sdc (khong hardcode -library sky130_ss_1.62_125
+# nhu file mapped.sdc cua Genus) de ap dung sach cho ca 3 goc SS / TT / FF.
+create_constraint_mode -name cm_func \
+    -sdc_files [list ../constraints/constraints.sdc]
+
+#------------------------------------------------------------------------------
+# 6. Analysis Views
+#------------------------------------------------------------------------------
+create_analysis_view -name av_func_ss \
+    -constraint_mode cm_func \
+    -delay_corner    dc_ss
+
+create_analysis_view -name av_func_tt \
+    -constraint_mode cm_func \
+    -delay_corner    dc_tt
+
+create_analysis_view -name av_func_ff \
+    -constraint_mode cm_func \
+    -delay_corner    dc_ff
+
+#------------------------------------------------------------------------------
+# 7. Active Analysis Views (Setup = SS Worst-Case, Hold = FF Best-Case)
+#------------------------------------------------------------------------------
+# Luu y: av_func_tt da duoc khai bao san o tren neu can phan tich typical/power.
+set_analysis_view \
+    -setup [list av_func_ss] \
+    -hold  [list av_func_ff]

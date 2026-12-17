@@ -8,6 +8,6 @@ modelsim.ini
 vsim.wlf
 genus.cmd
 genus.log
-script_layout_innovus.txt
+innovus_stylus_layout_flow.txt
 APB_SPI.zip
 Note_ĐATN.docx
