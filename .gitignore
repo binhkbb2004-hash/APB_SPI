@@ -6,8 +6,6 @@ ucdb/
 work/
 modelsim.ini
 vsim.wlf
-genus.cmd
-genus.log
 innovus_stylus_layout_flow.txt
 genus_synthesis_flow.txt
 script_layout_innovus.txt
