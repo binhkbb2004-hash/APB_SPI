@@ -1,0 +1,252 @@
+
+Power Net Detected:
+        Voltage	    Name
+             0V	    VSS
+          1.62V	    VDD
+Using Power View: av_func_ss.
+AAE_INFO: opIsDesignInPostRouteState() is 1
+AAE_INFO: resetNetProps viewIdx 0 
+Starting SI iteration 1 using Infinite Timing Windows
+#################################################################################
+# Design Stage: PostRoute
+# Design Name: APB_SPI_top
+# Design Mode: 130nm
+# Analysis Mode: MMMC OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI On 
+#################################################################################
+AAE_INFO: 1 threads acquired from CTE.
+Start delay calculation (fullDC) (1 T). (MEM=3089.73)
+*** Calculating scaling factor for lib_ss libraries using the default operating condition of each library.
+Total number of fetched objects 4706
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+AAE_INFO-618: Total number of nets in the design is 4874,  99.1 percent of the nets selected for SI analysis
+End delay calculation. (MEM=3105.1 CPU=0:00:01.0 REAL=0:00:01.0)
+End delay calculation (fullDC). (MEM=3105.1 CPU=0:00:01.1 REAL=0:00:01.0)
+Save waveform /home/binhkbb2004/apb_spi/layout/innovus_temp_8641_78ca22fc-05b2-4f15-955e-8769cc341372_binh_binhkbb2004_dF4zaJ/.AAE_GurGjv/.AAE_8641_78ca22fc-05b2-4f15-955e-8769cc341372/waveform.data...
+Loading CTE timing window with TwFlowType 0...(CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 3105.6M)
+Add other clocks and setupCteToAAEClockMapping during iter 1
+Loading CTE timing window is completed (CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 3105.7M)
+Starting SI iteration 2
+Start delay calculation (fullDC) (1 T). (MEM=3099.95)
+Glitch Analysis: View av_func_ss -- Total Number of Nets Skipped = 66. 
+Glitch Analysis: View av_func_ss -- Total Number of Nets Analyzed = 4706. 
+Total number of fetched objects 4706
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+AAE_INFO-618: Total number of nets in the design is 4874,  1.8 percent of the nets selected for SI analysis
+End delay calculation. (MEM=3101.56 CPU=0:00:00.1 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=3101.56 CPU=0:00:00.1 REAL=0:00:00.0)
+Load RC corner of view av_func_ss
+
+Begin Power Analysis
+
+             0V	    VSS
+          1.62V	    VDD
+
+Begin Processing Timing Library for Power Calculation
+
+Ended Processing Timing Library for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3115.92MB/6416.27MB/3168.36MB)
+
+
+
+Begin Processing Power Net/Grid for Power Calculation
+
+Ended Processing Power Net/Grid for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3115.98MB/6416.27MB/3168.36MB)
+
+Begin Processing Timing Window Data for Power Calculation
+
+PCLK(50MHz) CK: assigning clock PCLK to net PCLK
+Ended Processing Timing Window Data for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3116.34MB/6416.27MB/3168.36MB)
+
+Begin Processing User Attributes
+
+Ended Processing User Attributes: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3116.43MB/6416.27MB/3168.36MB)
+
+Begin Processing Signal Activity
+
+
+Starting Levelizing
+2026-Dec-18 22:14:27 (2026-Dec-18 15:14:27 GMT)
+2026-Dec-18 22:14:27 (2026-Dec-18 15:14:27 GMT): 10%
+2026-Dec-18 22:14:27 (2026-Dec-18 15:14:27 GMT): 20%
+2026-Dec-18 22:14:27 (2026-Dec-18 15:14:27 GMT): 30%
+2026-Dec-18 22:14:27 (2026-Dec-18 15:14:27 GMT): 40%
+2026-Dec-18 22:14:27 (2026-Dec-18 15:14:27 GMT): 50%
+2026-Dec-18 22:14:27 (2026-Dec-18 15:14:27 GMT): 60%
+2026-Dec-18 22:14:27 (2026-Dec-18 15:14:27 GMT): 70%
+2026-Dec-18 22:14:27 (2026-Dec-18 15:14:27 GMT): 80%
+2026-Dec-18 22:14:27 (2026-Dec-18 15:14:27 GMT): 90%
+
+Finished Levelizing
+2026-Dec-18 22:14:27 (2026-Dec-18 15:14:27 GMT)
+
+Starting Activity Propagation
+2026-Dec-18 22:14:27 (2026-Dec-18 15:14:27 GMT)
+** INFO:  (VOLTUS_POWR-1356): No default input activity has been set. Defaulting to 0.2.
+Use 'set_default_switching_activity -input_activity' command to change the default activity value.
+
+2026-Dec-18 22:14:27 (2026-Dec-18 15:14:27 GMT): 10%
+
+Finished Activity Propagation
+2026-Dec-18 22:14:27 (2026-Dec-18 15:14:27 GMT)
+Ended Processing Signal Activity: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3116.68MB/6416.27MB/3168.36MB)
+
+Begin Power Computation
+
+      ----------------------------------------------------------
+      # of cell(s) missing both power/leakage table: 0
+      # of cell(s) missing power table: 0
+      # of cell(s) missing leakage table: 0
+      ----------------------------------------------------------
+
+
+
+Starting Calculating power
+2026-Dec-18 22:14:27 (2026-Dec-18 15:14:27 GMT)
+ ... Calculating switching power
+2026-Dec-18 22:14:27 (2026-Dec-18 15:14:27 GMT): 10%
+2026-Dec-18 22:14:27 (2026-Dec-18 15:14:27 GMT): 20%
+2026-Dec-18 22:14:27 (2026-Dec-18 15:14:27 GMT): 30%
+2026-Dec-18 22:14:27 (2026-Dec-18 15:14:27 GMT): 40%
+2026-Dec-18 22:14:27 (2026-Dec-18 15:14:27 GMT): 50%
+ ... Calculating internal and leakage power
+2026-Dec-18 22:14:27 (2026-Dec-18 15:14:27 GMT): 60%
+2026-Dec-18 22:14:27 (2026-Dec-18 15:14:27 GMT): 70%
+2026-Dec-18 22:14:28 (2026-Dec-18 15:14:28 GMT): 80%
+2026-Dec-18 22:14:28 (2026-Dec-18 15:14:28 GMT): 90%
+
+Finished Calculating power
+2026-Dec-18 22:14:28 (2026-Dec-18 15:14:28 GMT)
+      # of MSMV cell(s) missing power_level: 0
+Ended Power Computation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3117.80MB/6416.27MB/3168.36MB)
+
+Begin Processing User Attributes
+
+Begin Processing set_power
+Ended Processing set_power: (cpu=0:00:00, real=0:00:00,
+mem(process/total/peak)=3117.80MB/6416.27MB/3168.36MB)
+Ended Processing User Attributes: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3117.86MB/6416.27MB/3168.36MB)
+
+Ended Power Analysis: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3117.86MB/6416.27MB/3168.36MB)
+
+Begin Boundary Leakage Calculation
+Ended Boundary Leakage Calculation: (cpu=0:00:00, real=0:00:00,
+mem(process/total/peak)=3117.93MB/6416.27MB/3168.36MB)
+Begin Static Power Report Generation
+*----------------------------------------------------------------------------------------
+*	Innovus 23.37-s090_1 (64bit) 02/09/2026 16:09 (Linux 3.10.0-693.el7.x86_64)
+*	
+*
+* 	Date & Time:	2026-Dec-18 22:14:28 (2026-Dec-18 15:14:28 GMT)
+*
+*----------------------------------------------------------------------------------------
+*
+*	Design: APB_SPI_top
+*
+*	Liberty Libraries used:
+*	        av_func_ss: ../Sky130/lib/sky130_ss_1.62_125_nldm.lib
+*
+*	Parasitic Files used:
+*
+*       Power View : av_func_ss
+*
+*       User-Defined Activity : N.A.
+*
+*       Activity File: N.A.
+*
+*       Hierarchical Global Activity: N.A.
+*
+*       Global Activity: N.A.
+*
+*       Sequential Element Activity: 0.200000
+*
+*       Primary Input Activity: 0.200000
+*
+*       Default icg ratio: N.A.
+*
+*       Global Comb ClockGate Ratio: N.A.
+*
+*	Power Units = 1mW
+*
+*	Time Units = 1e-09 secs
+*
+*       report_power
+*
+-----------------------------------------------------------------------------------------
+  3 instances have no static power
+** WARN:  (VOLTUS_POWR-2152): Instance DIODE_3 (ANTENNA) has no static power. This might be because either the duty cycle and activity of all the connected nets
+is 0 or the instance is connected to power off rails. If this is not the expected behaviour and static power is required, ensure that the instance is connected
+to power on rails and that the duty cycle and activity of at least one net is not 0.
+
+** WARN:  (VOLTUS_POWR-2152): Instance u_apb_interface/u_tx_fifo/DIODE_1 (ANTENNA) has no static power. This might be because either the duty cycle and activity of all the connected nets
+is 0 or the instance is connected to power off rails. If this is not the expected behaviour and static power is required, ensure that the instance is connected
+to power on rails and that the duty cycle and activity of at least one net is not 0.
+
+** WARN:  (VOLTUS_POWR-2152): Instance u_spi_core/DIODE_2 (ANTENNA) has no static power. This might be because either the duty cycle and activity of all the connected nets
+is 0 or the instance is connected to power off rails. If this is not the expected behaviour and static power is required, ensure that the instance is connected
+to power on rails and that the duty cycle and activity of at least one net is not 0.
+
+*
+
+
+
+Total Power
+-----------------------------------------------------------------------------------------
+Total Internal Power:        2.75460174 	   70.0272%
+Total Switching Power:       1.16632681 	   29.6503%
+Total Leakage Power:         0.01268601 	    0.3225%
+Total Power:                 3.93361457
+-----------------------------------------------------------------------------------------
+
+
+Group                           Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+Sequential                         2.106      0.1583     0.01048       2.275       57.83
+Macro                                  0           0           0           0           0
+IO                                     0           0           0           0           0
+Combinational                     0.1756      0.3279    0.001951      0.5055       12.85
+Clock (Combinational)             0.4699      0.6794    0.000245        1.15       29.22
+Clock (Sequential)              0.003086   0.0007641   5.228e-06    0.003855       0.098
+-----------------------------------------------------------------------------------------
+Total                              2.755       1.166     0.01269       3.934         100
+-----------------------------------------------------------------------------------------
+
+
+Rail                  Voltage   Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+VDD                      1.62      2.755       1.166     0.01269       3.934         100
+
+
+Clock                           Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+PCLK                               0.473      0.6802   0.0002502       1.153       29.32
+-----------------------------------------------------------------------------------------
+Total                              0.473      0.6802   0.0002502       1.153       29.32
+-----------------------------------------------------------------------------------------
+Clock: PCLK
+Clock Period: 0.020000 usec 
+Clock Toggle Rate:   100.0000 Mhz 
+Clock Static Probability:  0.5000
+  
+ 
+ 
+-----------------------------------------------------------------------------------------
+*	Power Distribution Summary: 
+*              Highest Average Power:       CTS_ccl_a_buf_00102 (CLKBUFX8):          0.01493
+*              Highest Leakage Power: u_apb_interface/u_register_bank/cpha_reg_reg (SDFFRX4):        1.075e-05
+*                Total Cap:      5.78518e-11 F
+*                Total instances in design:  3392
+*                Total instances in design with no power:     3
+*                Total instances in design with no activty:     3
+
+*                Total Fillers and Decap:     3
+-----------------------------------------------------------------------------------------
+ 
+** INFO:  (VOLTUS_POWR-3465): There are 0 decaps and 3 fillers in the design
+
+Ended Static Power Report Generation: (cpu=0:00:00, real=0:00:00,
+mem(process/total/peak)=3118.80MB/6416.27MB/3168.36MB)
+
