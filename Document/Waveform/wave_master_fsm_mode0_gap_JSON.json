@@ -1,0 +1,56 @@
+{
+  "signal": [
+    { "name": "gated_clk", "wave": "P................" },
+    {},
+      {
+        "name": "m_state",
+        "wave": "235.......42..35.",
+        "data": ["M_IDLE", "M_SETUP", "M_TRANSFER (TX1: 1-bit)", "M_DONE", "M_IDLE (Gap)", "M_SETUP", "M_TRANSFER"],
+        "node": "..............h.."
+      },
+      { "name": "CPOL",        "wave": "0................" },
+      { "name": "CPHA",        "wave": "0................" },
+      { "name": "tx_empty",   "wave": "0.1........0...1." },
+      {
+        "name": "m_gap_cnt",
+        "wave": "222.........3442.",
+        "data": ["2", "3", "0", "1", "2", "3", "0"],
+        "node": ".............f..."
+      },
+      { "name": "m_gap_done", "wave": "1.0..........1.0.", "node": ".............g..." },
+    {},
+      { "name": "baud_en",        "wave": "0.1.......0....1." },
+      { "name": "sclk_out_lead",  "wave": "0....10.........." },
+      { "name": "sclk_out_trail", "wave": "0........10......" },
+      { "name": "SCLK_out",       "wave": "0.....1...0......" },
+    {},
+      { "name": "m_load_en", "wave": "010...........10." },
+      { "name": "m_tx_pop", "wave": "010...........10." },
+      { "name": "m_sample_en",          "wave": "0....10.........." },
+      { "name": "m_rx_push",            "wave": "0.........10....." },
+      { "name": "m_busy",               "wave": "1................" },
+    {},
+      { "name": "cs_active",   "wave": "01........0...1..", "node": ".a........c...i.." },
+      {
+        "name": "CS_out[3:0]",
+        "wave": "2.5........4...5.",
+        "data": ["4'b1111", "4'b1110 (Slave 0)", "4'b1111 (Gap = 4T)", "4'b1110"],
+        "node": "..b........j...k."
+      }
+  ],
+  "edge": [
+    "f->g",
+    "g~>h",
+    "a~>b +1T",
+    "c~>j +1T",
+    "i~>k +1T"
+  ],
+  "head": {
+    "text": "master_fsm & slave_select (Mode 0, DATA_LEN=0, D=4)",
+    "tick": 0
+
+  },
+  "config": {
+    "hscale": 1.5
+  }
+}

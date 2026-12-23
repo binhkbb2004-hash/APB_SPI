@@ -1,0 +1,43 @@
+{
+  "signal": [
+    { "name": "gated_clk", "wave": "P.........." },
+    {},
+      { "name": "SPI_EN",            "wave": "1.........." },
+      { "name": "CPOL",              "wave": "0.........." },
+      {
+        "name": "DIVISOR[15:0]",
+        "wave": "4..........",
+        "data": ["16'd2 (< 4)"]
+      },
+      {
+        "name": "eff_divisor[15:0]",
+        "wave": "5..........",
+        "data": ["16'd4 (>= 4)"]
+      },
+      { "name": "baud_en",           "wave": "01.......0." },
+    {},
+      {
+        "name": "baud_cnt[15:0]",
+        "wave": "2.33433342.",
+        "data": ["0", "1", "2", "3", "0", "1", "2", "3", "0"],
+        "node": "....a...e.."
+      },
+      { "name": "half_period_hit", "wave": "0...10..10.", "node": "....b...f.." },
+      { "name": "sclk_out_lead",   "wave": "0...10.....", "node": "....c......" },
+      { "name": "sclk_out_trail",  "wave": "0.......10.", "node": "........g.." },
+    {},
+      { "name": "SCLK_out",        "wave": "0....1...0.", "node": ".....d..ih." }
+   ],
+  "edge": [
+    "a->b",
+    "b->c",
+    "c~>d",
+    "e->f",
+    "f->g",
+    "g~>h",
+    "i->g"
+  ],
+  "config": {
+    "hscale": 2
+  }
+}

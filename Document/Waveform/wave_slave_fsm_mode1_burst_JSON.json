@@ -1,0 +1,48 @@
+{
+  "signal": [
+    { "name": "gated_clk", "wave": "P.................." },
+    {},
+      {
+        "name": "s_state",
+        "wave": "2.5......45......42",
+        "data": ["S_IDLE", "S_TRANSFER (F1)", "S_DONE", "S_TRANSFER (F2)", "S_DONE", "S_IDLE"]
+      },
+      { "name": "CPOL",         "wave": "0.................." },
+      { "name": "CPHA",         "wave": "1.................." },
+      { "name": "slave_active", "wave": "01...............0." },
+    {},
+      { "name": "sclk_in_rise (s_lead)",  "wave": "0...10......10....." },
+      { "name": "sclk_in_fall (s_trail)", "wave": "0.......10......10." },
+      {
+        "name": "s_bit_cnt",
+        "wave": "2..................",
+        "data": ["0 (1-bit Frame)"]
+      },
+    {},
+      { "name": "tx_empty",   "wave": "0............1.....", "node": ".............p....." },
+      { "name": "tx_loaded",  "wave": "0.1..0....1..0.....", "node": "..c..n....h..q....." },
+      { "name": "s_load_en",  "wave": "010......10........", "node": ".b.......g........." },
+      { "name": "s_tx_pop",   "wave": "0...10......10.....", "node": "....e.......k......" },
+    {},
+      { "name": "s_shift_en",  "wave": "0.................." },
+      { "name": "s_sample_en", "wave": "0.......10......10.", "node": "........i.......r.." },
+      { "name": "s_rx_push",   "wave": "0........10......10", "node": ".........j.......m." },
+      { "name": "s_busy",      "wave": "0.1...............0" }
+  ],
+  "edge": [
+    "b~>c Load1",
+    "e~>n Pop1",
+    "g~>h Load2",
+    "k~>q Pop2",
+    "k~>p",
+    "i~>j +1T",
+    "r~>m +1T"
+  ],
+  "head": {
+    "text": "slave_fsm: Burst Mode 1 (CPOL=0, CPHA=1, 2x 1-bit Frames)",
+    "tick": 0
+  },
+  "config": {
+    "hscale": 1.5
+  }
+}

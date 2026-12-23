@@ -1,0 +1,2 @@
+var g_data = {"10":["work.APB_decoder",100.00,1],"13":["work.RX_fifo",100.00,1],"12":["work.TX_fifo",100.00,1],"23":["work.apb_spi_cov",100.00,1],"22":["work.apb_spi_sva",100.00,1],"16":["work.baud_gen",100.00,1],"8":["work.clk_gating",100.00,1],"15":["work.input_conditioner",100.00,1],"20":["work.master_fsm",100.00,1],"11":["work.register_bank",100.00,1],"7":["work.reset_sync",100.00,1],"18":["work.shift_reg",100.00,1],"21":["work.slave_fsm",100.00,1],"17":["work.slave_select",100.00,1],"19":["work.spi_fsm",100.00,1]};
+processDuLinks(g_data);

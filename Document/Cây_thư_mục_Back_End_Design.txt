@@ -1,0 +1,74 @@
+Back_End_Design/
+└── apb_spi/                                          # Thư mục dự án Back-End cho lõi IP APB_SPI_top (Sky130 9T 130nm)
+    ├── Sky130/                                       # Bộ thư viện chuẩn công nghệ SkyWater Sky130 9T (130nm CMOS, 5 lớp kim loại)
+    │   ├── lef/                                      # Thông tin hình học vật lý công nghệ và thư viện chuẩn (LEF)
+    │   │   ├── sky130_scl_9T.tlef                    # Tech LEF định nghĩa 5 lớp kim loại (met1–met5), via và luật thiết kế
+    │   │   ├── sky130_scl_9T.lef                     # Cell LEF mô tả kích thước, chân kết nối các standard cell logic
+    │   │   └── sky130_scl_9T_phyCells.lef            # Cell LEF cho các cell vật lý (FILL, ANTENNA, TAP, ...)
+    │   ├── lib/                                      # Thư viện đặc trưng định thời & công suất NLDM theo 3 góc PVT
+    │   │   ├── sky130_ss_1.62_125_nldm.lib           # Góc Slow-Slow Worst-Case (1,62 V; 125 °C) — phân tích Setup
+    │   │   ├── sky130_tt_1.8_25_nldm.lib             # Góc Typical-Typical (1,80 V; 25 °C) — góc danh định/dự phòng
+    │   │   └── sky130_ff_1.98_0_nldm.lib             # Góc Fast-Fast Best-Case (1,98 V; 0 °C) — phân tích Hold
+    │   └── qrc/                                      # Mô hình trích xuất ký sinh RC (Quantus / tQuantus)
+    │       └── qrcTechFile_RCgen                     # Tệp công nghệ QRC phục vụ PLE (Genus) và trích xuất RC (Innovus)
+    ├── constraints/                                  # Thư mục chứa tập ràng buộc thiết kế định thời
+    │   └── constraints.sdc                           # Ràng buộc SDC (PCLK = 50 MHz, false path, I/O delay, driving cell, tải & DRC)
+    ├── rtl/                                          # Bản sao mã nguồn RTL thích nghi cho tổng hợp & thiết kế vật lý (16 module)
+    ├── synthesis/                                    # Thư mục tổng hợp logic với Cadence Genus 23.17 (chế độ PLE)
+    │   ├── scripts/
+    │   │   └── genus.tcl                             # Kịch bản tổng hợp tự động (syn_generic → syn_map → preserve → syn_opt)
+    │   ├── outputs/                                  # Các tệp đầu ra sau tổng hợp chuyển sang giai đoạn Layout
+    │   │   ├── APB_SPI_top_netlist.v                 # Gate-level Netlist đã ánh xạ sang thư viện Sky130 9T
+    │   │   ├── APB_SPI_top_mapped.sdc                # Ràng buộc SDC xuất sau tổng hợp
+    │   │   ├── APB_SPI_top_mapped.sdf                # Tệp trễ định thời SDF mức cổng (Pre-Layout)
+    │   │   └── APB_SPI_top_syn.db                    # Cơ sở dữ liệu thiết kế sau tổng hợp của Genus
+    │   ├── reports/                                  # Các báo cáo đánh giá chất lượng tổng hợp (QoR)
+    │   │   ├── area.rpt                              # Báo cáo diện tích phân cấp từng module
+    │   │   ├── check_design.rpt                      # Kiểm tra cấu trúc thiết kế sau elaborate/mapping
+    │   │   ├── check_timing.rpt                      # Kiểm tra tính đầy đủ của ràng buộc định thời
+    │   │   ├── clock_gating.rpt                      # Báo cáo số lượng Flip-Flop được quản lý bởi ICG
+    │   │   ├── drc.rpt                               # Báo cáo vi phạm Design Rule (max_transition, max_cap, max_fanout)
+    │   │   ├── gates.rpt                             # Thống kê chi tiết chủng loại và số lượng standard cell
+    │   │   ├── messages.rpt                          # Tổng hợp các cảnh báo và thông báo trong quá trình tổng hợp
+    │   │   ├── power.rpt                             # Báo cáo ước lượng công suất tĩnh & động ở góc SS
+    │   │   ├── qor.rpt                               # Báo cáo tổng quan chất lượng kết quả (QoR)
+    │   │   ├── timing_lint.rpt                       # Kiểm tra lỗi cú pháp/ngữ nghĩa định thời trước tổng hợp
+    │   │   └── timing_setup.rpt                      # Báo cáo đường găng định thời Setup (WNS/TNS)
+    │   └── logs/                                     # Nhật ký thực thi công cụ Cadence Genus
+    │       ├── genus.cmd                             # Lịch sử lệnh đã thực thi trong Genus
+    │       └── genus.log                             # Nhật ký chi tiết quá trình tổng hợp
+    └── layout/                                       # Thư mục thiết kế vật lý (Place & Route) trên Cadence Innovus Stylus 23.37
+        ├── apb_spi_mmmc.view                         # Cấu hình phân tích đa chế độ đa góc MMMC (SS/TT/FF + QRC)
+        ├── streamOut.map                             # Bảng ánh xạ lớp hình học khi xuất tệp mặt nạ GDSII
+        ├── dbs/                                      # Các mốc cơ sở dữ liệu trung gian (checkpoints) của Innovus
+        │   ├── 01_floorplan.db/                      # Trạng thái sau Floorplan, Pin Placement và Power Grid
+        │   ├── 02_placeOpt.db/                       # Trạng thái sau Placement và tối ưu Pre-CTS
+        │   ├── 03_cts.db/                            # Trạng thái sau tổng hợp cây xung nhịp CTS và sửa Hold
+        │   └── 04_postRouteOpt.db/                   # Trạng thái sau đi dây chi tiết, tối ưu Post-Route và chèn Filler
+        ├── outputs/                                  # Bộ tệp bàn giao cuối cùng (Sign-off Deliverables & GDSII)
+        │   ├── APB_SPI_top.gds                       # Tệp bản vẽ mặt nạ vật lý hoàn chỉnh (GDSII)
+        │   ├── APB_SPI_top.def                       # Tệp mô tả trao đổi thiết kế vật lý (DEF)
+        │   ├── APB_SPI_top.spef                      # Tệp ký sinh RC trích xuất sau đi dây (SPEF)
+        │   ├── APB_SPI_top_postroute.v               # Netlist mức cổng hậu đi dây (phục vụ mô phỏng Gate-Level)
+        │   ├── APB_SPI_top_lvs.v                     # Netlist có đầy đủ chân nguồn/đất VDD/VSS và cell vật lý (phục vụ LVS)
+        │   ├── APB_SPI_top_ss.sdf                    # Tệp trễ định thời SDF hậu đi dây ở góc Slow-Slow (Setup)
+        │   └── APB_SPI_top_ff.sdf                    # Tệp trễ định thời SDF hậu đi dây ở góc Fast-Fast (Hold)
+        ├── reports/                                  # Báo cáo kiểm tra vật lý và định thời Sign-off
+        │   ├── all_violators.rpt                     # Tổng hợp toàn bộ vi phạm định thời & DRC (max_tran/cap/fanout)
+        │   ├── antenna.rpt                           # Báo cáo kiểm tra hiệu ứng ăng-ten (Verify Process Antenna)
+        │   ├── area.rpt                              # Báo cáo diện tích chip và mật độ sử dụng cổng
+        │   ├── checkPin.rpt                          # Báo cáo kiểm tra vị trí và tính hợp lệ của 115 chân I/O
+        │   ├── clock_trees.rpt                       # Báo cáo cấu trúc cây xung nhịp (số buffer, mức tầng, slew)
+        │   ├── connectivity.rpt                      # Báo cáo kiểm tra kết nối dây (Verify Connectivity)
+        │   ├── drc.rpt                               # Báo cáo kiểm tra luật thiết kế vật lý cuối cùng (Verify DRC)
+        │   ├── drcfloorplan.rpt                      # Báo cáo kiểm tra DRC giai đoạn Floorplan/Power Grid
+        │   ├── power.rpt                             # Báo cáo phân tích công suất hậu đi dây (Post-Route Power)
+        │   ├── skew_groups.rpt                       # Báo cáo độ lệch xung nhịp (Clock Skew) trên các góc SS/FF
+        │   ├── timing_setup.rpt                      # Báo cáo định thời Setup Sign-off (OCV + CPPR + SI)
+        │   ├── timing_hold.rpt                       # Báo cáo định thời Hold Sign-off (OCV + CPPR + SI)
+        │   └── summary/                              # Báo cáo tổng hợp dạng HTML/ASCII toàn bộ thiết kế vật lý
+        ├── timingReports/                            # Bộ báo cáo định thời chi tiết tại 3 mốc Pre-CTS, Post-CTS, Post-Route (.gz)
+        └── logs/                                     # Nhật ký thực thi công cụ Cadence Innovus Stylus
+            ├── innovus.cmd                           # Lịch sử lệnh Stylus CUI đã thực thi
+            ├── innovus.log                           # Nhật ký chi tiết luồng thiết kế vật lý
+            └── innovus.logv                          # Nhật ký mở rộng (verbose) của Innovus

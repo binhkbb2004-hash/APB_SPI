@@ -1,0 +1,41 @@
+# Private / third-party reference & draft documents
+Diagram/
+Document_Cadence/
+innovus_stylus_layout_flow.txt
+genus_synthesis_flow.txt
+script_layout_innovus.txt
+Bố cục Báo cáo ĐATN APB-SPI.docx
+Bố cục Báo cáo ĐATN APB-SPI.pdf
+tham_khảo_bố_cục.pdf
+Note_ĐATN.docx
+
+# Archive files
+*.zip
+
+# Office / OS temporary files
+~$*
+*.tmp
+Thumbs.db
+.DS_Store
+
+# QuestaSim / ModelSim runtime files
+work/
+modelsim.ini
+vsim.wlf
+transcript
+*.vstf
+wlft*
+
+# Cadence Genus / Innovus temporary & cache files
+.cadence/
+.metrics
+.nano_eco_diode.list*
+.rs_*.tstamp
+rc_model.bin
+collectGenusLibrary.log
+*.logv
+Back_End_Design/apb_spi/synthesis/fv/
+Back_End_Design/apb_spi/layout/timingReports/um_*/
+
+# Heavy Innovus checkpoint databases (~103 MB duplicate libs)
+Back_End_Design/apb_spi/layout/dbs/

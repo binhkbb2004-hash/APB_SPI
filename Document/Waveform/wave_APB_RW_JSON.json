@@ -1,0 +1,64 @@
+{
+  "signal": [
+    { "name": "PCLK",      "wave": "P......." },
+    {
+      "name": "APB Phase",
+      "wave": "23434342",
+      "data": ["IDLE", "SETUP", "ACCESS", "SETUP", "ACCESS", "SETUP", "ACCESS", "IDLE"]
+    },
+    {},
+      { "name": "PSEL",       "wave": "01.....0" },
+      { "name": "PENABLE",    "wave": "0.101010" },
+      { "name": "PWRITE",     "wave": "01.0...." },
+      {
+        "name": "PADDR[7:0]",
+        "wave": "x3.5.4.x",
+        "data": ["0x00 (CTRL)", "0x10 (RXDATA)", "0x0C (TX-WO)"]
+      },
+      {
+        "name": "PWDATA",
+        "wave": "x3.x....",
+        "data": ["0x0000_1E49"]
+      },
+      { "name": "PREADY",     "wave": "1......." },
+      {
+        "name": "PRDATA",
+        "wave": "2..5.2..",
+        "data": ["0x0000_0000", "0x0000_A55A", "0x0000_0000"]
+      },
+      { "name": "PSLVERR",    "wave": "0.....10" },
+    {},
+      { "name": "reg_wr_en",        "wave": "0.10....", "node": "..a....." },
+      {
+        "name": "SPI_CTRL",
+        "wave": "2..3....",
+        "data": ["0x0000_1E48", "0x0000_1E49"],
+        "node": "...b...."
+      },
+      { "name": "tx_push",          "wave": "0......." },
+      { "name": "rx_pop",           "wave": "0...10..", "node": "....c..." },
+      {
+        "name": "rd_ptr (RX_fifo)",
+        "wave": "2....3..",
+        "data": ["0", "1"],
+        "node": ".....d.."
+      },
+      {
+        "name": "rx_fifo_rdata",
+        "wave": "5....2..",
+        "data": ["0x0000_A55A", "0x0000_1234"],
+        "node": ".....e.."
+      }
+  ],
+  "edge": [
+    "a~>b",
+    "c~>d",
+    "d->e"
+  ],
+  "head": {
+    "tick": 0
+  },
+  "config": {
+    "hscale": 2
+  }
+}

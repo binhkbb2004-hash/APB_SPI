@@ -1,0 +1,65 @@
+  =================
+   Message Summary
+  =================
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+|   Id    |  Sev  |Count|                                                                         Message Text                                                                         |
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+|CDFG-250 |Info   |    2|Processing multi-dimensional arrays.                                                                                                                          |
+|CDFG-472 |Warning|    2|Unreachable statements for case item.                                                                                                                         |
+|CDFG-567 |Info   |   15|Instantiating Subdesign.                                                                                                                                      |
+|CDFG-738 |Info   |   19|Common subexpression eliminated.                                                                                                                              |
+|CDFG-739 |Info   |   19|Common subexpression kept.                                                                                                                                    |
+|CDFG-769 |Info   |    1|Identified sum-of-products logic to be optimized during syn_generic.                                                                                          |
+|CFM-1    |Info   |    1|Wrote dofile.                                                                                                                                                 |
+|CFM-5    |Info   |    1|Wrote formal verification information.                                                                                                                        |
+|DPOPT-1  |Info   |    1|Optimizing datapath logic.                                                                                                                                    |
+|DPOPT-2  |Info   |    1|Done optimizing datapath logic.                                                                                                                               |
+|DPOPT-3  |Info   |   17|Implementing datapath configurations.                                                                                                                         |
+|DPOPT-4  |Info   |   17|Done implementing datapath configurations.                                                                                                                    |
+|DPOPT-6  |Info   |    1|Pre-processed datapath logic.                                                                                                                                 |
+|DPOPT-54 |Info   |    3|User hierarchy not ungrouped.                                                                                                                                 |
+|ELAB-1   |Info   |    1|Elaborating Design.                                                                                                                                           |
+|ELAB-2   |Info   |   15|Elaborating Subdesign.                                                                                                                                        |
+|ELAB-3   |Info   |    1|Done Elaborating Design.                                                                                                                                      |
+|GLO-51   |Info   |    7|Hierarchical instance automatically ungrouped.                                                                                                                |
+|         |       |     |Hierarchical instances can be automatically ungrouped to allow for better area or timing optimization. To prevent this ungroup, set the root-level attribute  |
+|         |       |     | 'auto_ungroup' to 'none'. You can also prevent individual ungroup with setting the attribute 'ungroup_ok' of instances or modules to 'false'.                |
+|LBR-39   |Warning|    1|Relaxing an attribute value in the library.                                                                                                                   |
+|         |       |     |Relaxing one of the library's attribute value (for example, a library-cell's dont_use or dont_touch attribute)                                                |
+|         |       |     | should be done with caution. This warning means that a dont_use or dont_touch attribute defined for a library cell (in liberty file)                         |
+|         |       |     | is overridden by the user in the run. When you do 'read_cpf -library' in a CPF based flow, apart from loading libraries, this command automatically marks low|
+|         |       |     | power standard cells as usable. So that the synthesis can use them. These low power standard cells are usually marked 'dont_use true' in the liberty. That's |
+|         |       |     | why when the tool makes them usable (avoid = false), these warnings are flagged.                                                                             |
+|LBR-101  |Warning|    6|Unusable clock gating integrated cell found at the time of loading libraries. This warning happens because a particular library cell is defined as            |
+|         |       |     | 'clock_gating_integrated_cell', but 'dont_use' attribute is defined as true in the liberty library. To make Genus use this cell for clock gating insertion,  |
+|         |       |     | 'dont_use' attribute should be set to false.                                                                                                                 |
+|         |       |     |To make the cell usable, change the value of 'dont_use' attribute to false.                                                                                   |
+|LBR-162  |Info   |   20|Both 'pos_unate' and 'neg_unate' timing_sense arcs have been processed.                                                                                       |
+|         |       |     |Setting the 'timing_sense' to non_unate.                                                                                                                      |
+|LBR-412  |Info   |    1|Created nominal operating condition.                                                                                                                          |
+|         |       |     |The nominal operating condition is represented, either by the nominal PVT values specified in the library source                                              |
+|         |       |     | (via nom_process,nom_voltage and nom_temperature respectively), or by the default PVT values (1.0,1.0,1.0).                                                  |
+|MESG-11  |Warning|    1|Maximum message print count reached.                                                                                                                          |
+|PHYS-12  |Warning|    2|The variant range of wire parameters is too large. An example of wire parameters are, a WIDTH for layer, PITCH for layer, MINSPACING for layers, etc.         |
+|         |       |     |Check the consistency of the parameters, and see if you can ignore this message or you're using different LEF file with wrong parameters.                     |
+|PHYS-25  |Warning|    1|Minimum width of layer in LEF does not match minimum width of layer in cap table.                                                                             |
+|         |       |     |Compare the layer MinWidth of the cap_table_file with the MinWidth (WIDTH)                                                                                    |
+|         |       |     | of the corresponding layer in LEF. Set the attribute 'shrink_factor' to adjust the MinWidth layer value in the captable file                                 |
+|PHYS-279 |Warning|   12|Physical cell not defined in library.                                                                                                                         |
+|         |       |     |Ensure that the proper library files are available and have been imported.                                                                                    |
+|PHYS-752 |Info   |    2|Partition Based Synthesis execution skipped.                                                                                                                  |
+|RPT-16   |Info   |    1|Joules engine is used.                                                                                                                                        |
+|RPT_CG-12|Warning|    1|Potential error generating clock gating report.                                                                                                               |
+|         |       |     |The 'report clock_gating' command depends on the 'lp_insert_clock_gating' attribute.  Set it to 'true' before calling this command.                           |
+|RTLOPT-40|Info   |   10|Transformed datapath macro.                                                                                                                                   |
+|SYNTH-1  |Info   |    1|Synthesizing.                                                                                                                                                 |
+|SYNTH-2  |Info   |    1|Done synthesizing.                                                                                                                                            |
+|SYNTH-4  |Info   |    1|Mapping.                                                                                                                                                      |
+|SYNTH-5  |Info   |    1|Done mapping.                                                                                                                                                 |
+|SYNTH-7  |Info   |    1|Incrementally optimizing.                                                                                                                                     |
+|SYNTH-8  |Info   |    1|Done incrementally optimizing.                                                                                                                                |
+|SYNTH-33 |Warning|    1|The selected flow setting will be removed in a future release.                                                                                                |
+|         |       |     |Contact Cadence support to understand current flows.                                                                                                          |
+|TIM-1000 |Info   |    1|Multimode clock gating check is disabled.                                                                                                                     |
+|TUI-42   |Warning|    1|This command option will be obsolete in a next major release.                                                                                                 |
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
