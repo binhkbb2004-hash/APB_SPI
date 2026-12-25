@@ -18,6 +18,14 @@ This repository contains the complete **RTL-to-GDSII** design, coverage-driven f
 - **SPI Slave Robustness:** Single-clock-domain architecture using 2-FF metastability synchronizers and a **3-of-4 majority glitch filter** (rejecting 1- and 2-cycle spikes on `CS_in`, `SCLK_in`, `MOSI_in`), Burst TX preservation (`tx_loaded`), and zero hold-time boundary protection (`t_CSH = 0`).
 - **Buffering, Interrupts & Power Management:** Dual synchronous **16 × 32-bit FWFT FIFOs** (`TX_fifo`, `RX_fifo`), hardware-priority `RX_OVERRUN` (`R/W1C`), level-sensitive `spi_irq` gated by `SPI_EN`, 2-FF Reset synchronizer (`reset_sync`), and glitch-free Integrated Clock Gating (`clk_gating` / Sky130 `ICGX4`) with 1-cycle safe shutdown (`spi_en_d1`).
 
+### Documentation & Thesis Deliverables
+
+| Document | Online View (PDF) | Source File | Description |
+| :--- | :---: | :---: | :--- |
+| **Graduation Thesis Report** | [View PDF](Report/Bao_cao_DATN_PhanThanhBinh_20223683.pdf) | [DOCX](Report/Bao_cao_DATN_PhanThanhBinh_20223683.docx) | Full HUST Bachelor's thesis report (Chapters 1–5 & Appendices A–C) |
+| **Detailed Design Specification** | [View PDF](Document/APB-SPI_Detail_Specification.pdf) | [DOCX](Document/APB-SPI_Detail_Specification.docx) | Complete hardware specification (all 16 RTL modules, timing & architecture) |
+| **Verification Plan** | [View PDF](Document/APB_SPI_Verification_Plan.pdf) | [XLSX](Document/APB_SPI_Verification_Plan.xlsx) | Full 4-sheet verification plan (`Verification_Plan`, `Summary_Dashboard`, `SVA_Checkers`, `Functional_Coverage`) |
+
 ---
 
 ## 2. Register Map (`APB_SPI_top`)
@@ -93,8 +101,11 @@ APB_SPI/
 │       ├── rtl/                        # Back-End RTL copy (explicit Sky130 ICGX4 in clk_gating.v)
 │       ├── synthesis/                  # Cadence Genus 23.17 script (genus.tcl), netlist/SDC/SDF, QoR reports
 │       └── layout/                     # Cadence Innovus Stylus 23.37 MMMC view, sign-off reports & GDSII outputs
-├── Document/                           # Specification, Verification Plan, directory trees & reference docs
-└── Report/                             # Graduation thesis report (Bao_cao_DATN_PhanThanhBinh_20223683.docx)
+├── Document/                           # Full technical documentation & reference files
+│   ├── APB-SPI_Detail_Specification.pdf / .docx   # Complete IP detailed design specification
+│   └── APB_SPI_Verification_Plan.pdf / .xlsx      # Complete 4-sheet verification plan
+└── Report/                             # Graduation thesis report
+    └── Bao_cao_DATN_PhanThanhBinh_20223683.pdf / .docx
 ```
 
 ---
