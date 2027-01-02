@@ -1,0 +1,33 @@
+{
+  "signal": [
+    { "name": "PCLK", "wave": "P........" },
+    {},
+      { "name": "SPI_EN",         "wave": "1........" },
+      { "name": "PSEL",       "wave": "0..1.01.0" },
+      { "name": "PENABLE",    "wave": "0...10.10" },
+      { "name": "PWRITE",     "wave": "0..1.01.0" },
+      {
+        "name": "PADDR[7:0]",
+        "wave": "x..3.x3.x",
+        "data": ["0x04 (STATUS)", "0x04 (STATUS)"]
+      },
+      {
+        "name": "PWDATA",
+        "wave": "x..3.x3.x",
+        "data": ["0x0000_0020", "0x0000_0020"]
+      },
+      { "name": "wr_status",  "wave": "0...10.10" },
+    {},
+      { "name": "rx_full",    "wave": "1........" },
+      { "name": "rx_push",    "wave": "010.10..."},
+    {},
+      { "name": "rx_overrun_reg", "wave": "0.1.....0"},
+      { "name": "spi_irq",        "wave": "0.1.....0"}
+    ],
+  "head": {
+    "tick": 0
+  },
+  "config": {
+    "hscale": 2
+  }
+}

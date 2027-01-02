@@ -1,0 +1,686 @@
+# ======================================================================
+#   UVM SPI AVIP REGRESSION : mode3 (+UVM_TESTNAME=ApbSpiAvipMode3Test)
+#   LOG FILE                : verification_vip/sim_avip/logs/avip_mode3.log
+# ======================================================================
+# vsim -voptargs="+acc" "+UVM_TESTNAME=ApbSpiAvipMode3Test" "+UVM_VERBOSITY=UVM_LOW" "+VERBOSE=1" work.tb_apb_spi_avip 
+# Start time: 21:22:41 on Jan 01,2027
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.apb_master_bfm(fast)
+# Loading work.avip_ctrl_if(fast)
+# Loading work.tb_pkg(fast)
+# Loading work.SpiSlaveDriverBFM(fast)
+# Loading work.SpiSlaveMonitorBFM(fast)
+# Loading work.SpiGlobalsPkg(fast)
+# Loading work.SpiMasterDriverBFM(fast)
+# Loading work.SpiMasterMonitorBFM(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.SpiSlavePkg(fast)
+# Loading work.SpiMasterPkg(fast)
+# Loading work.apb_spi_avip_pkg(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.tb_apb_spi_avip(fast)
+# Loading work.avip_ctrl_if(fast__2)
+# Loading work.apb_master_bfm(fast__2)
+# Loading work.APB_SPI_top(fast)
+# Loading work.reset_sync(fast)
+# Loading work.clk_gating(fast)
+# Loading work.APB_Interface(fast)
+# Loading work.APB_decoder(fast)
+# Loading work.register_bank(fast)
+# Loading work.TX_fifo(fast)
+# Loading work.RX_fifo(fast)
+# Loading work.SPI_Core(fast)
+# Loading work.input_conditioner(fast)
+# Loading work.baud_gen(fast)
+# Loading work.slave_select(fast)
+# Loading work.shift_reg(fast)
+# Loading work.spi_fsm(fast)
+# Loading work.master_fsm(fast)
+# Loading work.slave_fsm(fast)
+# Loading work.apb_spi_sva(fast)
+# Loading work.SpiInterface_sv_unit(fast)
+# Loading work.SpiInterface(fast__1)
+# Loading work.SpiSlaveAgentBFM(fast)
+# Loading work.SpiSlaveDriverBFM_sv_unit(fast)
+# Loading work.SpiSlaveDriverBFM(fast__2)
+# Loading work.SpiSlaveMonitorBFM_sv_unit(fast)
+# Loading work.SpiSlaveMonitorBFM(fast__2)
+# Loading work.SpiSlaveAssertions_sv_unit(fast)
+# Loading work.SpiSlaveAssertions(fast__2)
+# Loading work.SpiInterface(fast__2)
+# Loading work.SpiMasterAgentBFM(fast)
+# Loading work.SpiMasterDriverBFM_sv_unit(fast)
+# Loading work.SpiMasterDriverBFM(fast__2)
+# Loading work.SpiMasterMonitorBFM_sv_unit(fast)
+# Loading work.SpiMasterMonitorBFM(fast__2)
+# Loading work.SpiMasterAssertions_sv_unit(fast)
+# Loading work.SpiMasterAssertions(fast__2)
+# Loading C:/questasim64_2024.1/uvm-1.1d\win64\uvm_dpi.dll
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# Slave Driver BFM
+# Slave Monitor BFM
+# Slave Agent BFM
+# Master driver BFM
+# Master Monitor BFM
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\SpiMasterAssertions.sv(38) @ 0: reporter [SpiMasterAssertions] MASTER ASSERTIONS
+# Master Agent BFM
+# UVM_INFO @ 0: reporter [RNTST] Running test ApbSpiAvipMode3Test...
+# 
+# ======================================================================
+#   BUOC 2: UVM SPI AVIP INTEROP - SPI MODE 3 (DUT CPOL=1, CPHA=1 | VIP spiMode=CPOL1_CPHA0)
+# ======================================================================
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiSlave\/SpiSlaveMonitorProxy.sv(222) @ 0: uvm_test_top.s_agent.spiSlaveMonitorProxy [SpiSlaveMonitorProxy] Inside the SpiSlaveMonitorProxy
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterMonitorProxy.sv(130) @ 0: uvm_test_top.m_agent.spiMasterMonitorProxy [SpiMasterMonitorProxy] Inside the SpiMasterMonitorProxy
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveDriverBFM.sv(65) @ 720000: reporter [SpiSlaveDriverBFM] IDLE condition has been detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveMonitorBFM.sv(61) @ 720000: reporter [SpiSlaveMonitorBFM] IDLE condition has been detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\masterAgentBFM\SpiMasterMonitorBFM.sv(63) @ 800000: reporter [SpiMasterMonitorBFM] IDLE condition has been detected
+# 
+# --- PHAN A (DUT MASTER <-> VIP SLAVE) - SPI MODE 3 (DUT CPOL=1, CPHA=1 | VIP spiMode=CPOL1_CPHA0) (t=1571000 ns) ---
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveDriverBFM.sv(82) @ 2000000: reporter [SpiSlaveDriverBFM] Transfer start is detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveMonitorBFM.sv(78) @ 2000000: reporter [SpiSlaveMonitorBFM] Transfer start is detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveDriverBFM.sv(187) @ 4580000: reporter [SpiSlaveDriverBFM] End of Transfer Detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiSlave\/SpiSlaveDriverProxy.sv(136) @ 4580000: uvm_test_top.s_agent.spiSlaveDriverProxy [SpiSlaveDriverProxy] Received packet from SLAVE DRIVER BFM : , 
+#  -------------------------------------------------------
+# Name                   Type                 Size  Value
+# -------------------------------------------------------
+# SpiSlaveTransaction    SpiSlaveTransaction  -     @1043
+#   masterInSlaveOut[0]  integral             8     'h5a 
+#   masterOutSlaveIn[0]  integral             8     'ha5 
+# -------------------------------------------------------
+# 
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveMonitorBFM.sv(102) @ 4580000: reporter [SpiSlaveMonitorBFM] End of Transfer Detected
+# [PASS] A1_8B_0 [DUT Master RX_fifo] | actual = 0x0000005a
+# [PASS] A1_8B_0 [VIP SlaveMon MOSI size] | actual = 1
+# [PASS] A1_8B_0 [VIP SlaveMon MISO size] | actual = 1
+# [PASS] A1_8B_0 [VIP SlaveMon MOSI match] | actual = 0
+# [PASS] A1_8B_0 [VIP SlaveMon MISO match] | actual = 0
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveDriverBFM.sv(82) @ 4860000: reporter [SpiSlaveDriverBFM] Transfer start is detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveMonitorBFM.sv(78) @ 4860000: reporter [SpiSlaveMonitorBFM] Transfer start is detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveDriverBFM.sv(187) @ 7440000: reporter [SpiSlaveDriverBFM] End of Transfer Detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiSlave\/SpiSlaveDriverProxy.sv(136) @ 7440000: uvm_test_top.s_agent.spiSlaveDriverProxy [SpiSlaveDriverProxy] Received packet from SLAVE DRIVER BFM : , 
+#  -------------------------------------------------------
+# Name                   Type                 Size  Value
+# -------------------------------------------------------
+# SpiSlaveTransaction    SpiSlaveTransaction  -     @1064
+#   masterInSlaveOut[0]  integral             8     'hc3 
+#   masterOutSlaveIn[0]  integral             8     'h3c 
+# -------------------------------------------------------
+# 
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveMonitorBFM.sv(102) @ 7440000: reporter [SpiSlaveMonitorBFM] End of Transfer Detected
+# [PASS] A1_8B_1 [DUT Master RX_fifo] | actual = 0x000000c3
+# [PASS] A1_8B_1 [VIP SlaveMon MOSI size] | actual = 1
+# [PASS] A1_8B_1 [VIP SlaveMon MISO size] | actual = 1
+# [PASS] A1_8B_1 [VIP SlaveMon MOSI match] | actual = 0
+# [PASS] A1_8B_1 [VIP SlaveMon MISO match] | actual = 0
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveDriverBFM.sv(82) @ 7720000: reporter [SpiSlaveDriverBFM] Transfer start is detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveMonitorBFM.sv(78) @ 7720000: reporter [SpiSlaveMonitorBFM] Transfer start is detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveDriverBFM.sv(187) @ 10300000: reporter [SpiSlaveDriverBFM] End of Transfer Detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiSlave\/SpiSlaveDriverProxy.sv(136) @ 10300000: uvm_test_top.s_agent.spiSlaveDriverProxy [SpiSlaveDriverProxy] Received packet from SLAVE DRIVER BFM : , 
+#  -------------------------------------------------------
+# Name                   Type                 Size  Value
+# -------------------------------------------------------
+# SpiSlaveTransaction    SpiSlaveTransaction  -     @1084
+#   masterInSlaveOut[0]  integral             8     'h0  
+#   masterOutSlaveIn[0]  integral             8     'hff 
+# -------------------------------------------------------
+# 
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveMonitorBFM.sv(102) @ 10300000: reporter [SpiSlaveMonitorBFM] End of Transfer Detected
+# [PASS] A1_8B_2 [DUT Master RX_fifo] | actual = 0x00000000
+# [PASS] A1_8B_2 [VIP SlaveMon MOSI size] | actual = 1
+# [PASS] A1_8B_2 [VIP SlaveMon MISO size] | actual = 1
+# [PASS] A1_8B_2 [VIP SlaveMon MOSI match] | actual = 0
+# [PASS] A1_8B_2 [VIP SlaveMon MISO match] | actual = 0
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveDriverBFM.sv(82) @ 10580000: reporter [SpiSlaveDriverBFM] Transfer start is detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveMonitorBFM.sv(78) @ 10580000: reporter [SpiSlaveMonitorBFM] Transfer start is detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveDriverBFM.sv(187) @ 13160000: reporter [SpiSlaveDriverBFM] End of Transfer Detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiSlave\/SpiSlaveDriverProxy.sv(136) @ 13160000: uvm_test_top.s_agent.spiSlaveDriverProxy [SpiSlaveDriverProxy] Received packet from SLAVE DRIVER BFM : , 
+#  -------------------------------------------------------
+# Name                   Type                 Size  Value
+# -------------------------------------------------------
+# SpiSlaveTransaction    SpiSlaveTransaction  -     @1104
+#   masterInSlaveOut[0]  integral             8     'h7e 
+#   masterOutSlaveIn[0]  integral             8     'h81 
+# -------------------------------------------------------
+# 
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveMonitorBFM.sv(102) @ 13160000: reporter [SpiSlaveMonitorBFM] End of Transfer Detected
+# [PASS] A1_8B_3 [DUT Master RX_fifo] | actual = 0x0000007e
+# [PASS] A1_8B_3 [VIP SlaveMon MOSI size] | actual = 1
+# [PASS] A1_8B_3 [VIP SlaveMon MISO size] | actual = 1
+# [PASS] A1_8B_3 [VIP SlaveMon MOSI match] | actual = 0
+# [PASS] A1_8B_3 [VIP SlaveMon MISO match] | actual = 0
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveDriverBFM.sv(82) @ 13720000: reporter [SpiSlaveDriverBFM] Transfer start is detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveMonitorBFM.sv(78) @ 13720000: reporter [SpiSlaveMonitorBFM] Transfer start is detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveDriverBFM.sv(187) @ 18860000: reporter [SpiSlaveDriverBFM] End of Transfer Detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiSlave\/SpiSlaveDriverProxy.sv(136) @ 18860000: uvm_test_top.s_agent.spiSlaveDriverProxy [SpiSlaveDriverProxy] Received packet from SLAVE DRIVER BFM : , 
+#  -------------------------------------------------------
+# Name                   Type                 Size  Value
+# -------------------------------------------------------
+# SpiSlaveTransaction    SpiSlaveTransaction  -     @1124
+#   masterInSlaveOut[0]  integral             8     'h12 
+#   masterInSlaveOut[1]  integral             8     'h34 
+#   masterOutSlaveIn[0]  integral             8     'hca 
+#   masterOutSlaveIn[1]  integral             8     'hfe 
+# -------------------------------------------------------
+# 
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveMonitorBFM.sv(102) @ 18860000: reporter [SpiSlaveMonitorBFM] End of Transfer Detected
+# [PASS] A2_16B_0 [DUT Master RX_fifo] | actual = 0x00001234
+# [PASS] A2_16B_0 [VIP SlaveMon MOSI size] | actual = 2
+# [PASS] A2_16B_0 [VIP SlaveMon MISO size] | actual = 2
+# [PASS] A2_16B_0 [VIP SlaveMon MOSI match] | actual = 0
+# [PASS] A2_16B_0 [VIP SlaveMon MISO match] | actual = 0
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveDriverBFM.sv(82) @ 19140000: reporter [SpiSlaveDriverBFM] Transfer start is detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveMonitorBFM.sv(78) @ 19140000: reporter [SpiSlaveMonitorBFM] Transfer start is detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveDriverBFM.sv(187) @ 24280000: reporter [SpiSlaveDriverBFM] End of Transfer Detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiSlave\/SpiSlaveDriverProxy.sv(136) @ 24280000: uvm_test_top.s_agent.spiSlaveDriverProxy [SpiSlaveDriverProxy] Received packet from SLAVE DRIVER BFM : , 
+#  -------------------------------------------------------
+# Name                   Type                 Size  Value
+# -------------------------------------------------------
+# SpiSlaveTransaction    SpiSlaveTransaction  -     @1144
+#   masterInSlaveOut[0]  integral             8     'h56 
+#   masterInSlaveOut[1]  integral             8     'h78 
+#   masterOutSlaveIn[0]  integral             8     'hbe 
+#   masterOutSlaveIn[1]  integral             8     'hef 
+# -------------------------------------------------------
+# 
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveMonitorBFM.sv(102) @ 24280000: reporter [SpiSlaveMonitorBFM] End of Transfer Detected
+# [PASS] A2_16B_1 [DUT Master RX_fifo] | actual = 0x00005678
+# [PASS] A2_16B_1 [VIP SlaveMon MOSI size] | actual = 2
+# [PASS] A2_16B_1 [VIP SlaveMon MISO size] | actual = 2
+# [PASS] A2_16B_1 [VIP SlaveMon MOSI match] | actual = 0
+# [PASS] A2_16B_1 [VIP SlaveMon MISO match] | actual = 0
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveDriverBFM.sv(82) @ 24840000: reporter [SpiSlaveDriverBFM] Transfer start is detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveMonitorBFM.sv(78) @ 24840000: reporter [SpiSlaveMonitorBFM] Transfer start is detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveDriverBFM.sv(187) @ 32540000: reporter [SpiSlaveDriverBFM] End of Transfer Detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiSlave\/SpiSlaveDriverProxy.sv(136) @ 32540000: uvm_test_top.s_agent.spiSlaveDriverProxy [SpiSlaveDriverProxy] Received packet from SLAVE DRIVER BFM : , 
+#  -------------------------------------------------------
+# Name                   Type                 Size  Value
+# -------------------------------------------------------
+# SpiSlaveTransaction    SpiSlaveTransaction  -     @1164
+#   masterInSlaveOut[0]  integral             8     'h1a 
+#   masterInSlaveOut[1]  integral             8     'h2b 
+#   masterInSlaveOut[2]  integral             8     'h3c 
+#   masterOutSlaveIn[0]  integral             8     'ha1 
+#   masterOutSlaveIn[1]  integral             8     'hb2 
+#   masterOutSlaveIn[2]  integral             8     'hc3 
+# -------------------------------------------------------
+# 
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveMonitorBFM.sv(102) @ 32540000: reporter [SpiSlaveMonitorBFM] End of Transfer Detected
+# [PASS] A3_24B_0 [DUT Master RX_fifo] | actual = 0x001a2b3c
+# [PASS] A3_24B_0 [VIP SlaveMon MOSI size] | actual = 3
+# [PASS] A3_24B_0 [VIP SlaveMon MISO size] | actual = 3
+# [PASS] A3_24B_0 [VIP SlaveMon MOSI match] | actual = 0
+# [PASS] A3_24B_0 [VIP SlaveMon MISO match] | actual = 0
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveDriverBFM.sv(82) @ 32820000: reporter [SpiSlaveDriverBFM] Transfer start is detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveMonitorBFM.sv(78) @ 32820000: reporter [SpiSlaveMonitorBFM] Transfer start is detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveDriverBFM.sv(187) @ 40520000: reporter [SpiSlaveDriverBFM] End of Transfer Detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiSlave\/SpiSlaveDriverProxy.sv(136) @ 40520000: uvm_test_top.s_agent.spiSlaveDriverProxy [SpiSlaveDriverProxy] Received packet from SLAVE DRIVER BFM : , 
+#  -------------------------------------------------------
+# Name                   Type                 Size  Value
+# -------------------------------------------------------
+# SpiSlaveTransaction    SpiSlaveTransaction  -     @1184
+#   masterInSlaveOut[0]  integral             8     'h7f 
+#   masterInSlaveOut[1]  integral             8     'haa 
+#   masterInSlaveOut[2]  integral             8     'h55 
+#   masterOutSlaveIn[0]  integral             8     'h80 
+#   masterOutSlaveIn[1]  integral             8     'h55 
+#   masterOutSlaveIn[2]  integral             8     'haa 
+# -------------------------------------------------------
+# 
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveMonitorBFM.sv(102) @ 40520000: reporter [SpiSlaveMonitorBFM] End of Transfer Detected
+# [PASS] A3_24B_1 [DUT Master RX_fifo] | actual = 0x007faa55
+# [PASS] A3_24B_1 [VIP SlaveMon MOSI size] | actual = 3
+# [PASS] A3_24B_1 [VIP SlaveMon MISO size] | actual = 3
+# [PASS] A3_24B_1 [VIP SlaveMon MOSI match] | actual = 0
+# [PASS] A3_24B_1 [VIP SlaveMon MISO match] | actual = 0
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveDriverBFM.sv(82) @ 41080000: reporter [SpiSlaveDriverBFM] Transfer start is detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveMonitorBFM.sv(78) @ 41080000: reporter [SpiSlaveMonitorBFM] Transfer start is detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveDriverBFM.sv(187) @ 51340000: reporter [SpiSlaveDriverBFM] End of Transfer Detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiSlave\/SpiSlaveDriverProxy.sv(136) @ 51340000: uvm_test_top.s_agent.spiSlaveDriverProxy [SpiSlaveDriverProxy] Received packet from SLAVE DRIVER BFM : , 
+#  -------------------------------------------------------
+# Name                   Type                 Size  Value
+# -------------------------------------------------------
+# SpiSlaveTransaction    SpiSlaveTransaction  -     @1204
+#   masterInSlaveOut[0]  integral             8     'hca 
+#   masterInSlaveOut[1]  integral             8     'hfe 
+#   masterInSlaveOut[2]  integral             8     'hba 
+#   masterInSlaveOut[3]  integral             8     'hbe 
+#   masterOutSlaveIn[0]  integral             8     'hde 
+#   masterOutSlaveIn[1]  integral             8     'had 
+#   masterOutSlaveIn[2]  integral             8     'hbe 
+#   masterOutSlaveIn[3]  integral             8     'hef 
+# -------------------------------------------------------
+# 
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveMonitorBFM.sv(102) @ 51340000: reporter [SpiSlaveMonitorBFM] End of Transfer Detected
+# [PASS] A4_32B_0 [DUT Master RX_fifo] | actual = 0xcafebabe
+# [PASS] A4_32B_0 [VIP SlaveMon MOSI size] | actual = 4
+# [PASS] A4_32B_0 [VIP SlaveMon MISO size] | actual = 4
+# [PASS] A4_32B_0 [VIP SlaveMon MOSI match] | actual = 0
+# [PASS] A4_32B_0 [VIP SlaveMon MISO match] | actual = 0
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveDriverBFM.sv(82) @ 51620000: reporter [SpiSlaveDriverBFM] Transfer start is detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveMonitorBFM.sv(78) @ 51620000: reporter [SpiSlaveMonitorBFM] Transfer start is detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveDriverBFM.sv(187) @ 61880000: reporter [SpiSlaveDriverBFM] End of Transfer Detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiSlave\/SpiSlaveDriverProxy.sv(136) @ 61880000: uvm_test_top.s_agent.spiSlaveDriverProxy [SpiSlaveDriverProxy] Received packet from SLAVE DRIVER BFM : , 
+#  -------------------------------------------------------
+# Name                   Type                 Size  Value
+# -------------------------------------------------------
+# SpiSlaveTransaction    SpiSlaveTransaction  -     @1224
+#   masterInSlaveOut[0]  integral             8     'h89 
+#   masterInSlaveOut[1]  integral             8     'hab 
+#   masterInSlaveOut[2]  integral             8     'hcd 
+#   masterInSlaveOut[3]  integral             8     'hef 
+#   masterOutSlaveIn[0]  integral             8     'h1  
+#   masterOutSlaveIn[1]  integral             8     'h23 
+#   masterOutSlaveIn[2]  integral             8     'h45 
+#   masterOutSlaveIn[3]  integral             8     'h67 
+# -------------------------------------------------------
+# 
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveMonitorBFM.sv(102) @ 61880000: reporter [SpiSlaveMonitorBFM] End of Transfer Detected
+# [PASS] A4_32B_1 [DUT Master RX_fifo] | actual = 0x89abcdef
+# [PASS] A4_32B_1 [VIP SlaveMon MOSI size] | actual = 4
+# [PASS] A4_32B_1 [VIP SlaveMon MISO size] | actual = 4
+# [PASS] A4_32B_1 [VIP SlaveMon MOSI match] | actual = 0
+# [PASS] A4_32B_1 [VIP SlaveMon MISO match] | actual = 0
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveDriverBFM.sv(82) @ 62440000: reporter [SpiSlaveDriverBFM] Transfer start is detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveMonitorBFM.sv(78) @ 62440000: reporter [SpiSlaveMonitorBFM] Transfer start is detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveMonitorBFM.sv(102) @ 83080000: reporter [SpiSlaveMonitorBFM] End of Transfer Detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\slaveAgentBFM\SpiSlaveDriverBFM.sv(187) @ 83080000: reporter [SpiSlaveDriverBFM] End of Transfer Detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiSlave\/SpiSlaveDriverProxy.sv(136) @ 83080000: uvm_test_top.s_agent.spiSlaveDriverProxy [SpiSlaveDriverProxy] Received packet from SLAVE DRIVER BFM : , 
+#  -------------------------------------------------------
+# Name                   Type                 Size  Value
+# -------------------------------------------------------
+# SpiSlaveTransaction    SpiSlaveTransaction  -     @1252
+#   masterInSlaveOut[0]  integral             8     'he0 
+#   masterInSlaveOut[1]  integral             8     'hdf 
+#   masterInSlaveOut[2]  integral             8     'hde 
+#   masterInSlaveOut[3]  integral             8     'hdd 
+#   masterInSlaveOut[4]  integral             8     'hdc 
+#   masterInSlaveOut[5]  integral             8     'hdb 
+#   masterInSlaveOut[6]  integral             8     'hda 
+#   masterInSlaveOut[7]  integral             8     'hd9 
+#   masterOutSlaveIn[0]  integral             8     'h10 
+#   masterOutSlaveIn[1]  integral             8     'h11 
+#   masterOutSlaveIn[2]  integral             8     'h12 
+#   masterOutSlaveIn[3]  integral             8     'h13 
+#   masterOutSlaveIn[4]  integral             8     'h14 
+#   masterOutSlaveIn[5]  integral             8     'h15 
+#   masterOutSlaveIn[6]  integral             8     'h16 
+#   masterOutSlaveIn[7]  integral             8     'h17 
+# -------------------------------------------------------
+# 
+# [PASS] A5_BURST_64B [DUT Master RX burst match] | actual = 0
+# [PASS] A5_BURST_64B [VIP SlaveMon MOSI size] | actual = 8
+# [PASS] A5_BURST_64B [VIP SlaveMon MISO size] | actual = 8
+# [PASS] A5_BURST_64B [VIP SlaveMon MOSI match] | actual = 0
+# [PASS] A5_BURST_64B [VIP SlaveMon MISO match] | actual = 0
+# 
+# --- PHAN B (VIP MASTER <-> DUT SLAVE) - SPI MODE 3 (DUT CPOL=1, CPHA=1 | VIP spiMode=CPOL1_CPHA0) (t=83631000 ns) ---
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterConfigConverter.sv(50) @ 84200000: reporter [conv_bd] bd = 
+#  2
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\masterAgentBFM\SpiMasterDriverBFM.sv(113) @ 84200000: reporter [SpiMasterDriverBFM] Transfer start is detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\masterAgentBFM\SpiMasterMonitorBFM.sv(82) @ 84400000: reporter [SpiMasterMonitorBFM] Transfer start is detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterConfigConverter.sv(50) @ 84400000: reporter [conv_bd] bd = 
+#  2
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\masterAgentBFM\SpiMasterMonitorBFM.sv(106) @ 89000000: reporter [SpiMasterMonitorBFM] End of Transfer Detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterDriverProxy.sv(192) @ 89500000: uvm_test_top.m_agent.spiMasterDriverProxy [SpiMasterDriverProxy] BFM STRUCT MASTERPACKETSTRUCT : , 
+#  '{cs:0, masterOutSlaveIn:'{0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 150}, noOfMosiBitsTransfer:8, masterInSlaveOut:'{0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 105}, noOfMisoBitsTransfer:8}
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterDriverProxy.sv(170) @ 89500000: uvm_test_top.m_agent.spiMasterDriverProxy [SpiMasterDriverProxy] Received masterPacketStruct from MASTER DRIVER BFM : , 
+#  --------------------------------------------------------
+# Name                   Type                  Size  Value
+# --------------------------------------------------------
+# SpiMasterTransaction   SpiMasterTransaction  -     @1273
+#   cs                   integral              2     'b0  
+#   masterOutSlaveIn[0]  integral              8     'h96 
+#   masterInSlaveOut[0]  integral              8     'h69 
+# --------------------------------------------------------
+# 
+# [PASS] B1_8B_0 [DUT Slave RX_fifo] | actual = 0x00000096
+# [PASS] B1_8B_0 [VIP MasterMon MOSI size] | actual = 1
+# [PASS] B1_8B_0 [VIP MasterMon MISO size] | actual = 1
+# [PASS] B1_8B_0 [VIP MasterMon MOSI match] | actual = 0
+# [PASS] B1_8B_0 [VIP MasterMon MISO match] | actual = 0
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterConfigConverter.sv(50) @ 90000000: reporter [conv_bd] bd = 
+#  2
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\masterAgentBFM\SpiMasterDriverBFM.sv(113) @ 90000000: reporter [SpiMasterDriverBFM] Transfer start is detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\masterAgentBFM\SpiMasterMonitorBFM.sv(82) @ 90200000: reporter [SpiMasterMonitorBFM] Transfer start is detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterConfigConverter.sv(50) @ 90200000: reporter [conv_bd] bd = 
+#  2
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\masterAgentBFM\SpiMasterMonitorBFM.sv(106) @ 94800000: reporter [SpiMasterMonitorBFM] End of Transfer Detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterDriverProxy.sv(192) @ 95300000: uvm_test_top.m_agent.spiMasterDriverProxy [SpiMasterDriverProxy] BFM STRUCT MASTERPACKETSTRUCT : , 
+#  '{cs:0, masterOutSlaveIn:'{0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 85}, noOfMosiBitsTransfer:8, masterInSlaveOut:'{0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 170}, noOfMisoBitsTransfer:8}
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterDriverProxy.sv(170) @ 95300000: uvm_test_top.m_agent.spiMasterDriverProxy [SpiMasterDriverProxy] Received masterPacketStruct from MASTER DRIVER BFM : , 
+#  --------------------------------------------------------
+# Name                   Type                  Size  Value
+# --------------------------------------------------------
+# SpiMasterTransaction   SpiMasterTransaction  -     @1294
+#   cs                   integral              2     'b0  
+#   masterOutSlaveIn[0]  integral              8     'h55 
+#   masterInSlaveOut[0]  integral              8     'haa 
+# --------------------------------------------------------
+# 
+# [PASS] B1_8B_1 [DUT Slave RX_fifo] | actual = 0x00000055
+# [PASS] B1_8B_1 [VIP MasterMon MOSI size] | actual = 1
+# [PASS] B1_8B_1 [VIP MasterMon MISO size] | actual = 1
+# [PASS] B1_8B_1 [VIP MasterMon MOSI match] | actual = 0
+# [PASS] B1_8B_1 [VIP MasterMon MISO match] | actual = 0
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterConfigConverter.sv(50) @ 95800000: reporter [conv_bd] bd = 
+#  2
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\masterAgentBFM\SpiMasterDriverBFM.sv(113) @ 95800000: reporter [SpiMasterDriverBFM] Transfer start is detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\masterAgentBFM\SpiMasterMonitorBFM.sv(82) @ 96000000: reporter [SpiMasterMonitorBFM] Transfer start is detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterConfigConverter.sv(50) @ 96000000: reporter [conv_bd] bd = 
+#  2
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\masterAgentBFM\SpiMasterMonitorBFM.sv(106) @ 100600000: reporter [SpiMasterMonitorBFM] End of Transfer Detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterDriverProxy.sv(192) @ 101100000: uvm_test_top.m_agent.spiMasterDriverProxy [SpiMasterDriverProxy] BFM STRUCT MASTERPACKETSTRUCT : , 
+#  '{cs:0, masterOutSlaveIn:'{0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 15}, noOfMosiBitsTransfer:8, masterInSlaveOut:'{0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 240}, noOfMisoBitsTransfer:8}
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterDriverProxy.sv(170) @ 101100000: uvm_test_top.m_agent.spiMasterDriverProxy [SpiMasterDriverProxy] Received masterPacketStruct from MASTER DRIVER BFM : , 
+#  --------------------------------------------------------
+# Name                   Type                  Size  Value
+# --------------------------------------------------------
+# SpiMasterTransaction   SpiMasterTransaction  -     @1314
+#   cs                   integral              2     'b0  
+#   masterOutSlaveIn[0]  integral              8     'hf  
+#   masterInSlaveOut[0]  integral              8     'hf0 
+# --------------------------------------------------------
+# 
+# [PASS] B1_8B_2 [DUT Slave RX_fifo] | actual = 0x0000000f
+# [PASS] B1_8B_2 [VIP MasterMon MOSI size] | actual = 1
+# [PASS] B1_8B_2 [VIP MasterMon MISO size] | actual = 1
+# [PASS] B1_8B_2 [VIP MasterMon MOSI match] | actual = 0
+# [PASS] B1_8B_2 [VIP MasterMon MISO match] | actual = 0
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterConfigConverter.sv(50) @ 101600000: reporter [conv_bd] bd = 
+#  2
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\masterAgentBFM\SpiMasterDriverBFM.sv(113) @ 101600000: reporter [SpiMasterDriverBFM] Transfer start is detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\masterAgentBFM\SpiMasterMonitorBFM.sv(82) @ 101800000: reporter [SpiMasterMonitorBFM] Transfer start is detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterConfigConverter.sv(50) @ 101800000: reporter [conv_bd] bd = 
+#  2
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\masterAgentBFM\SpiMasterMonitorBFM.sv(106) @ 106400000: reporter [SpiMasterMonitorBFM] End of Transfer Detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterDriverProxy.sv(192) @ 106900000: uvm_test_top.m_agent.spiMasterDriverProxy [SpiMasterDriverProxy] BFM STRUCT MASTERPACKETSTRUCT : , 
+#  '{cs:0, masterOutSlaveIn:'{0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 131}, noOfMosiBitsTransfer:8, masterInSlaveOut:'{0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 193}, noOfMisoBitsTransfer:8}
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterDriverProxy.sv(170) @ 106900000: uvm_test_top.m_agent.spiMasterDriverProxy [SpiMasterDriverProxy] Received masterPacketStruct from MASTER DRIVER BFM : , 
+#  --------------------------------------------------------
+# Name                   Type                  Size  Value
+# --------------------------------------------------------
+# SpiMasterTransaction   SpiMasterTransaction  -     @1334
+#   cs                   integral              2     'b0  
+#   masterOutSlaveIn[0]  integral              8     'h83 
+#   masterInSlaveOut[0]  integral              8     'hc1 
+# --------------------------------------------------------
+# 
+# [PASS] B1_8B_3 [DUT Slave RX_fifo] | actual = 0x00000083
+# [PASS] B1_8B_3 [VIP MasterMon MOSI size] | actual = 1
+# [PASS] B1_8B_3 [VIP MasterMon MISO size] | actual = 1
+# [PASS] B1_8B_3 [VIP MasterMon MOSI match] | actual = 0
+# [PASS] B1_8B_3 [VIP MasterMon MISO match] | actual = 0
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterConfigConverter.sv(50) @ 107800000: reporter [conv_bd] bd = 
+#  2
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\masterAgentBFM\SpiMasterDriverBFM.sv(113) @ 107800000: reporter [SpiMasterDriverBFM] Transfer start is detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\masterAgentBFM\SpiMasterMonitorBFM.sv(82) @ 108000000: reporter [SpiMasterMonitorBFM] Transfer start is detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterConfigConverter.sv(50) @ 108000000: reporter [conv_bd] bd = 
+#  2
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\masterAgentBFM\SpiMasterMonitorBFM.sv(106) @ 115800000: reporter [SpiMasterMonitorBFM] End of Transfer Detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterDriverProxy.sv(192) @ 116300000: uvm_test_top.m_agent.spiMasterDriverProxy [SpiMasterDriverProxy] BFM STRUCT MASTERPACKETSTRUCT : , 
+#  '{cs:0, masterOutSlaveIn:'{0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 87, 19}, noOfMosiBitsTransfer:16, masterInSlaveOut:'{0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 104, 36}, noOfMisoBitsTransfer:16}
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterDriverProxy.sv(170) @ 116300000: uvm_test_top.m_agent.spiMasterDriverProxy [SpiMasterDriverProxy] Received masterPacketStruct from MASTER DRIVER BFM : , 
+#  --------------------------------------------------------
+# Name                   Type                  Size  Value
+# --------------------------------------------------------
+# SpiMasterTransaction   SpiMasterTransaction  -     @1354
+#   cs                   integral              2     'b0  
+#   masterOutSlaveIn[0]  integral              8     'h13 
+#   masterOutSlaveIn[1]  integral              8     'h57 
+#   masterInSlaveOut[0]  integral              8     'h24 
+#   masterInSlaveOut[1]  integral              8     'h68 
+# --------------------------------------------------------
+# 
+# [PASS] B2_16B_0 [DUT Slave RX_fifo] | actual = 0x00001357
+# [PASS] B2_16B_0 [VIP MasterMon MOSI size] | actual = 2
+# [PASS] B2_16B_0 [VIP MasterMon MISO size] | actual = 2
+# [PASS] B2_16B_0 [VIP MasterMon MOSI match] | actual = 0
+# [PASS] B2_16B_0 [VIP MasterMon MISO match] | actual = 0
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterConfigConverter.sv(50) @ 116800000: reporter [conv_bd] bd = 
+#  2
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\masterAgentBFM\SpiMasterDriverBFM.sv(113) @ 116800000: reporter [SpiMasterDriverBFM] Transfer start is detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\masterAgentBFM\SpiMasterMonitorBFM.sv(82) @ 117000000: reporter [SpiMasterMonitorBFM] Transfer start is detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterConfigConverter.sv(50) @ 117000000: reporter [conv_bd] bd = 
+#  2
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\masterAgentBFM\SpiMasterMonitorBFM.sv(106) @ 124800000: reporter [SpiMasterMonitorBFM] End of Transfer Detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterDriverProxy.sv(192) @ 125300000: uvm_test_top.m_agent.spiMasterDriverProxy [SpiMasterDriverProxy] BFM STRUCT MASTERPACKETSTRUCT : , 
+#  '{cs:0, masterOutSlaveIn:'{0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 205, 171}, noOfMosiBitsTransfer:16, masterInSlaveOut:'{0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 239}, noOfMisoBitsTransfer:16}
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterDriverProxy.sv(170) @ 125300000: uvm_test_top.m_agent.spiMasterDriverProxy [SpiMasterDriverProxy] Received masterPacketStruct from MASTER DRIVER BFM : , 
+#  --------------------------------------------------------
+# Name                   Type                  Size  Value
+# --------------------------------------------------------
+# SpiMasterTransaction   SpiMasterTransaction  -     @1374
+#   cs                   integral              2     'b0  
+#   masterOutSlaveIn[0]  integral              8     'hab 
+#   masterOutSlaveIn[1]  integral              8     'hcd 
+#   masterInSlaveOut[0]  integral              8     'hef 
+#   masterInSlaveOut[1]  integral              8     'h1  
+# --------------------------------------------------------
+# 
+# [PASS] B2_16B_1 [DUT Slave RX_fifo] | actual = 0x0000abcd
+# [PASS] B2_16B_1 [VIP MasterMon MOSI size] | actual = 2
+# [PASS] B2_16B_1 [VIP MasterMon MISO size] | actual = 2
+# [PASS] B2_16B_1 [VIP MasterMon MOSI match] | actual = 0
+# [PASS] B2_16B_1 [VIP MasterMon MISO match] | actual = 0
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterConfigConverter.sv(50) @ 126200000: reporter [conv_bd] bd = 
+#  2
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\masterAgentBFM\SpiMasterDriverBFM.sv(113) @ 126200000: reporter [SpiMasterDriverBFM] Transfer start is detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\masterAgentBFM\SpiMasterMonitorBFM.sv(82) @ 126400000: reporter [SpiMasterMonitorBFM] Transfer start is detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterConfigConverter.sv(50) @ 126400000: reporter [conv_bd] bd = 
+#  2
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\masterAgentBFM\SpiMasterMonitorBFM.sv(106) @ 137400000: reporter [SpiMasterMonitorBFM] End of Transfer Detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterDriverProxy.sv(192) @ 137900000: uvm_test_top.m_agent.spiMasterDriverProxy [SpiMasterDriverProxy] BFM STRUCT MASTERPACKETSTRUCT : , 
+#  '{cs:0, masterOutSlaveIn:'{0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 51, 34, 17}, noOfMosiBitsTransfer:24, masterInSlaveOut:'{0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 102, 85, 68}, noOfMisoBitsTransfer:24}
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterDriverProxy.sv(170) @ 137900000: uvm_test_top.m_agent.spiMasterDriverProxy [SpiMasterDriverProxy] Received masterPacketStruct from MASTER DRIVER BFM : , 
+#  --------------------------------------------------------
+# Name                   Type                  Size  Value
+# --------------------------------------------------------
+# SpiMasterTransaction   SpiMasterTransaction  -     @1394
+#   cs                   integral              2     'b0  
+#   masterOutSlaveIn[0]  integral              8     'h11 
+#   masterOutSlaveIn[1]  integral              8     'h22 
+#   masterOutSlaveIn[2]  integral              8     'h33 
+#   masterInSlaveOut[0]  integral              8     'h44 
+#   masterInSlaveOut[1]  integral              8     'h55 
+#   masterInSlaveOut[2]  integral              8     'h66 
+# --------------------------------------------------------
+# 
+# [PASS] B3_24B_0 [DUT Slave RX_fifo] | actual = 0x00112233
+# [PASS] B3_24B_0 [VIP MasterMon MOSI size] | actual = 3
+# [PASS] B3_24B_0 [VIP MasterMon MISO size] | actual = 3
+# [PASS] B3_24B_0 [VIP MasterMon MOSI match] | actual = 0
+# [PASS] B3_24B_0 [VIP MasterMon MISO match] | actual = 0
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterConfigConverter.sv(50) @ 138400000: reporter [conv_bd] bd = 
+#  2
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\masterAgentBFM\SpiMasterDriverBFM.sv(113) @ 138400000: reporter [SpiMasterDriverBFM] Transfer start is detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\masterAgentBFM\SpiMasterMonitorBFM.sv(82) @ 138600000: reporter [SpiMasterMonitorBFM] Transfer start is detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterConfigConverter.sv(50) @ 138600000: reporter [conv_bd] bd = 
+#  2
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\masterAgentBFM\SpiMasterMonitorBFM.sv(106) @ 149600000: reporter [SpiMasterMonitorBFM] End of Transfer Detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterDriverProxy.sv(192) @ 150100000: uvm_test_top.m_agent.spiMasterDriverProxy [SpiMasterDriverProxy] BFM STRUCT MASTERPACKETSTRUCT : , 
+#  '{cs:0, masterOutSlaveIn:'{0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 186, 220, 254}, noOfMosiBitsTransfer:24, masterInSlaveOut:'{0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 84, 118, 152}, noOfMisoBitsTransfer:24}
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterDriverProxy.sv(170) @ 150100000: uvm_test_top.m_agent.spiMasterDriverProxy [SpiMasterDriverProxy] Received masterPacketStruct from MASTER DRIVER BFM : , 
+#  --------------------------------------------------------
+# Name                   Type                  Size  Value
+# --------------------------------------------------------
+# SpiMasterTransaction   SpiMasterTransaction  -     @1414
+#   cs                   integral              2     'b0  
+#   masterOutSlaveIn[0]  integral              8     'hfe 
+#   masterOutSlaveIn[1]  integral              8     'hdc 
+#   masterOutSlaveIn[2]  integral              8     'hba 
+#   masterInSlaveOut[0]  integral              8     'h98 
+#   masterInSlaveOut[1]  integral              8     'h76 
+#   masterInSlaveOut[2]  integral              8     'h54 
+# --------------------------------------------------------
+# 
+# [PASS] B3_24B_1 [DUT Slave RX_fifo] | actual = 0x00fedcba
+# [PASS] B3_24B_1 [VIP MasterMon MOSI size] | actual = 3
+# [PASS] B3_24B_1 [VIP MasterMon MISO size] | actual = 3
+# [PASS] B3_24B_1 [VIP MasterMon MOSI match] | actual = 0
+# [PASS] B3_24B_1 [VIP MasterMon MISO match] | actual = 0
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterConfigConverter.sv(50) @ 151000000: reporter [conv_bd] bd = 
+#  2
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\masterAgentBFM\SpiMasterDriverBFM.sv(113) @ 151000000: reporter [SpiMasterDriverBFM] Transfer start is detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\masterAgentBFM\SpiMasterMonitorBFM.sv(82) @ 151200000: reporter [SpiMasterMonitorBFM] Transfer start is detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterConfigConverter.sv(50) @ 151200000: reporter [conv_bd] bd = 
+#  2
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\masterAgentBFM\SpiMasterMonitorBFM.sv(106) @ 165400000: reporter [SpiMasterMonitorBFM] End of Transfer Detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterDriverProxy.sv(192) @ 165900000: uvm_test_top.m_agent.spiMasterDriverProxy [SpiMasterDriverProxy] BFM STRUCT MASTERPACKETSTRUCT : , 
+#  '{cs:0, masterOutSlaveIn:'{0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 12, 176, 206, 250}, noOfMosiBitsTransfer:32, masterInSlaveOut:'{0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 120, 86, 52, 18}, noOfMisoBitsTransfer:32}
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterDriverProxy.sv(170) @ 165900000: uvm_test_top.m_agent.spiMasterDriverProxy [SpiMasterDriverProxy] Received masterPacketStruct from MASTER DRIVER BFM : , 
+#  --------------------------------------------------------
+# Name                   Type                  Size  Value
+# --------------------------------------------------------
+# SpiMasterTransaction   SpiMasterTransaction  -     @1434
+#   cs                   integral              2     'b0  
+#   masterOutSlaveIn[0]  integral              8     'hfa 
+#   masterOutSlaveIn[1]  integral              8     'hce 
+#   masterOutSlaveIn[2]  integral              8     'hb0 
+#   masterOutSlaveIn[3]  integral              8     'hc  
+#   masterInSlaveOut[0]  integral              8     'h12 
+#   masterInSlaveOut[1]  integral              8     'h34 
+#   masterInSlaveOut[2]  integral              8     'h56 
+#   masterInSlaveOut[3]  integral              8     'h78 
+# --------------------------------------------------------
+# 
+# [PASS] B4_32B_0 [DUT Slave RX_fifo] | actual = 0xfaceb00c
+# [PASS] B4_32B_0 [VIP MasterMon MOSI size] | actual = 4
+# [PASS] B4_32B_0 [VIP MasterMon MISO size] | actual = 4
+# [PASS] B4_32B_0 [VIP MasterMon MOSI match] | actual = 0
+# [PASS] B4_32B_0 [VIP MasterMon MISO match] | actual = 0
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterConfigConverter.sv(50) @ 166400000: reporter [conv_bd] bd = 
+#  2
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\masterAgentBFM\SpiMasterDriverBFM.sv(113) @ 166400000: reporter [SpiMasterDriverBFM] Transfer start is detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\masterAgentBFM\SpiMasterMonitorBFM.sv(82) @ 166600000: reporter [SpiMasterMonitorBFM] Transfer start is detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterConfigConverter.sv(50) @ 166600000: reporter [conv_bd] bd = 
+#  2
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\masterAgentBFM\SpiMasterMonitorBFM.sv(106) @ 180800000: reporter [SpiMasterMonitorBFM] End of Transfer Detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterDriverProxy.sv(192) @ 181300000: uvm_test_top.m_agent.spiMasterDriverProxy [SpiMasterDriverProxy] BFM STRUCT MASTERPACKETSTRUCT : , 
+#  '{cs:0, masterOutSlaveIn:'{0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 90, 90, 165, 165}, noOfMosiBitsTransfer:32, masterInSlaveOut:'{0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 60, 45, 30, 15}, noOfMisoBitsTransfer:32}
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterDriverProxy.sv(170) @ 181300000: uvm_test_top.m_agent.spiMasterDriverProxy [SpiMasterDriverProxy] Received masterPacketStruct from MASTER DRIVER BFM : , 
+#  --------------------------------------------------------
+# Name                   Type                  Size  Value
+# --------------------------------------------------------
+# SpiMasterTransaction   SpiMasterTransaction  -     @1454
+#   cs                   integral              2     'b0  
+#   masterOutSlaveIn[0]  integral              8     'ha5 
+#   masterOutSlaveIn[1]  integral              8     'ha5 
+#   masterOutSlaveIn[2]  integral              8     'h5a 
+#   masterOutSlaveIn[3]  integral              8     'h5a 
+#   masterInSlaveOut[0]  integral              8     'hf  
+#   masterInSlaveOut[1]  integral              8     'h1e 
+#   masterInSlaveOut[2]  integral              8     'h2d 
+#   masterInSlaveOut[3]  integral              8     'h3c 
+# --------------------------------------------------------
+# 
+# [PASS] B4_32B_1 [DUT Slave RX_fifo] | actual = 0xa5a55a5a
+# [PASS] B4_32B_1 [VIP MasterMon MOSI size] | actual = 4
+# [PASS] B4_32B_1 [VIP MasterMon MISO size] | actual = 4
+# [PASS] B4_32B_1 [VIP MasterMon MOSI match] | actual = 0
+# [PASS] B4_32B_1 [VIP MasterMon MISO match] | actual = 0
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterConfigConverter.sv(50) @ 182600000: reporter [conv_bd] bd = 
+#  2
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\masterAgentBFM\SpiMasterDriverBFM.sv(113) @ 182600000: reporter [SpiMasterDriverBFM] Transfer start is detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\masterAgentBFM\SpiMasterMonitorBFM.sv(82) @ 182800000: reporter [SpiMasterMonitorBFM] Transfer start is detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterConfigConverter.sv(50) @ 182800000: reporter [conv_bd] bd = 
+#  2
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hdlTop\masterAgentBFM\SpiMasterMonitorBFM.sv(106) @ 209800000: reporter [SpiMasterMonitorBFM] End of Transfer Detected
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterDriverProxy.sv(192) @ 210300000: uvm_test_top.m_agent.spiMasterDriverProxy [SpiMasterDriverProxy] BFM STRUCT MASTERPACKETSTRUCT : , 
+#  '{cs:0, masterOutSlaveIn:'{0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 167, 166, 165, 164, 163, 162, 161, 160}, noOfMosiBitsTransfer:64, masterInSlaveOut:'{0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 55, 54, 53, 52, 51, 50, 49, 48}, noOfMisoBitsTransfer:64}
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterDriverProxy.sv(170) @ 210300000: uvm_test_top.m_agent.spiMasterDriverProxy [SpiMasterDriverProxy] Received masterPacketStruct from MASTER DRIVER BFM : , 
+#  --------------------------------------------------------
+# Name                   Type                  Size  Value
+# --------------------------------------------------------
+# SpiMasterTransaction   SpiMasterTransaction  -     @1474
+#   cs                   integral              2     'b0  
+#   masterOutSlaveIn[0]  integral              8     'ha0 
+#   masterOutSlaveIn[1]  integral              8     'ha1 
+#   masterOutSlaveIn[2]  integral              8     'ha2 
+#   masterOutSlaveIn[3]  integral              8     'ha3 
+#   masterOutSlaveIn[4]  integral              8     'ha4 
+#   masterOutSlaveIn[5]  integral              8     'ha5 
+#   masterOutSlaveIn[6]  integral              8     'ha6 
+#   masterOutSlaveIn[7]  integral              8     'ha7 
+#   masterInSlaveOut[0]  integral              8     'h30 
+#   masterInSlaveOut[1]  integral              8     'h31 
+#   masterInSlaveOut[2]  integral              8     'h32 
+#   masterInSlaveOut[3]  integral              8     'h33 
+#   masterInSlaveOut[4]  integral              8     'h34 
+#   masterInSlaveOut[5]  integral              8     'h35 
+#   masterInSlaveOut[6]  integral              8     'h36 
+#   masterInSlaveOut[7]  integral              8     'h37 
+# --------------------------------------------------------
+# 
+# [PASS] B5_BURST_64B [DUT Slave RX burst match] | actual = 0
+# [PASS] B5_BURST_64B [VIP MasterMon MOSI size] | actual = 8
+# [PASS] B5_BURST_64B [VIP MasterMon MISO size] | actual = 8
+# [PASS] B5_BURST_64B [VIP MasterMon MOSI match] | actual = 0
+# [PASS] B5_BURST_64B [VIP MasterMon MISO match] | actual = 0
+# 
+# ======================================================================
+#   KET QUA KIEM THU HE THONG : UVM SPI AVIP INTEROP - SPI MODE 3 (DUT CPOL=1, CPHA=1 | VIP spiMode=CPOL1_CPHA0)
+#     TONG SO PASS            : 110
+#     TONG SO FAIL (DIRECTED) : 0
+#     TONG SO FAIL (SVA)      : 0
+#     TRANG THAI              : >>> ALL TESTS PASSED <<<
+# ======================================================================
+# 
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 211501000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\tb\apb_spi_avip_pkg.sv(237) @ 211501000: uvm_test_top.sb [AVIP_SB] Da doi chieu: 11 goi Chieu A (DUT Master) + 11 goi Chieu B (DUT Slave)
+# 
+# --------------------------------------
+# MASTER COVERAGE
+# --------------------------------------
+# 
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\/SpiMasterCoverage.sv(206) @ 211501000: uvm_test_top.m_agent.spiMasterCoverage [SpiMasterCoverage] Master Agent Coverage = 34.60 %
+# UVM_INFO D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiSlave\/SpiSlaveCoverage.sv(241) @ 211501000: uvm_test_top.s_agent.spiSlaveCoverage [SpiSlaveCoverage] Slave Agent Coverage = 45.83 %
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :  143
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [AVIP_SB]     1
+# [RNTST]     1
+# [SpiMasterAssertions]     1
+# [SpiMasterCoverage]     1
+# [SpiMasterDriverBFM]    11
+# [SpiMasterDriverProxy]    22
+# [SpiMasterMonitorBFM]    23
+# [SpiMasterMonitorProxy]     1
+# [SpiSlaveCoverage]     1
+# [SpiSlaveDriverBFM]    23
+# [SpiSlaveDriverProxy]    11
+# [SpiSlaveMonitorBFM]    23
+# [SpiSlaveMonitorProxy]     1
+# [TEST_DONE]     1
+# [conv_bd]    22
+# ** Note: $finish    : C:/questasim64_2024.1/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 211501 ns  Iteration: 54  Instance: /tb_apb_spi_avip
+# Break in Task uvm_pkg/uvm_root::run_test at C:/questasim64_2024.1/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh line 430
+# End time: 21:22:53 on Jan 01,2027, Elapsed time: 0:00:12
+# Errors: 0, Warnings: 0
+# Da luu log tai: verification_vip/sim_avip/logs/avip_mode3.log

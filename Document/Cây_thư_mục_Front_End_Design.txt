@@ -1,0 +1,98 @@
+Front_End_Design/
+├── Code/                                       # Mã nguồn RTL chính của IP APB_SPI_top & môi trường kiểm thử bao phủ
+│   ├── rtl/                                    # 16 module RTL chuẩn Verilog-2001 và tệp định nghĩa hằng số
+│   │   ├── apb/                                # 4 module con và file top miền giao tiếp AMBA 3 APB
+│   │   │   ├── APB_Interface.v                 # File top khối APB_Interface (miền xung nhịp PCLK)
+│   │   │   ├── APB_decoder.v                   # Giải mã giao dịch APB (Zero Wait-State, báo lỗi PSLVERR)
+│   │   │   ├── register_bank.v                 # Tập thanh ghi cấu hình/trạng thái và tổng hợp ngắt spi_irq
+│   │   │   ├── TX_fifo.v                       # Bộ đệm hàng đợi truyền đồng bộ 16×32-bit FWFT
+│   │   │   └── RX_fifo.v                       # Bộ đệm hàng đợi nhận đồng bộ 16×32-bit FWFT
+│   │   ├── common/                             # Các khối hạ tầng xung nhịp và đồng bộ reset
+│   │   │   ├── clk_gating.v                    # Mạch cổng hóa xung nhịp ICG (chống glitch) cấp cho SPI_Core
+│   │   │   └── reset_sync.v                    # Mạch đồng bộ reset (Async Assert, Sync De-assert 2 chu kỳ)
+│   │   ├── inc/
+│   │   │   └── apb_spi_defs.vh                 # Tệp header khai báo địa chỉ, vị trí bit, trạng thái FSM & macro
+│   │   ├── spi/                                # 7 module con và file top miền lõi giao thức SPI (Master/Slave)
+│   │   │   ├── SPI_Core.v                      # File top khối SPI_Core (chạy trên xung gated_clk)
+│   │   │   ├── input_conditioner.v             # Đồng bộ 2-FF & bộ lọc nhiễu đa số 3/4 (chống glitch 1–2 chu kỳ)
+│   │   │   ├── baud_gen.v                      # Bộ chia tần số SCLK_out (kẹp tối thiểu eff_divisor >= 4)
+│   │   │   ├── slave_select.v                  # Quản lý giải mã chọn chip 4 kênh 1-cold (CS_out[3:0])
+│   │   │   ├── shift_reg.v                     # Thanh ghi dịch truyền/nhận 1–32 bit (MSB-first, Full-Duplex)
+│   │   │   ├── spi_fsm.v                       # Bộ ghép kênh chọn FSM theo vai trò Master/Slave
+│   │   │   ├── master_fsm.v                    # Máy trạng thái SPI Master (4 trạng thái, Burst & m_gap_cnt)
+│   │   │   └── slave_fsm.v                     # Máy trạng thái SPI Slave (3 trạng thái, t_CSH = 0, Burst)
+│   │   └── APB_SPI_top.v                       # File RTL cấp cao nhất của khối IP APB_SPI_top
+│   ├── tb/                                     # Môi trường kiểm thử hướng độ phủ SystemVerilog (Single-DUT + 3 BFM)
+│   │   ├── sanity/                             # 3 testbench kiểm tra nhanh từng khối và tích hợp Dual-DUT
+│   │   │   ├── tb_APB_Interface.sv             # Sanity test cho khối APB_Interface
+│   │   │   ├── tb_SPI_Core.sv                  # Sanity test cho khối SPI_Core
+│   │   │   └── tb_APB_SPI_top.sv               # Sanity test Dual-DUT (Master <-> Slave) cho APB_SPI_top
+│   │   ├── env/                                # Hạ tầng tự kiểm tra dùng chung & 3 BFM (SystemVerilog interface)
+│   │   │   ├── tb_defs.svh                     # Gói tb_pkg: hằng số, build_ctrl, check/log PASS–FAIL & SVA
+│   │   │   ├── apb_master_bfm.sv               # BFM giả lập AMBA 3 APB Master (single, back-to-back, PADDR)
+│   │   │   ├── spi_ext_slave_bfm.sv            # BFM giả lập SPI Slave ngoài (4 Mode, 1–32 bit, Burst, queue)
+│   │   │   └── spi_ext_master_bfm.sv           # BFM giả lập SPI Master ngoài (4 Mode, bơm glitch, t_CSH=0, abort)
+│   │   ├── sva/                                # Khối kiểm tra giao thức liên tục bằng SystemVerilog Assertions
+│   │   │   └── apb_spi_sva.sv                  # 20 SVA checkers (18 nhóm) bind trực tiếp lên APB_SPI_top
+│   │   ├── cov/                                # Khối thu thập độ phủ chức năng (Functional Coverage)
+│   │   │   └── apb_spi_cov.sv                  # 7 Covergroups / 18 Coverpoints & Crosses / 164 Bins
+│   │   ├── tests/                              # 6 kịch bản kiểm thử theo 6 Big Item (57 testcase, 8.901 checks)
+│   │   │   ├── tc_bi01_reset_clk.sv            # BI01: Reset đồng bộ & Clock Gating (ICG)
+│   │   │   ├── tc_bi02_apb_reg.sv              # BI02: Giao thức AMBA 3 APB & Register Bank
+│   │   │   ├── tc_bi03_fifo_irq.sv             # BI03: TX/RX FIFO, RX_OVERRUN & Interrupt (spi_irq)
+│   │   │   ├── tc_bi04_spi_master.sv           # BI04: Vận hành SPI Master (4 Mode, 1–32 bit, Burst, Gap)
+│   │   │   ├── tc_bi05_spi_slave.sv            # BI05: Vận hành SPI Slave & lọc nhiễu đầu vào
+│   │   │   └── tc_bi06_sys_stress.sv           # BI06: Stress hệ thống, chuyển vai trò & đóng phủ 100%
+│   │   └── tb_top.sv                           # Testbench top hợp nhất (DUT + 3 BFM + SVA + COV + +TEST=...)
+│   └── sim/                                    # Kịch bản biên dịch, chạy hồi quy và báo cáo độ phủ QuestaSim
+│       ├── filelist/                           # rtl_filelist.f (16 RTL) và tb_filelist.f (TB + SVA + COV)
+│       ├── scripts/                            # cov_exclude.do, sanity_run.do, run_single.do, run_all.do
+│       ├── cov/                                # Báo cáo độ phủ hợp nhất 100% bcesft (cov_summary.txt, cov_details.txt)
+│       └── logs/                               # Nhật ký biên dịch, hợp nhất, hồi quy (BI01..BI06.log) & sanity/
+│           └── sanity/                         # Nhật ký 3 sanity testbench (compile_sanity, tb_APB_Interface, tb_SPI_Core, tb_APB_SPI_top)
+├── verification_vip/                           # Kiểm thử tương thích độc lập với VIP SPI & linh kiện thương mại
+│   ├── vendor_eeprom/                          # Mô hình EEPROM SPI thương mại chính hãng Microchip (giữ nguyên vẹn)
+│   │   ├── 25LC256.v                           # Mô hình hành vi & kiểm tra định thời specify của M25LC256 (256 Kb)
+│   │   └── 25AA256.v                           # Mô hình biến thể điện áp thấp 25AA256 (tham khảo)
+│   ├── spi_avip/                               # Bộ UVM SPI VIP mã nguồn mở mbits-mirafra/spi_avip (giữ nguyên vẹn)
+│   │   ├── src/                                # Kiến trúc UVM Dual-Top (hdlTop BFMs/Assertions & hvlTop Agents/Cov)
+│   │   ├── sim/                                # Tệp danh sách biên dịch chuẩn gốc (SpiCompile.f)
+│   │   ├── doc/                                # Tài liệu đặc tả kiến trúc & quy ước đặt tên VIP
+│   │   └── LICENSE.md                          # Giấy phép mã nguồn mở MIT của mbits-mirafra/spi_avip
+│   ├── sim_eeprom/                             # Môi trường kiểm thử APB_SPI_top Master <-> Microchip M25LC256
+│   │   ├── filelist/                           # rtl_eeprom.f và tb_eeprom.f
+│   │   ├── tb/
+│   │   │   └── tb_apb_spi_eeprom.sv            # Testbench 8 kịch bản (Mode 0: TC01–TC07, Mode 3: TC08) + 20 SVA
+│   │   ├── scripts/
+│   │   │   └── run_eeprom.do                   # Chạy tự động Mode 0 (208/208 PASS) và Mode 3 (21/21 PASS)
+│   │   └── logs/                               # eeprom_mode0.log (0 lỗi timing specify) và eeprom_mode3.log
+│   └── sim_avip/                               # Môi trường kiểm thử UVM-1.1d hai chiều với mbits-mirafra/spi_avip
+│       ├── filelist/                           # rtl_avip.f và tb_avip.f
+│       ├── tb/                                 # Lớp vỏ tích hợp DUT <-> UVM VIP (không sửa mã nguồn gốc VIP)
+│       │   ├── avip_ctrl_if.sv                 # Giao diện đồng bộ điều khiển 2 chiều (Dir A: Master, Dir B: Slave)
+│       │   ├── apb_spi_avip_pkg.sv             # Gói UVM: Scoreboard, Catcher, Sequences & Test cho đủ 4 SPI Modes
+│       │   └── tb_apb_spi_avip.sv              # Testbench top nối APB_SPI_top, SpiMaster/SlaveAgentBFM & 20 SVA
+│       ├── scripts/
+│       │   └── run_avip.do                     # Chạy tự động cả 4 chế độ (do scripts/run_avip.do all — 440/440 PASS)
+│       └── logs/                               # compile_avip.log và avip_mode0.log .. avip_mode3.log (88 gói 2 chiều)
+└── integration/                                # Tích hợp khối IP APB_SPI_top vào hệ thống vi điều khiển RISC-V SoC
+    ├── rtl_mcu/                                # Source MCU RISC-V RV32I_Zicsr_Zmmul (32 tệp Verilog thuần, SRAM 8 KB)
+    │                                           # Bản quyền tác giả: Nguyễn Đức Duy (20223933) — IC Design Lab, HUST
+    │                                           # (được tác giả đồng ý chia sẻ quyền sử dụng, giữ nguyên vẹn không sửa)
+    └── soc_spi/                                # Hệ thống SoC tích hợp APB_SPI_top, firmware trần & kiểm thử QuestaSim
+        ├── rtl/
+        │   └── riscv_spi_soc_top.v             # SoC top: RISC-V + PMU + APB Bridge + GPIO (0x4000_0000) +
+        │                                       # APB_SPI_top (0x4000_1000, nối PSLVERR & gộp ngắt spi_irq -> MEIP/WFI)
+        ├── fw/                                 # Trình biên dịch & chương trình firmware RISC-V trần (bare-metal)
+        │   ├── asm_rv32.py                     # Trình hợp dịch 2-pass Python hỗ trợ tập lệnh RV32I + Zicsr
+        │   ├── spi_demo.S                      # Firmware 4 kịch bản: Loopback, EEPROM M25LC256, IRQ+WFI, PSLVERR Trap
+        │   ├── memfile.hex                     # Ảnh mã máy nạp vào IMEM/DMEM 8 KB (261 lệnh, 2.048 word)
+        │   └── spi_demo.lst                    # Danh sách giải mã địa chỉ PC và mã máy để đối chiếu debug
+        ├── tb/
+        │   └── tb_riscv_spi_soc.sv             # Testbench mức SoC: RISC-V SoC + M25LC256 + Loopback + 20 SVA checkers
+        └── sim/                                # Môi trường mô phỏng tích hợp SoC trên QuestaSim-64 2024.1
+            ├── filelist/                       # rtl_soc.f (51 module) và tb_soc.f
+            ├── scripts/
+            │   └── run_soc.do                  # Biên dịch, nạp sóng CPU/PMU/APB/SPI/EEPROM và chạy
+            └── logs/
+                └── soc_spi_demo.log            # Nhật ký kết quả tích hợp SoC (12/12 PASS, 0 SVA FAIL, 0 lỗi timing)

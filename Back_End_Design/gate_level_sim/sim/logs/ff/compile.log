@@ -1,0 +1,268 @@
+# ======================================================================
+#   BAT DAU GATE-LEVEL SIMULATION REGRESSION (BI01 .. BI06)
+#   - Che do  : POSTROUTE_FF
+#   - Netlist : filelist/gls_postroute.f
+#   - Logs    : gate_level_sim/sim/logs/ff/
+# ======================================================================
+# QuestaSim-64 vmap 2024.1 Lib Mapping Utility 2024.02 Feb  1 2024
+# vmap work work 
+# Modifying modelsim.ini
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 23:34:08 on Jan 01,2027
+# vlog -reportprogress 300 -F filelist/gls_postroute.f 
+# -- Compiling module ADDFX1
+# -- Compiling module ADDHX1
+# -- Compiling module AND2X1
+# -- Compiling module AND2X2
+# -- Compiling module AND3X1
+# -- Compiling module AND3X2
+# -- Compiling module AND4X1
+# -- Compiling module AND4X2
+# -- Compiling module AOI211X1
+# -- Compiling module AOI211X2
+# -- Compiling module AOI21X1
+# -- Compiling module AOI21X2
+# -- Compiling module AOI221X1
+# -- Compiling module AOI221X2
+# -- Compiling module AOI222X1
+# -- Compiling module AOI222X2
+# -- Compiling module AOI22X1
+# -- Compiling module AOI22X2
+# -- Compiling module BUFX16
+# -- Compiling module BUFX2
+# -- Compiling module BUFX4
+# -- Compiling module BUFX8
+# -- Compiling module CLKAND2X2
+# -- Compiling module CLKBUFX2
+# -- Compiling module CLKBUFX4
+# -- Compiling module CLKBUFX8
+# -- Compiling module CLKINVX1
+# -- Compiling module CLKINVX2
+# -- Compiling module CLKINVX4
+# -- Compiling module CLKINVX8
+# -- Compiling module CLKMX2X2
+# -- Compiling module CLKXOR2X1
+# -- Compiling module DFFRX1
+# -- Compiling module DFFRX4
+# -- Compiling module DFFSRX1
+# -- Compiling module DFFSRX4
+# -- Compiling module DFFSX1
+# -- Compiling module DFFSX4
+# -- Compiling module DFFX1
+# -- Compiling module DFFX4
+# -- Compiling module DLY1X1
+# -- Compiling module DLY1X4
+# -- Compiling module DLY2X4
+# -- Compiling module DLY4X4
+# -- Compiling module ICGX1
+# -- Compiling module INVX1
+# -- Compiling module INVX16
+# -- Compiling module INVX2
+# -- Compiling module INVX4
+# -- Compiling module INVX8
+# -- Compiling module MX2X1
+# -- Compiling module MX2X4
+# -- Compiling module MX4X1
+# -- Compiling module MX4X4
+# -- Compiling module NAND2X1
+# -- Compiling module NAND2X2
+# -- Compiling module NAND2X4
+# -- Compiling module NAND3X1
+# -- Compiling module NAND3X2
+# -- Compiling module NAND3X4
+# -- Compiling module NAND4X1
+# -- Compiling module NAND4X2
+# -- Compiling module NAND4X4
+# -- Compiling module NOR2X1
+# -- Compiling module NOR2X2
+# -- Compiling module NOR2X4
+# -- Compiling module NOR3X1
+# -- Compiling module NOR3X2
+# -- Compiling module NOR3X4
+# -- Compiling module NOR4X1
+# -- Compiling module NOR4X2
+# -- Compiling module NOR4X4
+# -- Compiling module OAI211X1
+# -- Compiling module OAI211X2
+# -- Compiling module OAI21X1
+# -- Compiling module OAI21X2
+# -- Compiling module OAI221X1
+# -- Compiling module OAI221X2
+# -- Compiling module OAI222X1
+# -- Compiling module OAI222X2
+# -- Compiling module OAI22X1
+# -- Compiling module OAI22X2
+# -- Compiling module OR2X1
+# -- Compiling module OR2X2
+# -- Compiling module OR3X1
+# -- Compiling module OR3X2
+# -- Compiling module OR4X1
+# -- Compiling module OR4X2
+# -- Compiling module SDFFRX1
+# -- Compiling module SDFFRX4
+# -- Compiling module SDFFSRX1
+# -- Compiling module SDFFSRX4
+# -- Compiling module SDFFSX1
+# -- Compiling module SDFFSX4
+# -- Compiling module SDFFX1
+# -- Compiling module SDFFX4
+# -- Compiling module TBUFX1
+# -- Compiling module TBUFX4
+# -- Compiling module TBUFX8
+# -- Compiling module TIEHI
+# -- Compiling module TIELO
+# -- Compiling module TLATSRX1
+# -- Compiling module TLATX1
+# -- Compiling module XNOR2X1
+# -- Compiling module XNOR2X2
+# -- Compiling module XNOR2X4
+# -- Compiling module XOR2X1
+# -- Compiling module XOR2X2
+# -- Compiling module XOR2X4
+# -- Compiling UDP altos_latch
+# -- Compiling UDP altos_dff_err
+# -- Compiling UDP altos_dff
+# -- Compiling UDP altos_dff_r_err
+# -- Compiling UDP altos_dff_r
+# -- Compiling UDP altos_dff_s_err
+# -- Compiling UDP altos_dff_s
+# -- Compiling UDP altos_dff_sr_err
+# -- Compiling UDP altos_dff_sr_0
+# -- Compiling UDP altos_dff_sr_1
+# -- Compiling UDP altos_latch_r
+# -- Compiling UDP altos_latch_s
+# -- Compiling UDP altos_latch_sr_0
+# -- Compiling UDP altos_latch_sr_1
+# -- Compiling module ANTENNA
+# -- Compiling module FILL1
+# -- Compiling module FILL2
+# -- Compiling module FILL4
+# -- Compiling module FILL8
+# -- Compiling module FILL16
+# -- Compiling module FILL32
+# -- Compiling module FILL64
+# -- Compiling module RC_CG_MOD_AUTO_APB_SPI_top_32
+# -- Compiling module RC_CG_MOD_AUTO_APB_SPI_top_33
+# -- Compiling module register_bank
+# -- Compiling module RC_CG_MOD_AUTO_APB_SPI_top
+# -- Compiling module RC_CG_MOD_AUTO_APB_SPI_top_1
+# -- Compiling module RC_CG_MOD_AUTO_APB_SPI_top_2
+# -- Compiling module RC_CG_MOD_AUTO_APB_SPI_top_3
+# -- Compiling module RC_CG_MOD_AUTO_APB_SPI_top_4
+# -- Compiling module RC_CG_MOD_AUTO_APB_SPI_top_5
+# -- Compiling module RC_CG_MOD_AUTO_APB_SPI_top_6
+# -- Compiling module RC_CG_MOD_AUTO_APB_SPI_top_7
+# -- Compiling module RC_CG_MOD_AUTO_APB_SPI_top_8
+# -- Compiling module RC_CG_MOD_AUTO_APB_SPI_top_9
+# -- Compiling module RC_CG_MOD_AUTO_APB_SPI_top_10
+# -- Compiling module RC_CG_MOD_AUTO_APB_SPI_top_11
+# -- Compiling module RC_CG_MOD_AUTO_APB_SPI_top_12
+# -- Compiling module RC_CG_MOD_AUTO_APB_SPI_top_13
+# -- Compiling module RC_CG_MOD_AUTO_APB_SPI_top_14
+# -- Compiling module RC_CG_MOD_AUTO_APB_SPI_top_15
+# -- Compiling module RX_fifo
+# -- Compiling module RC_CG_MOD_AUTO_APB_SPI_top_16
+# -- Compiling module RC_CG_MOD_AUTO_APB_SPI_top_17
+# -- Compiling module RC_CG_MOD_AUTO_APB_SPI_top_18
+# -- Compiling module RC_CG_MOD_AUTO_APB_SPI_top_19
+# -- Compiling module RC_CG_MOD_AUTO_APB_SPI_top_20
+# -- Compiling module RC_CG_MOD_AUTO_APB_SPI_top_21
+# -- Compiling module RC_CG_MOD_AUTO_APB_SPI_top_22
+# -- Compiling module RC_CG_MOD_AUTO_APB_SPI_top_23
+# -- Compiling module RC_CG_MOD_AUTO_APB_SPI_top_24
+# -- Compiling module RC_CG_MOD_AUTO_APB_SPI_top_25
+# -- Compiling module RC_CG_MOD_AUTO_APB_SPI_top_26
+# -- Compiling module RC_CG_MOD_AUTO_APB_SPI_top_27
+# -- Compiling module RC_CG_MOD_AUTO_APB_SPI_top_28
+# -- Compiling module RC_CG_MOD_AUTO_APB_SPI_top_29
+# -- Compiling module RC_CG_MOD_AUTO_APB_SPI_top_30
+# -- Compiling module RC_CG_MOD_AUTO_APB_SPI_top_31
+# -- Compiling module TX_fifo
+# -- Compiling module APB_Interface
+# -- Compiling module clk_gating
+# -- Compiling module reset_sync
+# -- Compiling module baud_gen
+# -- Compiling module geq_unsigned_418_rtlopto_model_1143
+# -- Compiling module geq_unsigned_418_rtlopto_model_866
+# -- Compiling module geq_unsigned_418_rtlopto_model_1420
+# -- Compiling module leq_unsigned_414_rtlopto_model_1144
+# -- Compiling module leq_unsigned_414_rtlopto_model_867
+# -- Compiling module leq_unsigned_414_rtlopto_model_1421
+# -- Compiling module input_conditioner
+# -- Compiling module shift_reg
+# -- Compiling module slave_select
+# -- Compiling module master_fsm
+# -- Compiling module slave_fsm
+# -- Compiling module spi_fsm
+# -- Compiling module SPI_Core
+# -- Compiling module APB_SPI_top
+# 
+# Top level modules:
+# 	AND3X1
+# 	AOI21X2
+# 	AOI221X2
+# 	BUFX16
+# 	BUFX8
+# 	CLKINVX8
+# 	DFFSRX1
+# 	DFFSRX4
+# 	DFFX4
+# 	DLY1X1
+# 	DLY1X4
+# 	DLY2X4
+# 	DLY4X4
+# 	ICGX1
+# 	INVX1
+# 	INVX16
+# 	INVX8
+# 	MX2X4
+# 	MX4X1
+# 	MX4X4
+# 	NAND3X4
+# 	NAND4X4
+# 	NOR3X4
+# 	NOR4X4
+# 	OAI21X2
+# 	OAI221X2
+# 	OAI222X2
+# 	SDFFSRX1
+# 	SDFFSRX4
+# 	SDFFSX4
+# 	SDFFX1
+# 	SDFFX4
+# 	TBUFX1
+# 	TBUFX4
+# 	TBUFX8
+# 	TIEHI
+# 	TIELO
+# 	TLATSRX1
+# 	XNOR2X4
+# 	XOR2X1
+# 	XOR2X2
+# 	XOR2X4
+# 	FILL1
+# 	FILL2
+# 	FILL4
+# 	FILL8
+# 	FILL16
+# 	FILL32
+# 	FILL64
+# 	APB_SPI_top
+# End time: 23:34:08 on Jan 01,2027, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 23:34:09 on Jan 01,2027
+# vlog -reportprogress 300 -F filelist/gls_tb.f 
+# -- Compiling package tb_pkg
+# -- Compiling interface apb_master_bfm
+# -- Importing package tb_pkg
+# -- Compiling interface spi_ext_slave_bfm
+# -- Compiling interface spi_ext_master_bfm
+# -- Compiling module apb_spi_cov_stub
+# -- Compiling module tb_top
+# 
+# Top level modules:
+# 	tb_top
+# End time: 23:34:09 on Jan 01,2027, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# BI01 BI02 BI03 BI04 BI05 BI06

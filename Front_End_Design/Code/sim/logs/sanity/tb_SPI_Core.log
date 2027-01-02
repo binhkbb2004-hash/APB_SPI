@@ -1,0 +1,101 @@
+# End time: 15:20:51 on Jan 02,2027, Elapsed time: 0:00:13
+# Errors: 0, Warnings: 1
+# ----------------------------------------------------------------------
+#   Dang chay sanity test: tb_SPI_Core -> logs/sanity/tb_SPI_Core.log
+# ----------------------------------------------------------------------
+# vsim -voptargs=""+acc"" work.tb_SPI_Core 
+# Start time: 15:20:52 on Jan 02,2027
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
+# Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+# Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+# ** Note: (vopt-143) Recognized 1 FSM in module "master_fsm(fast)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "slave_fsm(fast)".
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading sv_std.std
+# Loading work.tb_SPI_Core(fast)
+# Loading work.SPI_Core(fast)
+# Loading work.input_conditioner(fast)
+# Loading work.baud_gen(fast)
+# Loading work.slave_select(fast)
+# Loading work.shift_reg(fast)
+# Loading work.spi_fsm(fast)
+# Loading work.master_fsm(fast)
+# Loading work.slave_fsm(fast)
+# ======================================================================
+#                          Let's get started                            
+# ======================================================================
+# 
+# --- TC1: Trang thai sau Reset & dong bo CPOL khi ranh ---
+# [PASS] TC1: SPI_BUSY = 0 sau Reset | actual = 0
+# [PASS] TC1: CS_out = 4'b1111 sau Reset | actual = 4'b1111
+# [PASS] TC1: SCLK_out = 0 khi CPOL=0 | actual = 0
+# [PASS] TC1: MOSI_out = 0 khi SPI_EN=0 | actual = 0
+# [PASS] TC1: MISO_out = 0 khi SPI_EN=0 | actual = 0
+# [PASS] TC1: tx_pop = 0 sau Reset | actual = 0
+# [PASS] TC1: rx_push = 0 sau Reset | actual = 0
+# [PASS] TC1: SCLK_out = 1 khi CPOL=1 | actual = 1
+# [PASS] TC1: SCLK_out = 0 khi CPOL=0 | actual = 0
+# 
+# --- TC2: Master Loopback 4 SPI Modes (8/16/24/32-bit) & CS_SEL ---
+# [PASS] TC2: Mode 0 rx_count = 1 | actual = 1
+# [PASS] TC2: Mode 0 8-bit RX = 0x5A | actual = 0x0000005a
+# [PASS] TC2: Mode 0 CS_out = 4'b1110 | actual = 4'b1110
+# [PASS] TC2: Mode 1 rx_count = 1 | actual = 1
+# [PASS] TC2: Mode 1 16-bit RX = 0xA5C3 | actual = 0x0000a5c3
+# [PASS] TC2: Mode 1 CS_out = 4'b1101 | actual = 4'b1101
+# [PASS] TC2: Mode 2 rx_count = 1 | actual = 1
+# [PASS] TC2: Mode 2 24-bit RX = 0x123456 | actual = 0x00123456
+# [PASS] TC2: Mode 2 CS_out = 4'b1011 | actual = 4'b1011
+# [PASS] TC2: Mode 3 rx_count = 1 | actual = 1
+# [PASS] TC2: Mode 3 32-bit RX=0x89ABCDEF | actual = 0x89abcdef
+# [PASS] TC2: Mode 3 CS_out = 4'b0111 | actual = 4'b0111
+# 
+# --- TC3: Master 1-bit + Kep DIVISOR & Burst 3 words ---
+# [PASS] TC3a: 1-bit RX = 0x00000001 | actual = 0x00000001
+# [PASS] TC3a: Kep DIVISOR=1 -> T_half=4 | actual = 4
+# [PASS] TC3b: Burst CPHA=0 rx_count = 3 | actual = 3
+# [PASS] TC3b: Burst CPHA=0 word 0 | actual = 0x00001111
+# [PASS] TC3b: Burst CPHA=0 word 1 | actual = 0x00002222
+# [PASS] TC3b: Burst CPHA=0 word 2 | actual = 0x00003333
+# [PASS] TC3b: CS_out giu lien tuc (1 lan) | actual = 1
+# [PASS] TC3c: Burst CPHA=1 rx_count = 3 | actual = 3
+# [PASS] TC3c: Burst CPHA=1 word 0 | actual = 0x0000aaaa
+# [PASS] TC3c: Burst CPHA=1 word 1 | actual = 0x00005555
+# [PASS] TC3c: Burst CPHA=1 word 2 | actual = 0x0000f00f
+# [PASS] TC3c: CS_out giu lien tuc (1 lan) | actual = 1
+# 
+# --- TC4: Slave Mode Full-Duplex, Loc Glitch & Bao toan tx_loaded ---
+# [PASS] TC4a: Loc glitch CS_in -> BUSY=0 | actual = 0
+# [PASS] TC4a: Loc glitch CS_in -> tx=2 | actual = 2
+# [PASS] TC4a: Loc glitch SCLK_in -> tx=2 | actual = 2
+# [PASS] TC4a: Slave xong -> SPI_BUSY=0 | actual = 0
+# [PASS] TC4a: Slave rx_count = 1 | actual = 1
+# [PASS] TC4a: Slave RX = 0x3C96 | actual = 0x00003c96
+# [PASS] TC4a: Master RX (MISO) = 0xA55A | actual = 0x0000a55a
+# [PASS] TC4a: tx_loaded bao toan word 2 | actual = 1
+# [PASS] TC4b: Slave Burst xong -> BUSY=0 | actual = 0
+# [PASS] TC4b: Slave rx_count = 3 (tong) | actual = 3
+# [PASS] TC4b: Slave RX Burst word 0 | actual = 0x0000cafe
+# [PASS] TC4b: Slave RX Burst word 1 | actual = 0x0000babe
+# [PASS] TC4b: Master RX word 0 = 0x1234 | actual = 0x00001234
+# [PASS] TC4b: Master RX word 1 = 0x5678 | actual = 0x00005678
+# [PASS] TC4b: TX queue da rut het (0) | actual = 0
+# 
+# --- TC5: Huy khung Slave giua chung & Khoa khi SPI_EN=0 ---
+# [PASS] TC5a: Huy khung -> SPI_BUSY=0 | actual = 0
+# [PASS] TC5a: Huy khung -> rx_count=0 | actual = 0
+# [PASS] TC5b: SPI_EN=0 -> SPI_BUSY=0 | actual = 0
+# [PASS] TC5b: SPI_EN=0 -> CS_out=4'b1111 | actual = 4'b1111
+# [PASS] TC5b: SPI_EN=0 -> MOSI_out=0 | actual = 0
+# [PASS] TC5b: SPI_EN=0 -> khong pop TX | actual = 1
+# 
+# ======================================================================
+#                             To me, my SPI_Core                          
+#     TONG SO PASS : 54
+#     TONG SO FAIL : 0
+#     TRANG THAI   : >>> ALL TESTS PASSED <<<
+# ======================================================================
+# ** Note: $stop    : ../tb/sanity/tb_SPI_Core.sv(608)
+#    Time: 64370 ns  Iteration: 1  Instance: /tb_SPI_Core
+# Break in Module tb_SPI_Core at ../tb/sanity/tb_SPI_Core.sv line 608

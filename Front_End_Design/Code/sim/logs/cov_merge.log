@@ -1,0 +1,57 @@
+# End time: 21:02:12 on Jan 01,2027, Elapsed time: 0:00:04
+# Errors: 0, Warnings: 0
+# cov/ucdb/merged_all.ucdb
+# QuestaSim-64 vcover 2024.1 Coverage Utility 2024.02 Feb  1 2024
+# Start time: 21:02:12 on Jan 01,2027
+# vcover merge -out cov/ucdb/merged_all.ucdb cov/ucdb/BI01.ucdb cov/ucdb/BI02.ucdb cov/ucdb/BI03.ucdb cov/ucdb/BI04.ucdb cov/ucdb/BI05.ucdb cov/ucdb/BI06.ucdb 
+# QuestaSim-64 vcover 2024.1 Coverage Utility 2024.02 Feb  1 2024
+# Merging file cov/ucdb/BI01.ucdb
+# Merging file cov/ucdb/BI02.ucdb
+# Merging file cov/ucdb/BI03.ucdb
+# Merging file cov/ucdb/BI04.ucdb
+# Merging file cov/ucdb/BI05.ucdb
+# Merging file cov/ucdb/BI06.ucdb
+# Writing merged result to cov/ucdb/merged_all.ucdb
+# 
+# End time: 21:02:12 on Jan 01,2027, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# coverage read -dataset merged_all cov/ucdb/merged_all.ucdb
+# cov/ucdb/merged_all.ucdb opened as coverage dataset "merged_all"
+# coverage exclude -scope /tb_top/u_dut/u_apb_interface -togglenode PREADY -comment {Zero Wait-State APB: PREADY is structurally hardwired to 1'b1}
+# ** UI-Msg (Warning): (vish-4036) The 'coverage exclude' command had no effect on some/all objects because
+#     * matching coverage data is already excluded.
+# 
+# coverage exclude -scope /tb_top/u_dut/u_apb_interface/u_apb_decoder -togglenode PREADY -comment {Zero Wait-State APB: PREADY is structurally hardwired to 1'b1}
+# ** UI-Msg (Warning): (vish-4036) The 'coverage exclude' command had no effect on some/all objects because
+#     * matching coverage data is already excluded.
+# 
+# QuestaSim-64 vcover 2024.1 Coverage Utility 2024.02 Feb  1 2024
+# Start time: 21:02:13 on Jan 01,2027
+# vcover report -summary -code bcesft -cvg -assert -output cov/cov_summary.txt cov/ucdb/merged_all.ucdb 
+# Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+# Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+# End time: 21:02:13 on Jan 01,2027, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vcover 2024.1 Coverage Utility 2024.02 Feb  1 2024
+# Start time: 21:02:13 on Jan 01,2027
+# vcover report -details -code bcesft -cvg -assert -output cov/cov_details.txt cov/ucdb/merged_all.ucdb 
+# Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+# Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+# End time: 21:02:14 on Jan 01,2027, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vcover 2024.1 Coverage Utility 2024.02 Feb  1 2024
+# Start time: 21:02:14 on Jan 01,2027
+# vcover report -html -output cov/cov_html -code bcesft -cvg -assert cov/ucdb/merged_all.ucdb 
+# Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+# Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+# 
+# End time: 21:02:14 on Jan 01,2027, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# ======================================================================
+#   HOAN TAT REGRESSION & COVERAGE CLOSURE!
+#   - Logs        : Code/sim/logs/ (compile, BI01..BI06, cov_merge)
+#   - Merged UCDB : Code/sim/cov/ucdb/merged_all.ucdb
+#   - Summary TXT : Code/sim/cov/cov_summary.txt
+#   - Details TXT : Code/sim/cov/cov_details.txt
+#   - HTML Report : Code/sim/cov/cov_html/index.html
+# ======================================================================

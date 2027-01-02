@@ -1,0 +1,99 @@
+# ----------------------------------------------------------------------
+#   Dang chay sanity test: tb_APB_Interface -> logs/sanity/tb_APB_Interface.log
+# ----------------------------------------------------------------------
+# vsim -voptargs=""+acc"" work.tb_APB_Interface 
+# Start time: 15:20:38 on Jan 02,2027
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
+# Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+# Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading sv_std.std
+# Loading work.tb_APB_Interface(fast)
+# Loading work.APB_Interface(fast)
+# Loading work.APB_decoder(fast)
+# Loading work.register_bank(fast)
+# Loading work.TX_fifo(fast)
+# Loading work.RX_fifo(fast)
+# ======================================================================
+#                          Let's get started                            
+# ======================================================================
+# 
+# --- TC1: Kiem tra gia tri mac dinh sau Reset ---
+# [PASS] TC1: PREADY = 1 | actual = 1
+# [PASS] TC1: CLK_GATE_EN = 1 | actual = 1
+# [PASS] TC1: SPI_EN = 0 | actual = 0
+# [PASS] TC1: ROLE = 1 (Master) | actual = 1
+# [PASS] TC1: tx_empty = 1 | actual = 1
+# [PASS] TC1: spi_irq = 0 | actual = 0
+# [PASS] TC1: tx_data = 0 khi rong | actual = 0x00000000
+# [PASS] TC1: DATA_LEN = 5'h0F (16-bit) | actual = 0x0000000f
+# [PASS] TC1: DIVISOR = 16'h0004 | actual = 0x00000004
+# [PASS] TC1: Read SPI_CTRL PSLVERR=0 | actual = 0
+# [PASS] TC1: Read SPI_CTRL = 0x00001E48 | actual = 0x00001e48
+# [PASS] TC1: Read SPI_STATUS PSLVERR=0 | actual = 0
+# [PASS] TC1: Read SPI_STATUS = 0x00000005 | actual = 0x00000005
+# [PASS] TC1: Read SPI_BAUD PSLVERR=0 | actual = 0
+# [PASS] TC1: Read SPI_BAUD = 0x00000004 | actual = 0x00000004
+# 
+# --- TC2: Doc/Ghi SPI_CTRL, SPI_BAUD ---
+# [PASS] TC2: Write SPI_CTRL PSLVERR=0 | actual = 0
+# [PASS] TC2: SPI_CTRL mask RESERVED[31:14] | actual = 0x00003fff
+# [PASS] TC2: DATA_LEN = 5'h1F (32-bit) | actual = 0x0000001f
+# [PASS] TC2: CS_SEL = 2'b11 | actual = 0x00000003
+# [PASS] TC2: CPOL = 1 | actual = 1
+# [PASS] TC2: CPHA = 1 | actual = 1
+# [PASS] TC2: Write SPI_BAUD PSLVERR=0 | actual = 0
+# [PASS] TC2: SPI_BAUD mask RESERVED[31:16] | actual = 0x00000010
+# [PASS] TC2: DIVISOR output = 0x0010 | actual = 0x00000010
+# 
+# --- TC3: Kiem tra bao loi PSLVERR (WO / RO / Invalid Addr) ---
+# [PASS] TC3: Read WO (0x0C) -> PSLVERR=1 | actual = 1
+# [PASS] TC3: Read WO (0x0C) -> PRDATA=0 | actual = 0x00000000
+# [PASS] TC3: Write RO (0x10) -> PSLVERR=1 | actual = 1
+# [PASS] TC3: Write Invalid (0x14) PSLVERR=1 | actual = 1
+# [PASS] TC3: Read Invalid (0x14) PSLVERR=1 | actual = 1
+# [PASS] TC3: Read Invalid (0x14) PRDATA=0 | actual = 0x00000000
+# 
+# --- TC4: Kiem tra TX_fifo  ---
+# [PASS] TC4: TX_fifo FWFT tx_empty=0 | actual = 0
+# [PASS] TC4: TX_fifo FWFT word 0 | actual = 0xa0000000
+# [PASS] TC4: TX_FULL = 1 sau 16 push | actual = 1
+# [PASS] TC4: TX_EMPTY = 0 sau 16 push | actual = 0
+# [PASS] TC4: Push khi TX_FULL -> PSLVERR=0 | actual = 0
+# [INFO] TC4: Da kiem tra xong 16 words pop tu TX_fifo
+# [PASS] TC4: tx_empty = 1 sau 16 pop | actual = 1
+# [PASS] TC4: tx_data = 0 sau khi rong | actual = 0x00000000
+# 
+# --- TC5: Kiem tra RX_fifo, RX_OVERRUN & uu tien W1C ---
+# [PASS] TC5: RX_FULL = 1 sau 16 push | actual = 1
+# [PASS] TC5: RX_EMPTY = 0 sau 16 push | actual = 0
+# [PASS] TC5: RX_OVERRUN = 0 chua tran | actual = 0
+# [PASS] TC5: RX_OVERRUN = 1 khi tran | actual = 1
+# [PASS] TC5: spi_irq = 1 do RX_OVERRUN | actual = 1
+# [PASS] TC5: Ghi 0 khong xoa RX_OVERRUN | actual = 1
+# [PASS] TC5: Hardware Set > Software W1C | actual = 1
+# [PASS] TC5: Xoa W1C -> RX_OVERRUN = 0 | actual = 0
+# [PASS] TC5: spi_irq = 0 sau khi xoa OVR | actual = 0
+# [INFO] TC5: Da kiem tra xong 16 words doc tu RX_fifo
+# [PASS] TC5: Read khi RX_EMPTY PSLVERR=0 | actual = 0
+# [PASS] TC5: Read khi RX_EMPTY PRDATA=0 | actual = 0x00000000
+# 
+# --- TC6: Kiem tra spi_irq (TX/RX + SPI_EN gate) & SPI_BUSY ---
+# [PASS] TC6: TX_INT_EN=1, SPI_EN=1 -> IRQ=1 | actual = 1
+# [PASS] TC6: SPI_EN=0 khoa spi_irq -> IRQ=0 | actual = 0
+# [PASS] TC6: RX_INT_EN=1, RX co data -> IRQ=1 | actual = 1
+# [PASS] TC6: Read 1 word RX = 0x55AA55AA | actual = 0x55aa55aa
+# [PASS] TC6: RX rong -> spi_irq ha ve 0 | actual = 0
+# [PASS] TC6: SPI_BUSY=1 -> SPI_STATUS[4]=1 | actual = 1
+# [PASS] TC6: SPI_BUSY=0 -> SPI_STATUS[4]=0 | actual = 0
+# 
+# ======================================================================
+#                         To me, my APB_Interface                         
+#     TONG SO PASS : 87
+#     TONG SO FAIL : 0
+#     TRANG THAI   : >>> ALL TESTS PASSED <<<
+# ======================================================================
+# ** Note: $stop    : ../tb/sanity/tb_APB_Interface.sv(487)
+#    Time: 5150 ns  Iteration: 1  Instance: /tb_APB_Interface
+# Break in Module tb_APB_Interface at ../tb/sanity/tb_APB_Interface.sv line 487

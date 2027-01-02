@@ -1,0 +1,78 @@
+Back_End_Design/
+├── physical_design/                            # Luồng tổng hợp logic & thiết kế vật lý (Sky130_scl_9T + Auto Discrete CG)
+│   ├── Sky130_scl_9T/                          # Bộ thư viện SkyWater Sky130 9T đầy đủ (130nm, 109 cells)
+│   │   ├── lef/                                # Dữ liệu hình học vật lý công nghệ và thư viện chuẩn (LEF)
+│   │   │   ├── sky130_scl_9T.tlef              # Tech LEF định nghĩa 5 lớp kim loại (met1–met5), via và luật DRC
+│   │   │   └── sky130_scl_9T.lef               # Cell LEF 117 macro (gộp sẵn ANTENNA, FILL1–FILL64, TIEHI/TIELO)
+│   │   ├── lib/                                # Thư viện định thời & công suất NLDM theo 3 góc PVT
+│   │   │   ├── sky130_ss_1.62_125_nldm.lib     # Góc Slow-Slow Worst-Case (1,62 V; 125 °C) — phân tích Setup
+│   │   │   ├── sky130_tt_1.8_25_nldm.lib       # Góc Typical-Typical (1,80 V; 25 °C) — góc danh định tham chiếu
+│   │   │   └── sky130_ff_1.98_0_nldm.lib       # Góc Fast-Fast Best-Case (1,98 V; 0 °C) — phân tích Hold
+│   │   ├── qrc/                                # Mô hình trích xuất ký sinh RC (Quantus / tQuantus)
+│   │   │   └── qrcTechFile_RCgen               # Tệp công nghệ QRC phục vụ PLE (Genus) và trích xuất RC (Innovus)
+│   │   ├── verilog/                            # Mô hình mô phỏng mức cổng phục vụ Gate-Level Simulation (GLS)
+│   │   │   ├── sky130_scl_9T.v                 # 109 module Verilog + 14 UDP + 109 khối specify (chuẩn SDF 2.1)
+│   │   │   └── sky130_phy_sim.v                # Khai báo rỗng cho cell vật lý (ANTENNA, FILL1–FILL64)
+│   │   ├── gds/                                # Bản vẽ mặt nạ chuẩn của thư viện standard cell
+│   │   │   ├── sky130_scl_9T.gds               # GDSII hình học transistor thật để hợp nhất (merge) khi stream-out
+│   │   │   └── sky130_stream.mapFile           # Bảng ánh xạ lớp kim loại/via từ Innovus sang mã lớp GDSII
+│   │   ├── cdl/                                # Netlist mức transistor chuẩn (sky130_scl_9T.cdl, dự phòng LVS)
+│   │   ├── dspf/                               # Netlist ký sinh chi tiết từng cell (110 tệp .dspf)
+│   │   ├── oa/                                 # Cơ sở dữ liệu OpenAccess (bỏ qua trên GitHub qua .gitignore)
+│   │   └── spectre/                            # Mô hình mạch tương tự Spectre (sky130_scl_9T.scs)
+│   ├── constraints/                            # Tập ràng buộc thiết kế định thời SDC
+│   │   ├── constraints.sdc                     # Ràng buộc SDC cho Genus (PCLK = 50 MHz, false path, I/O, DRC)
+│   │   └── constraints_layout.sdc              # Ràng buộc SDC cho Innovus (bỏ dont_touch_network để CTS tự do)
+│   ├── rtl/                                    # Mã nguồn RTL thích nghi cho Back-End (16 module; clk_gating
+│   │                                           # dùng tổ hợp CLKINVX2 + TLATX1 + CLKAND2X2 chuẩn chống glitch)
+│   ├── synthesis/                              # Tổng hợp logic với Cadence Genus 23.17 (PLE + Auto Discrete CG)
+│   │   ├── scripts/
+│   │   │   └── genus.tcl                       # Kịch bản tổng hợp tự động (bật Auto Discrete CG cho FIFO/reg)
+│   │   ├── outputs/                            # Bộ tệp đầu ra sau tổng hợp chuyển sang giai đoạn Layout
+│   │   │   ├── APB_SPI_top_netlist.v           # Gate-level Netlist đã ánh xạ sang Sky130_scl_9T (3.034 cells)
+│   │   │   ├── APB_SPI_top_mapped.sdc          # Ràng buộc SDC xuất sau tổng hợp
+│   │   │   ├── APB_SPI_top_mapped.sdf          # Tệp trễ định thời SDF mức cổng (Pre-Layout)
+│   │   │   └── APB_SPI_top_syn.db              # Cơ sở dữ liệu thiết kế sau tổng hợp của Genus
+│   │   ├── reports/                            # Báo cáo QoR: qor, area, gates, power, clock_gating, timing_setup,
+│   │   │                                       # drc, check_design, check_timing, timing_lint, messages (.rpt)
+│   │   └── logs/                               # Nhật ký thực thi Cadence Genus (genus.cmd, genus.log)
+│   └── layout/                                 # Thiết kế vật lý (Place & Route) trên Cadence Innovus Stylus 23.37
+│       ├── scripts/
+│       │   └── innovus.tcl                     # Kịch bản tự động toàn luồng từ Import đến Merge GDSII
+│       ├── apb_spi_mmmc.view                   # Cấu hình phân tích đa chế độ đa góc MMMC (SS/TT/FF + QRC)
+│       ├── dbs/                                # 4 mốc DB trung gian: 01_floorplan, 02_placeOpt, 03_cts, 04_postRouteOpt
+│       ├── outputs/                            # Bộ tệp đầu ra hậu thiết kế vật lý (Post-Route Outputs & GDSII)
+│       │   ├── APB_SPI_top.gds                 # Tệp GDSII hoàn chỉnh đã merge sky130_scl_9T.gds (4,74 MB)
+│       │   ├── APB_SPI_top.def                 # Tệp trao đổi thiết kế vật lý (DEF)
+│       │   ├── APB_SPI_top.spef                # Tệp ký sinh RC trích xuất bằng tQuantus (SPEF)
+│       │   ├── APB_SPI_top_postroute.v         # Netlist mức cổng hậu đi dây (phục vụ GLS)
+│       │   ├── APB_SPI_top_lvs.v               # Netlist vật lý kèm chân VDD/VSS (dự phòng LVS)
+│       │   ├── APB_SPI_top_ss.sdf              # Tệp trễ SDF 2.1 góc Slow-Slow (1,62 V; 125 °C) — Setup GLS
+│       │   └── APB_SPI_top_ff.sdf              # Tệp trễ SDF 2.1 góc Fast-Fast (1,98 V; 0 °C) — Hold GLS
+│       ├── reports/                            # Báo cáo hậu đi dây: drc, connectivity, antenna, checkPin, area,
+│       │                                       # power, clock_trees, skew_groups, timing_setup, timing_hold,
+│       │                                       # all_violators, drcfloorplan (.rpt) và thư mục summary/
+│       ├── timingReports/                      # Báo cáo định thời chi tiết tại Pre-CTS, Post-CTS, Post-Route (.gz)
+│       └── logs/                               # Nhật ký thực thi Innovus Stylus (innovus.cmd, innovus.log)
+└── gate_level_sim/                             # Môi trường mô phỏng mức cổng hậu đi dây (Post-Route GLS)
+    ├── lib/                                    # Bản sao mô hình Verilog thư viện Sky130_scl_9T
+    │   ├── sky130_scl_9T.v                     # Mô hình 109 standard cell + khối specify SDF 2.1
+    │   └── sky130_phy_sim.v                    # Mô hình stub cho ANTENNA và FILL1–FILL64
+    ├── netlist/                                # Netlist và tệp trễ SDF phục vụ mô phỏng Pre/Post-Route GLS
+    │   ├── APB_SPI_top_postroute.v             # Netlist hậu đi dây (DUT chính cho GLS)
+    │   ├── APB_SPI_top_ss.sdf                  # Tệp trễ SDF 2.1 góc SS (Setup)
+    │   ├── APB_SPI_top_ff.sdf                  # Tệp trễ SDF 2.1 góc FF (Hold)
+    │   ├── APB_SPI_top_netlist.v               # Netlist sau tổng hợp (Pre-Layout)
+    │   └── APB_SPI_top_mapped.sdf              # Tệp trễ SDF sau tổng hợp (Pre-Layout)
+    ├── tb/                                     # Môi trường kiểm thử SystemVerilog thích nghi cho GLS
+    │   ├── tb_top_gls.sv                       # Testbench top cho GLS (không phụ thuộc SVA/COV nội bộ RTL)
+    │   ├── inc/apb_spi_defs.vh                 # Tệp định nghĩa hằng số, địa chỉ thanh ghi và mã trạng thái
+    │   ├── env/                                # tb_defs.svh và 3 BFM (APB Master, Ext SPI Slave/Master)
+    │   └── tests/                              # 6 kịch bản BI01–BI06 (tc_bi01..tc_bi06.sv, 8.901 checks)
+    └── sim/                                    # Thư mục biên dịch và chạy mô phỏng GLS trên QuestaSim-64 2024.1
+        ├── filelist/                           # gls_postroute.f, gls_presyn.f, gls_tb.f
+        ├── scripts/                            # Kịch bản tự động chạy GLS
+        │   ├── disable_sync_tcheck.do          # Tắt timing check chỉ trên 6 FF đồng bộ biên bất đồng bộ
+        │   ├── run_gls_all.do                  # Chạy toàn bộ BI01–BI06 theo chế độ: zero | ss | ff | presyn
+        │   └── run_gls_single.do               # Chạy đơn lẻ 1 Big Item kèm sóng GUI để khảo sát trễ vật lý
+        └── logs/                               # Nhật ký kết quả GLS (zero/, ss/, ff/: compile + BI01..BI06.log)

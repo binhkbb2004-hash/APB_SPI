@@ -1,0 +1,69 @@
+# ======================================================================
+#   BIEN DICH RTL APB_SPI_TOP + UVM SPI AVIP (mbits-mirafra/spi_avip)
+# ======================================================================
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 21:21:59 on Jan 01,2027
+# vlog -reportprogress 300 -timescale 1ns/1ps -F filelist/rtl_avip.f 
+# -- Compiling module reset_sync
+# -- Compiling module clk_gating
+# -- Compiling module APB_decoder
+# -- Compiling module register_bank
+# -- Compiling module TX_fifo
+# -- Compiling module RX_fifo
+# -- Compiling module APB_Interface
+# -- Compiling module input_conditioner
+# -- Compiling module baud_gen
+# -- Compiling module slave_select
+# -- Compiling module shift_reg
+# -- Compiling module master_fsm
+# -- Compiling module slave_fsm
+# -- Compiling module spi_fsm
+# -- Compiling module SPI_Core
+# -- Compiling module APB_SPI_top
+# 
+# Top level modules:
+# 	APB_SPI_top
+# End time: 21:21:59 on Jan 01,2027, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 21:21:59 on Jan 01,2027
+# vlog -reportprogress 300 -F filelist/tb_avip.f 
+# -- Compiling package SpiGlobalsPkg
+# -- Compiling package SpiMasterPkg
+# ** Note: (vlog-2286) D:\APB_SPI\Front_End_Design\verification_vip\sim_avip\filelist\..\..\spi_avip\src\hvlTop\spiMaster\SpiMasterPkg.sv(13): Using implicit +incdir+C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+# -- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+# -- Importing package SpiGlobalsPkg
+# -- Compiling package SpiSlavePkg
+# -- Compiling package SpiMasterSeqPkg
+# -- Importing package SpiMasterPkg
+# -- Compiling package SpiSlaveSeqPkg
+# -- Importing package SpiSlavePkg
+# -- Compiling package SpiInterface_sv_unit
+# -- Compiling interface SpiInterface
+# -- Compiling package SpiMasterDriverBFM_sv_unit
+# -- Compiling interface SpiMasterDriverBFM
+# -- Compiling package SpiMasterMonitorBFM_sv_unit
+# -- Compiling interface SpiMasterMonitorBFM
+# -- Compiling module SpiMasterAgentBFM
+# -- Compiling package SpiSlaveDriverBFM_sv_unit
+# -- Compiling interface SpiSlaveDriverBFM
+# -- Compiling package SpiSlaveMonitorBFM_sv_unit
+# -- Compiling interface SpiSlaveMonitorBFM
+# -- Compiling module SpiSlaveAgentBFM
+# -- Compiling package SpiMasterAssertions_sv_unit
+# -- Compiling interface SpiMasterAssertions
+# -- Compiling package SpiSlaveAssertions_sv_unit
+# -- Compiling interface SpiSlaveAssertions
+# -- Compiling package tb_pkg
+# -- Compiling interface apb_master_bfm
+# -- Importing package tb_pkg
+# -- Compiling module apb_spi_sva
+# -- Compiling interface avip_ctrl_if
+# -- Compiling package apb_spi_avip_pkg
+# -- Compiling module tb_apb_spi_avip
+# -- Importing package apb_spi_avip_pkg
+# 
+# Top level modules:
+# 	tb_apb_spi_avip
+# End time: 21:22:00 on Jan 01,2027, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0

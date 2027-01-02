@@ -1,0 +1,2 @@
+var g_data = {"29":[28,"u_reset_sync",1],"30":[28,"u_clk_gating",1],"32":[31,"u_apb_decoder",1],"33":[31,"u_register_bank",1],"34":[31,"u_tx_fifo",1],"35":[31,"u_rx_fifo",1],"31":[28,"u_apb_interface",1],"37":[36,"u_input_conditioner",1],"38":[36,"u_baud_gen",1],"39":[36,"u_slave_select",1],"40":[36,"u_shift_reg",1],"42":[41,"u_master_fsm",1],"43":[41,"u_slave_fsm",1],"41":[36,"u_spi_fsm",1],"36":[28,"u_spi_core",1],"44":[28,"u_sva",1],"28":[24,"u_dut",1],"45":[24,"u_cov",1],"24":[-1,"tb_top",1]};
+processInstLinks(g_data);

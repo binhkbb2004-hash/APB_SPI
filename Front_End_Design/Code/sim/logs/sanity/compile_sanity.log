@@ -1,0 +1,54 @@
+# ======================================================================
+#   BIEN DICH 16 RTL & 3 SANITY TESTBENCH -> logs/sanity/
+# ======================================================================
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 15:20:37 on Jan 02,2027
+# vlog -reportprogress 300 -timescale 1ns/1ps -F filelist/rtl_filelist.f 
+# -- Compiling module reset_sync
+# -- Compiling module clk_gating
+# -- Compiling module APB_decoder
+# -- Compiling module register_bank
+# -- Compiling module TX_fifo
+# -- Compiling module RX_fifo
+# -- Compiling module APB_Interface
+# -- Compiling module input_conditioner
+# -- Compiling module baud_gen
+# -- Compiling module slave_select
+# -- Compiling module shift_reg
+# -- Compiling module master_fsm
+# -- Compiling module slave_fsm
+# -- Compiling module spi_fsm
+# -- Compiling module SPI_Core
+# -- Compiling module APB_SPI_top
+# 
+# Top level modules:
+# 	APB_SPI_top
+# End time: 15:20:37 on Jan 02,2027, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 15:20:37 on Jan 02,2027
+# vlog -reportprogress 300 -timescale 1ns/1ps "+incdir+../rtl/inc" ../tb/sanity/tb_APB_Interface.sv 
+# -- Compiling module tb_APB_Interface
+# 
+# Top level modules:
+# 	tb_APB_Interface
+# End time: 15:20:38 on Jan 02,2027, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 15:20:38 on Jan 02,2027
+# vlog -reportprogress 300 -timescale 1ns/1ps "+incdir+../rtl/inc" ../tb/sanity/tb_SPI_Core.sv 
+# -- Compiling module tb_SPI_Core
+# 
+# Top level modules:
+# 	tb_SPI_Core
+# End time: 15:20:38 on Jan 02,2027, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 15:20:38 on Jan 02,2027
+# vlog -reportprogress 300 -timescale 1ns/1ps "+incdir+../rtl/inc" ../tb/sanity/tb_APB_SPI_top.sv 
+# -- Compiling module tb_APB_SPI_top
+# 
+# Top level modules:
+# 	tb_APB_SPI_top
+# End time: 15:20:38 on Jan 02,2027, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0

@@ -1,0 +1,269 @@
+# ----------------------------------------------------------------------
+#   GLS (POSTROUTE_FF) -> BI01 (logs/ff/BI01.log)
+# ----------------------------------------------------------------------
+# vsim -t 1ps -voptargs=""+acc"" -sdfmin "/tb_top/u_dut=../netlist/APB_SPI_top_ff.sdf" "+sdf_verbose" "+TEST=BI01" "+GLS_MODE=POSTROUTE_FF" "+VERBOSE=0" work.tb_top 
+# Start time: 23:34:09 on Jan 01,2027
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
+# Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+# Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading sv_std.std
+# Loading work.tb_pkg(fast)
+# Loading work.tb_top(fast)
+# Loading work.apb_master_bfm(fast__1)
+# Loading work.spi_ext_slave_bfm(fast__1)
+# Loading work.spi_ext_master_bfm(fast__1)
+# Loading work.apb_spi_cov_stub(fast)
+# Loading work.APB_SPI_top(fast)
+# Loading work.CLKBUFX2(fast)
+# Loading work.CLKBUFX8(fast)
+# Loading work.CLKBUFX4(fast)
+# Loading work.BUFX4(fast)
+# Loading work.BUFX2(fast)
+# Loading work.APB_Interface(fast)
+# Loading work.CLKINVX2(fast)
+# Loading work.CLKBUFX4(fast__1)
+# Loading work.register_bank(fast)
+# Loading work.CLKBUFX8(fast__1)
+# Loading work.RC_CG_MOD_AUTO_APB_SPI_top_32(fast)
+# Loading work.TLATX1(fast)
+# Loading work.OR2X2(fast)
+# Loading work.CLKAND2X2(fast)
+# Loading work.RC_CG_MOD_AUTO_APB_SPI_top_33(fast)
+# Loading work.AOI222X1(fast)
+# Loading work.AND2X2(fast)
+# Loading work.AOI22X1(fast)
+# Loading work.OAI21X1(fast)
+# Loading work.CLKAND2X2(fast__1)
+# Loading work.AOI21X1(fast)
+# Loading work.AND4X2(fast)
+# Loading work.DFFRX1(fast)
+# Loading work.NOR2X1(fast)
+# Loading work.OR4X2(fast)
+# Loading work.NAND2X1(fast)
+# Loading work.INVX2(fast)
+# Loading work.NOR4X1(fast)
+# Loading work.OR2X1(fast)
+# Loading work.OR3X1(fast)
+# Loading work.DFFRX1(fast__1)
+# Loading work.DFFSX1(fast)
+# Loading work.DFFRX4(fast)
+# Loading work.DFFSX4(fast)
+# Loading work.SDFFRX1(fast)
+# Loading work.NAND3X1(fast)
+# Loading work.RX_fifo(fast)
+# Loading work.CLKINVX4(fast)
+# Loading work.CLKBUFX4(fast__2)
+# Loading work.INVX4(fast)
+# Loading work.CLKINVX1(fast)
+# Loading work.RC_CG_MOD_AUTO_APB_SPI_top(fast)
+# Loading work.RC_CG_MOD_AUTO_APB_SPI_top_1(fast)
+# Loading work.RC_CG_MOD_AUTO_APB_SPI_top_2(fast)
+# Loading work.RC_CG_MOD_AUTO_APB_SPI_top_3(fast)
+# Loading work.RC_CG_MOD_AUTO_APB_SPI_top_4(fast)
+# Loading work.RC_CG_MOD_AUTO_APB_SPI_top_5(fast)
+# Loading work.RC_CG_MOD_AUTO_APB_SPI_top_6(fast)
+# Loading work.RC_CG_MOD_AUTO_APB_SPI_top_7(fast)
+# Loading work.RC_CG_MOD_AUTO_APB_SPI_top_8(fast)
+# Loading work.RC_CG_MOD_AUTO_APB_SPI_top_9(fast)
+# Loading work.RC_CG_MOD_AUTO_APB_SPI_top_10(fast)
+# Loading work.RC_CG_MOD_AUTO_APB_SPI_top_11(fast)
+# Loading work.RC_CG_MOD_AUTO_APB_SPI_top_12(fast)
+# Loading work.RC_CG_MOD_AUTO_APB_SPI_top_13(fast)
+# Loading work.RC_CG_MOD_AUTO_APB_SPI_top_14(fast)
+# Loading work.RC_CG_MOD_AUTO_APB_SPI_top_15(fast)
+# Loading work.OR4X1(fast)
+# Loading work.CLKXOR2X1(fast)
+# Loading work.XNOR2X2(fast)
+# Loading work.NOR3X1(fast)
+# Loading work.AND3X2(fast)
+# Loading work.DFFX1(fast)
+# Loading work.AOI221X1(fast)
+# Loading work.NAND4X1(fast)
+# Loading work.NAND4X2(fast)
+# Loading work.OAI221X1(fast)
+# Loading work.OAI22X1(fast)
+# Loading work.OAI22X2(fast)
+# Loading work.AOI22X2(fast)
+# Loading work.NAND2X2(fast)
+# Loading work.NAND2X4(fast)
+# Loading work.NOR3X2(fast)
+# Loading work.OR3X2(fast)
+# Loading work.NOR2X2(fast)
+# Loading work.AND4X1(fast)
+# Loading work.ADDHX1(fast)
+# Loading work.SDFFRX4(fast)
+# Loading work.DFFRX4(fast__1)
+# Loading work.XNOR2X1(fast)
+# Loading work.TX_fifo(fast)
+# Loading work.ANTENNA(fast)
+# Loading work.RC_CG_MOD_AUTO_APB_SPI_top_16(fast)
+# Loading work.AND2X1(fast)
+# Loading work.RC_CG_MOD_AUTO_APB_SPI_top_17(fast)
+# Loading work.RC_CG_MOD_AUTO_APB_SPI_top_18(fast)
+# Loading work.RC_CG_MOD_AUTO_APB_SPI_top_19(fast)
+# Loading work.RC_CG_MOD_AUTO_APB_SPI_top_20(fast)
+# Loading work.RC_CG_MOD_AUTO_APB_SPI_top_21(fast)
+# Loading work.RC_CG_MOD_AUTO_APB_SPI_top_22(fast)
+# Loading work.RC_CG_MOD_AUTO_APB_SPI_top_23(fast)
+# Loading work.RC_CG_MOD_AUTO_APB_SPI_top_24(fast)
+# Loading work.RC_CG_MOD_AUTO_APB_SPI_top_25(fast)
+# Loading work.RC_CG_MOD_AUTO_APB_SPI_top_26(fast)
+# Loading work.RC_CG_MOD_AUTO_APB_SPI_top_27(fast)
+# Loading work.RC_CG_MOD_AUTO_APB_SPI_top_28(fast)
+# Loading work.RC_CG_MOD_AUTO_APB_SPI_top_29(fast)
+# Loading work.RC_CG_MOD_AUTO_APB_SPI_top_30(fast)
+# Loading work.RC_CG_MOD_AUTO_APB_SPI_top_31(fast)
+# Loading work.AOI211X1(fast)
+# Loading work.AOI211X2(fast)
+# Loading work.OAI211X1(fast)
+# Loading work.OAI211X2(fast)
+# Loading work.NOR4X2(fast)
+# Loading work.NOR2X4(fast)
+# Loading work.MX2X1(fast)
+# Loading work.clk_gating(fast)
+# Loading work.CLKINVX2(fast__1)
+# Loading work.reset_sync(fast)
+# Loading work.SPI_Core(fast)
+# Loading work.baud_gen(fast)
+# Loading work.NAND3X2(fast)
+# Loading work.AOI222X2(fast)
+# Loading work.SDFFRX4(fast__1)
+# Loading work.input_conditioner(fast)
+# Loading work.geq_unsigned_418_rtlopto_model_1143(fast)
+# Loading work.geq_unsigned_418_rtlopto_model_866(fast)
+# Loading work.geq_unsigned_418_rtlopto_model_1420(fast)
+# Loading work.leq_unsigned_414_rtlopto_model_1144(fast)
+# Loading work.leq_unsigned_414_rtlopto_model_867(fast)
+# Loading work.leq_unsigned_414_rtlopto_model_1421(fast)
+# Loading work.ADDFX1(fast)
+# Loading work.SDFFSX1(fast)
+# Loading work.SDFFRX1(fast__1)
+# Loading work.shift_reg(fast)
+# Loading work.AND2X1(fast__1)
+# Loading work.slave_select(fast)
+# Loading work.spi_fsm(fast)
+# Loading work.master_fsm(fast)
+# Loading work.OAI222X1(fast)
+# Loading work.slave_fsm(fast)
+# Loading work.CLKMX2X2(fast)
+# Loading instances from ../netlist/APB_SPI_top_ff.sdf
+#
+# ******************************* SDF Annotator ********************************
+#
+# Applying SDF file "../netlist/APB_SPI_top_ff.sdf" to instance "tb_top.u_dut".
+#
+# ******************************* SDF Annotator ********************************
+#
+# Reading minimum timing from compiled SDF file "../netlist/APB_SPI_top_ff.sdf".
+#
+# ******************************* SDF Annotator ********************************
+#
+# Applying SDF file "../netlist/APB_SPI_top_ff.sdf" to instance "tb_top.u_dut".
+# ** Warning: (vsim-SDF-3438) ../netlist/APB_SPI_top_ff.sdf(3999): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) ../netlist/APB_SPI_top_ff.sdf(4000): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) ../netlist/APB_SPI_top_ff.sdf(4001): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) ../netlist/APB_SPI_top_ff.sdf(4002): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) ../netlist/APB_SPI_top_ff.sdf(4003): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) ../netlist/APB_SPI_top_ff.sdf(4004): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) ../netlist/APB_SPI_top_ff.sdf(4005): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) ../netlist/APB_SPI_top_ff.sdf(4006): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) ../netlist/APB_SPI_top_ff.sdf(4007): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) ../netlist/APB_SPI_top_ff.sdf(4008): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) ../netlist/APB_SPI_top_ff.sdf(4009): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) ../netlist/APB_SPI_top_ff.sdf(4010): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) ../netlist/APB_SPI_top_ff.sdf(4011): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) ../netlist/APB_SPI_top_ff.sdf(4012): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) ../netlist/APB_SPI_top_ff.sdf(4013): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) ../netlist/APB_SPI_top_ff.sdf(4014): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) ../netlist/APB_SPI_top_ff.sdf(4015): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) ../netlist/APB_SPI_top_ff.sdf(4016): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) ../netlist/APB_SPI_top_ff.sdf(4017): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) ../netlist/APB_SPI_top_ff.sdf(4018): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) ../netlist/APB_SPI_top_ff.sdf(4019): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) ../netlist/APB_SPI_top_ff.sdf(4020): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) ../netlist/APB_SPI_top_ff.sdf(4021): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) ../netlist/APB_SPI_top_ff.sdf(4022): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) ../netlist/APB_SPI_top_ff.sdf(4023): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) ../netlist/APB_SPI_top_ff.sdf(4024): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) ../netlist/APB_SPI_top_ff.sdf(4025): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) ../netlist/APB_SPI_top_ff.sdf(4026): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) ../netlist/APB_SPI_top_ff.sdf(4027): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) ../netlist/APB_SPI_top_ff.sdf(4028): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) ../netlist/APB_SPI_top_ff.sdf(4029): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) ../netlist/APB_SPI_top_ff.sdf(4030): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) ../netlist/APB_SPI_top_ff.sdf(4031): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) ../netlist/APB_SPI_top_ff.sdf(4036): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) ../netlist/APB_SPI_top_ff.sdf(4037): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) ../netlist/APB_SPI_top_ff.sdf(4038): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) ../netlist/APB_SPI_top_ff.sdf(4039): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) ../netlist/APB_SPI_top_ff.sdf(4040): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) ../netlist/APB_SPI_top_ff.sdf(4041): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) ../netlist/APB_SPI_top_ff.sdf(4046): Annotating cell drivers of INTERCONNECT source port.
+#
+# Summary of Verilog design objects annotated: 
+#
+#     Module path delays =      33758
+#     Pdlys using annotation order =      32556
+#     Timing checks      =       6247
+#     Tchks using annotation order =       5859
+#     Scalar MIPDs       =       8325
+#
+# ******************************************************************************
+#
+# Summary of constructs read: 
+#
+#           IOPATH =      21083
+#     INTERCONNECT =       8366
+#             HOLD =        280
+#        SETUPHOLD =       3022
+#         RECOVERY =        280
+#            WIDTH =       2665
+#
+# ******************************************************************************
+#
+# ******************************* SDF Annotator ********************************
+#
+# Total VITAL generics annotated in the design: 0
+#
+# ******************************************************************************
+# ** Note: (vsim-3587) SDF Backannotation Successfully Completed.
+#    Time: 0 ps  Iteration: 0  Instance: /tb_top File: D:/APB_SPI/Back_End_Design/gate_level_sim/sim/filelist/../../tb/tb_top_gls.sv
+# /tb_top/u_dut/u_reset_sync/meta_dff_q_reg /tb_top/u_dut/u_reset_sync/sync_dff_q_reg /tb_top/u_dut/u_spi_core/u_input_conditioner/meta_sclk_reg /tb_top/u_dut/u_spi_core/u_input_conditioner/meta_cs_reg /tb_top/u_dut/u_spi_core/u_input_conditioner/meta_mosi_reg /tb_top/u_dut/u_spi_core/u_input_conditioner/meta_miso_reg
+# INFO: Da tat timing check cho async synchronizer FF: /tb_top/u_dut/u_reset_sync/meta_dff_q_reg
+# INFO: Da tat timing check cho async synchronizer FF: /tb_top/u_dut/u_reset_sync/sync_dff_q_reg
+# INFO: Da tat timing check cho async synchronizer FF: /tb_top/u_dut/u_spi_core/u_input_conditioner/meta_sclk_reg
+# INFO: Da tat timing check cho async synchronizer FF: /tb_top/u_dut/u_spi_core/u_input_conditioner/meta_cs_reg
+# INFO: Da tat timing check cho async synchronizer FF: /tb_top/u_dut/u_spi_core/u_input_conditioner/meta_mosi_reg
+# INFO: Da tat timing check cho async synchronizer FF: /tb_top/u_dut/u_spi_core/u_input_conditioner/meta_miso_reg
+# 
+# ======================================================================
+#   BAT DAU GATE-LEVEL SIMULATION [POSTROUTE_FF] — TEST = BI01
+# ======================================================================
+# 
+# ======================================================================
+#   BI01: RESET & CLOCK GATING
+# ======================================================================
+# 
+# --- BI01-1.1: Power-on Reset & Default Values (t=0 ns) ---
+# 
+# --- BI01-1.2: On-the-Fly Reset During Master, Slave & APB Activity (t=793000 ns) ---
+# 
+# --- BI01-2.1: Manual Clock Gate Enable/Disable (Idle Mode) (t=25513000 ns) ---
+# 
+# --- BI01-2.2: Hardware Override Protection (CLK_GATE_EN=0 while SPI_EN=1) (t=29193000 ns) ---
+# 
+# --- BI01-2.3: Safe Shutdown (spi_en_d1) & Wake-up (Master + Slave) (t=34933000 ns) ---
+# 
+# ======================================================================
+#   KET QUA KIEM THU HE THONG : GLS_POSTROUTE_FF_BI01
+#     TONG SO PASS            : 144
+#     TONG SO FAIL (DIRECTED) : 0
+#     TONG SO FAIL (SVA)      : 0
+#     TRANG THAI              : >>> ALL TESTS PASSED <<<
+# ======================================================================
+# 
+# ** Note: $finish    : D:/APB_SPI/Back_End_Design/gate_level_sim/sim/filelist/../../tb/tb_top_gls.sv(270)
+#    Time: 66654 ns  Iteration: 0  Instance: /tb_top
+# Break in Module tb_top at D:/APB_SPI/Back_End_Design/gate_level_sim/sim/filelist/../../tb/tb_top_gls.sv line 270

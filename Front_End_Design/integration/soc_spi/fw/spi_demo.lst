@@ -1,0 +1,301 @@
+
+00000000 <_start>:
+  0000:  40000437    li   s0, GPIO_BASE
+  0004:  400014b7    li   s1, SPI_BASE
+  0008:  00002937    li   s2, DMEM_LOG_BASE
+  000c:  f0090913      (li lo=-256)
+  0010:  00002137    li   sp, 0x00001E00
+  0014:  e0010113      (li lo=-512)
+  0018:  00000a93    li   s5, 0
+  001c:  00000b13    li   s6, 0
+  0020:  00000b93    li   s7, 0
+  0024:  00000c13    li   s8, 0
+  0028:  00000c93    li   s9, 0
+  002c:  00000d13    li   s10, 0
+  0030:  00000d93    li   s11, 0
+  0034:  000102b7    li   t0, 0xFFFF
+  0038:  fff28293      (li lo=-1)
+  003c:  00542023    sw   t0, GPIO_DIR(s0)
+  0040:  00042223    sw   x0, GPIO_OUT(s0)
+  0044:  000002b7    la   t0, trap_handler
+  0048:  3e028293      (la lo trap_handler)
+  004c:  30529073    csrw mtvec, t0
+
+00000050 <test1_loopback>:
+  0050:  000012b7    li   t0, CTRL_LB_8B_DIS
+  0054:  e4a28293      (li lo=-438)
+  0058:  0054a023    sw   t0, SPI_CTRL(s1)
+  005c:  00400293    li   t0, 4
+  0060:  0054a423    sw   t0, SPI_BAUD(s1)
+  0064:  000012b7    li   t0, CTRL_LB_8B_EN
+  0068:  e4b28293      (li lo=-437)
+  006c:  0054a023    sw   t0, SPI_CTRL(s1)
+  0070:  0a500293    li   t0, 0xA5
+  0074:  0054a623    sw   t0, SPI_TXDATA(s1)
+  0078:  05a00293    li   t0, 0x5A
+  007c:  0054a623    sw   t0, SPI_TXDATA(s1)
+  0080:  03c00293    li   t0, 0x3C
+  0084:  0054a623    sw   t0, SPI_TXDATA(s1)
+  0088:  0c300293    li   t0, 0xC3
+  008c:  0054a623    sw   t0, SPI_TXDATA(s1)
+  0090:  00000013    nop
+  0094:  2fc000ef    call spi_wait_idle
+  0098:  0104a303    lw   t1, SPI_RXDATA(s1)
+  009c:  0a500393    li   t2, 0xA5
+  00a0:  06731863    bne  t1, t2, test1_fail
+  00a4:  0104a303    lw   t1, SPI_RXDATA(s1)
+  00a8:  05a00393    li   t2, 0x5A
+  00ac:  06731263    bne  t1, t2, test1_fail
+  00b0:  0104a303    lw   t1, SPI_RXDATA(s1)
+  00b4:  03c00393    li   t2, 0x3C
+  00b8:  04731c63    bne  t1, t2, test1_fail
+  00bc:  0104a303    lw   t1, SPI_RXDATA(s1)
+  00c0:  0c300393    li   t2, 0xC3
+  00c4:  04731663    bne  t1, t2, test1_fail
+  00c8:  000042b7    li   t0, CTRL_LB_32B_DIS
+  00cc:  e4a28293      (li lo=-438)
+  00d0:  0054a023    sw   t0, SPI_CTRL(s1)
+  00d4:  000042b7    li   t0, CTRL_LB_32B_EN
+  00d8:  e4b28293      (li lo=-437)
+  00dc:  0054a023    sw   t0, SPI_CTRL(s1)
+  00e0:  deadc2b7    li   t0, 0xDEADBEEF
+  00e4:  eef28293      (li lo=-273)
+  00e8:  0054a623    sw   t0, SPI_TXDATA(s1)
+  00ec:  00000013    nop
+  00f0:  2a0000ef    call spi_wait_idle
+  00f4:  0104a303    lw   t1, SPI_RXDATA(s1)
+  00f8:  00692023    sw   t1, 0(s2)
+  00fc:  00531a63    bne  t1, t0, test1_fail
+  0100:  001d6d13    ori  s10, s10, 0x01
+  0104:  01a42223    sw   s10, GPIO_OUT(s0)
+  0108:  00000013    nop
+  010c:  0080006f    j    test2_eeprom
+
+00000110 <test1_fail>:
+  0110:  001d8d93    addi s11, s11, 1
+
+00000114 <test2_eeprom>:
+  0114:  000012b7    li   t0, CTRL_EE_8B_DIS
+  0118:  e4828293      (li lo=-440)
+  011c:  0054a023    sw   t0, SPI_CTRL(s1)
+  0120:  00800293    li   t0, 8
+  0124:  0054a423    sw   t0, SPI_BAUD(s1)
+  0128:  000012b7    li   t0, CTRL_EE_8B_EN
+  012c:  e4928293      (li lo=-439)
+  0130:  0054a023    sw   t0, SPI_CTRL(s1)
+  0134:  00600293    li   t0, EE_CMD_WREN
+  0138:  0054a623    sw   t0, SPI_TXDATA(s1)
+  013c:  00000013    nop
+  0140:  250000ef    call spi_wait_idle
+  0144:  0104a003    lw   x0, SPI_RXDATA(s1)
+  0148:  00000013    nop
+  014c:  254000ef    call eeprom_rdsr
+  0150:  00200393    li   t2, 0x02
+  0154:  12751063    bne  a0, t2, test2_fail
+  0158:  00200293    li   t0, EE_CMD_WRITE
+  015c:  0054a623    sw   t0, SPI_TXDATA(s1)
+  0160:  00000293    li   t0, 0x00
+  0164:  0054a623    sw   t0, SPI_TXDATA(s1)
+  0168:  02000293    li   t0, 0x20
+  016c:  0054a623    sw   t0, SPI_TXDATA(s1)
+  0170:  01100293    li   t0, 0x11
+  0174:  0054a623    sw   t0, SPI_TXDATA(s1)
+  0178:  02200293    li   t0, 0x22
+  017c:  0054a623    sw   t0, SPI_TXDATA(s1)
+  0180:  03300293    li   t0, 0x33
+  0184:  0054a623    sw   t0, SPI_TXDATA(s1)
+  0188:  04400293    li   t0, 0x44
+  018c:  0054a623    sw   t0, SPI_TXDATA(s1)
+  0190:  00000013    nop
+  0194:  1fc000ef    call spi_wait_idle
+  0198:  00700e13    li   t3, 7
+
+0000019c <t2_drain_wr>:
+  019c:  0104a003    lw   x0, SPI_RXDATA(s1)
+  01a0:  fffe0e13    addi t3, t3, -1
+  01a4:  fe0e1ce3    bnez t3, t2_drain_wr
+  01a8:  03200513    li   a0, 50
+  01ac:  228000ef    call delay_loops
+  01b0:  1f0000ef    call eeprom_rdsr
+  01b4:  00157313    andi t1, a0, 0x01
+  01b8:  0a030e63    beqz t1, test2_fail
+
+000001bc <t2_poll_wip>:
+  01bc:  00001537    li   a0, 2500
+  01c0:  9c450513      (li lo=-1596)
+  01c4:  210000ef    call delay_loops
+  01c8:  1d8000ef    call eeprom_rdsr
+  01cc:  00157313    andi t1, a0, 0x01
+  01d0:  fe0316e3    bnez t1, t2_poll_wip
+  01d4:  0a051063    bnez a0, test2_fail
+  01d8:  00300293    li   t0, EE_CMD_READ
+  01dc:  0054a623    sw   t0, SPI_TXDATA(s1)
+  01e0:  00000293    li   t0, 0x00
+  01e4:  0054a623    sw   t0, SPI_TXDATA(s1)
+  01e8:  02000293    li   t0, 0x20
+  01ec:  0054a623    sw   t0, SPI_TXDATA(s1)
+  01f0:  0ff00293    li   t0, 0xFF
+  01f4:  0054a623    sw   t0, SPI_TXDATA(s1)
+  01f8:  0054a623    sw   t0, SPI_TXDATA(s1)
+  01fc:  0054a623    sw   t0, SPI_TXDATA(s1)
+  0200:  0054a623    sw   t0, SPI_TXDATA(s1)
+  0204:  00000013    nop
+  0208:  188000ef    call spi_wait_idle
+  020c:  0104a003    lw   x0, SPI_RXDATA(s1)
+  0210:  0104a003    lw   x0, SPI_RXDATA(s1)
+  0214:  0104a003    lw   x0, SPI_RXDATA(s1)
+  0218:  0104a303    lw   t1, SPI_RXDATA(s1)
+  021c:  01100393    li   t2, 0x11
+  0220:  04731a63    bne  t1, t2, test2_fail
+  0224:  01831e93    slli t4, t1, 24
+  0228:  0104a303    lw   t1, SPI_RXDATA(s1)
+  022c:  02200393    li   t2, 0x22
+  0230:  04731263    bne  t1, t2, test2_fail
+  0234:  01031313    slli t1, t1, 16
+  0238:  006eeeb3    or   t4, t4, t1
+  023c:  0104a303    lw   t1, SPI_RXDATA(s1)
+  0240:  03300393    li   t2, 0x33
+  0244:  02731863    bne  t1, t2, test2_fail
+  0248:  00831313    slli t1, t1, 8
+  024c:  006eeeb3    or   t4, t4, t1
+  0250:  0104a303    lw   t1, SPI_RXDATA(s1)
+  0254:  04400393    li   t2, 0x44
+  0258:  00731e63    bne  t1, t2, test2_fail
+  025c:  006eeeb3    or   t4, t4, t1
+  0260:  01d92223    sw   t4, 4(s2)
+  0264:  002d6d13    ori  s10, s10, 0x02
+  0268:  01a42223    sw   s10, GPIO_OUT(s0)
+  026c:  00000013    nop
+  0270:  0080006f    j    test3_irq_wfi
+
+00000274 <test2_fail>:
+  0274:  001d8d93    addi s11, s11, 1
+
+00000278 <test3_irq_wfi>:
+  0278:  000022b7    li   t0, CTRL_LB_16B_IRQ_DIS
+  027c:  eca28293      (li lo=-310)
+  0280:  0054a023    sw   t0, SPI_CTRL(s1)
+  0284:  00800293    li   t0, 8
+  0288:  0054a423    sw   t0, SPI_BAUD(s1)
+  028c:  000022b7    li   t0, CTRL_LB_16B_IRQ_EN
+  0290:  ecb28293      (li lo=-309)
+  0294:  0054a023    sw   t0, SPI_CTRL(s1)
+  0298:  00000a93    li   s5, 0
+  029c:  00000b13    li   s6, 0
+  02a0:  00000c13    li   s8, 0
+  02a4:  000012b7    li   t0, 0x800
+  02a8:  80028293      (li lo=-2048)
+  02ac:  3042a073    csrs mie, t0
+  02b0:  30046073    csrsi mstatus, 8
+  02b4:  0000d2b7    li   t0, 0xCAFE
+  02b8:  afe28293      (li lo=-1282)
+  02bc:  0054a623    sw   t0, SPI_TXDATA(s1)
+  02c0:  10500073    wfi
+  02c4:  00000013    nop
+  02c8:  00000013    nop
+  02cc:  00000013    nop
+  02d0:  30047073    csrci mstatus, 8
+  02d4:  000012b7    li   t0, 0x800
+  02d8:  80028293      (li lo=-2048)
+  02dc:  3042b073    csrc mie, t0
+  02e0:  00100313    li   t1, 1
+  02e4:  026a9863    bne  s5, t1, test3_fail
+  02e8:  80000337    li   t1, 0x8000000B
+  02ec:  00b30313      (li lo=11)
+  02f0:  026c1263    bne  s8, t1, test3_fail
+  02f4:  0000d337    li   t1, 0xCAFE
+  02f8:  afe30313      (li lo=-1282)
+  02fc:  006b1c63    bne  s6, t1, test3_fail
+  0300:  01692423    sw   s6, 8(s2)
+  0304:  004d6d13    ori  s10, s10, 0x04
+  0308:  01a42223    sw   s10, GPIO_OUT(s0)
+  030c:  00000013    nop
+  0310:  0080006f    j    test4_pslverr_trap
+
+00000314 <test3_fail>:
+  0314:  001d8d93    addi s11, s11, 1
+
+00000318 <test4_pslverr_trap>:
+  0318:  00000b93    li   s7, 0
+  031c:  00000c13    li   s8, 0
+  0320:  00000c93    li   s9, 0
+  0324:  00c4a283    lw   t0, SPI_TXDATA(s1)
+  0328:  00000013    nop
+  032c:  00000013    nop
+  0330:  00100313    li   t1, 1
+  0334:  026c9663    bne  s9, t1, test4_fail
+  0338:  00500313    li   t1, 5
+  033c:  026c1263    bne  s8, t1, test4_fail
+  0340:  40001337    li   t1, 0x4000100C
+  0344:  00c30313      (li lo=12)
+  0348:  006b9c63    bne  s7, t1, test4_fail
+  034c:  01792623    sw   s7, 12(s2)
+  0350:  008d6d13    ori  s10, s10, 0x08
+  0354:  01a42223    sw   s10, GPIO_OUT(s0)
+  0358:  00000013    nop
+  035c:  0080006f    j    all_done
+
+00000360 <test4_fail>:
+  0360:  001d8d93    addi s11, s11, 1
+
+00000364 <all_done>:
+  0364:  000d9c63    bnez s11, report_fail
+  0368:  0000a2b7    li   t0, 0xA000
+  036c:  01a2e2b3    or   t0, t0, s10
+  0370:  00542223    sw   t0, GPIO_OUT(s0)
+  0374:  00592823    sw   t0, 16(s2)
+  0378:  0140006f    j    halt_loop
+
+0000037c <report_fail>:
+  037c:  0000e2b7    li   t0, 0xE000
+  0380:  01a2e2b3    or   t0, t0, s10
+  0384:  00542223    sw   t0, GPIO_OUT(s0)
+  0388:  00592823    sw   t0, 16(s2)
+
+0000038c <halt_loop>:
+  038c:  0000006f    j    halt_loop
+
+00000390 <spi_wait_idle>:
+  0390:  0044af83    lw   t6, SPI_STATUS(s1)
+  0394:  010fff93    andi t6, t6, MASK_SPI_BUSY
+  0398:  fe0f9ce3    bnez t6, spi_wait_idle
+  039c:  00008067    ret
+
+000003a0 <eeprom_rdsr>:
+  03a0:  ffc10113    addi sp, sp, -4
+  03a4:  00112023    sw   ra, 0(sp)
+  03a8:  00500293    li   t0, EE_CMD_RDSR
+  03ac:  0054a623    sw   t0, SPI_TXDATA(s1)
+  03b0:  0ff00293    li   t0, 0xFF
+  03b4:  0054a623    sw   t0, SPI_TXDATA(s1)
+  03b8:  00000013    nop
+  03bc:  fd5ff0ef    call spi_wait_idle
+  03c0:  0104a003    lw   x0, SPI_RXDATA(s1)
+  03c4:  0104a503    lw   a0, SPI_RXDATA(s1)
+  03c8:  00012083    lw   ra, 0(sp)
+  03cc:  00410113    addi sp, sp, 4
+  03d0:  00008067    ret
+
+000003d4 <delay_loops>:
+  03d4:  fff50513    addi a0, a0, -1
+  03d8:  fe051ee3    bnez a0, delay_loops
+  03dc:  00008067    ret
+
+000003e0 <trap_handler>:
+  03e0:  34202c73    csrr s8, mcause
+  03e4:  020c4063    blt  s8, x0, handle_ext_irq
+
+000003e8 <handle_sync_exc>:
+  03e8:  34302bf3    csrr s7, mtval
+  03ec:  34102f73    csrr t5, mepc
+  03f0:  004f0f13    addi t5, t5, 4
+  03f4:  341f1073    csrw mepc, t5
+  03f8:  00100c93    li   s9, 1
+  03fc:  00000013    nop
+  0400:  30200073    mret
+
+00000404 <handle_ext_irq>:
+  0404:  0104ab03    lw   s6, SPI_RXDATA(s1)
+  0408:  00100a93    li   s5, 1
+  040c:  00000013    nop
+  0410:  30200073    mret

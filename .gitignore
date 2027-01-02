@@ -1,0 +1,72 @@
+# Private / third-party reference & draft documents
+Diagram/
+Document_Cadence/
+innovus_stylus_layout_flow.txt
+genus_synthesis_flow.txt
+script_layout_innovus.txt
+synthesis_layout_flow.txt
+Bố cục Báo cáo ĐATN APB-SPI.docx
+Bố cục Báo cáo ĐATN APB-SPI.pdf
+tham_khảo_bố_cục.pdf
+Note_ĐATN.docx
+Bìa DATN.docx
+Nhận xét phản biện*.docx
+Document/Nhận xét phản biện*.docx
+Nhận xét phản biện*.md
+Document/Nhận xét phản biện*.md
+
+# Archive & backup files
+*.zip
+*.tar.gz
+*.bak
+*.old
+*.swp
+
+# Office / OS / Python temporary files
+~$*
+*.tmp
+Thumbs.db
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+
+# QuestaSim / ModelSim runtime files (Front-End RTL, VIP, SoC & Back-End GLS)
+work/
+modelsim.ini
+vsim.wlf
+transcript
+*.vstf
+wlft*
+qwave.db
+
+# Heavy third-party demo media & manuals inside open-source spi_avip (~32 MB)
+Front_End_Design/verification_vip/spi_avip/video_spi_avip.mp4
+Front_End_Design/verification_vip/spi_avip/doc/*.pdf
+
+# Cadence Genus / Innovus temporary & cache files
+.cadence/
+.metrics
+.nano_eco_diode.list*
+.rs_*.tstamp
+.timing_file_*.tif.gz
+innovus_temp_*/
+rc_model.bin
+collectGenusLibrary.log
+scheduling_file.*
+default.svf
+checkDesign/
+*.logv
+*.lock
+Back_End_Design/*/layout/power.rpt
+Back_End_Design/*/synthesis/fv/
+Back_End_Design/*/layout/timingReports/um_*/
+
+# Heavy Innovus checkpoint databases (~100 MB+ duplicate libs)
+Back_End_Design/*/layout/dbs/
+
+# Heavy Virtuoso OpenAccess PDK database (2,643 files, ~41 MB — unused in digital P&R/GLS flow)
+Back_End_Design/*/Sky130_scl_9T/oa/
+
+# Proprietary Cadence Power Grid View (PGV) files — excluded from public repository
+Back_End_Design/*/Sky130_scl_9T/pgv/

@@ -1,0 +1,84 @@
+  =================
+   Message Summary
+  =================
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+|    Id     |  Sev  |Count|                                                                        Message Text                                                                        |
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+|CDFG-250   |Info   |    2|Processing multi-dimensional arrays.                                                                                                                        |
+|CDFG-472   |Warning|    2|Unreachable statements for case item.                                                                                                                       |
+|CDFG-567   |Info   |   15|Instantiating Subdesign.                                                                                                                                    |
+|CDFG-738   |Info   |   19|Common subexpression eliminated.                                                                                                                            |
+|CDFG-739   |Info   |   19|Common subexpression kept.                                                                                                                                  |
+|CDFG-769   |Info   |    1|Identified sum-of-products logic to be optimized during syn_generic.                                                                                        |
+|CFM-1      |Info   |    1|Wrote dofile.                                                                                                                                               |
+|CFM-5      |Info   |    1|Wrote formal verification information.                                                                                                                      |
+|CG-103     |Info   |    2|Created discrete clock-gating module.                                                                                                                       |
+|           |       |     |Two discrete clock-gating modules are created: one for the positive-edge triggered registers and one for the negative-edge triggered registers. The names of|
+|           |       |     | the clock-gating modules are based on the name of the design.                                                                                              |
+|DPOPT-1    |Info   |    1|Optimizing datapath logic.                                                                                                                                  |
+|DPOPT-2    |Info   |    1|Done optimizing datapath logic.                                                                                                                             |
+|DPOPT-3    |Info   |   18|Implementing datapath configurations.                                                                                                                       |
+|DPOPT-4    |Info   |   18|Done implementing datapath configurations.                                                                                                                  |
+|DPOPT-6    |Info   |    1|Pre-processed datapath logic.                                                                                                                               |
+|DPOPT-54   |Info   |    4|User hierarchy not ungrouped.                                                                                                                               |
+|ELAB-1     |Info   |    1|Elaborating Design.                                                                                                                                         |
+|ELAB-2     |Info   |   15|Elaborating Subdesign.                                                                                                                                      |
+|ELAB-3     |Info   |    1|Done Elaborating Design.                                                                                                                                    |
+|ELABUTL-132|Info   |    1|Unused instance port.                                                                                                                                       |
+|           |       |     |Please check the reported scenario of unconnected instance port to ensure that it matches the design intent.                                                |
+|GLO-51     |Info   |    1|Hierarchical instance automatically ungrouped.                                                                                                              |
+|           |       |     |Hierarchical instances can be automatically ungrouped to allow for better area or timing optimization. To prevent this ungroup, set the root-level attribute|
+|           |       |     | 'auto_ungroup' to 'none'. You can also prevent individual ungroup with setting the attribute 'ungroup_ok' of instances or modules to 'false'.              |
+|LBR-101    |Warning|    1|Unusable clock gating integrated cell found at the time of loading libraries. This warning happens because a particular library cell is defined as          |
+|           |       |     | 'clock_gating_integrated_cell', but 'dont_use' attribute is defined as true in the liberty library. To make Genus use this cell for clock gating insertion,|
+|           |       |     | 'dont_use' attribute should be set to false.                                                                                                               |
+|           |       |     |To make the cell usable, change the value of 'dont_use' attribute to false.                                                                                 |
+|LBR-162    |Info   |   20|Both 'pos_unate' and 'neg_unate' timing_sense arcs have been processed.                                                                                     |
+|           |       |     |Setting the 'timing_sense' to non_unate.                                                                                                                    |
+|LBR-412    |Info   |    1|Created nominal operating condition.                                                                                                                        |
+|           |       |     |The nominal operating condition is represented, either by the nominal PVT values specified in the library source                                            |
+|           |       |     | (via nom_process,nom_voltage and nom_temperature respectively), or by the default PVT values (1.0,1.0,1.0).                                                |
+|MAP-32     |Info   |    2|Relaxed some design requirements on sequential instances to run synthesis successfully.                                                                     |
+|           |       |     |To see the list of relaxed sequential instances, set the 'information_level' attribute to 2 or above. If the message is truncated set the message attribute |
+|           |       |     | 'truncate' to false to see the complete list.                                                                                                              |
+|MESG-11    |Warning|    3|Maximum message print count reached.                                                                                                                        |
+|PHYS-12    |Warning|    2|The variant range of wire parameters is too large. An example of wire parameters are, a WIDTH for layer, PITCH for layer, MINSPACING for layers, etc.       |
+|           |       |     |Check the consistency of the parameters, and see if you can ignore this message or you're using different LEF file with wrong parameters.                   |
+|PHYS-25    |Warning|    1|Minimum width of layer in LEF does not match minimum width of layer in cap table.                                                                           |
+|           |       |     |Compare the layer MinWidth of the cap_table_file with the MinWidth (WIDTH)                                                                                  |
+|           |       |     | of the corresponding layer in LEF. Set the attribute 'shrink_factor' to adjust the MinWidth layer value in the captable file                               |
+|PHYS-279   |Warning|    8|Physical cell not defined in library.                                                                                                                       |
+|           |       |     |Ensure that the proper library files are available and have been imported.                                                                                  |
+|PHYS-752   |Info   |    2|Partition Based Synthesis execution skipped.                                                                                                                |
+|POPT-10    |Info   |    1|Cannot find requested type of clock-gating integrated cell.                                                                                                 |
+|POPT-12    |Info   |    1|Could not find any user created clock-gating module.                                                                                                        |
+|           |       |     |Looking for Integrated clock-gating cell in library.                                                                                                        |
+|POPT-78    |Warning|    1|Cannot find any usable integrated clock-gating cell.                                                                                                        |
+|           |       |     |If the library has an integrated clock-gating cell, but this cell has either a 'dont_use' or a 'dont_touch' attribute set to 'true', the cell is considered |
+|           |       |     | unusable.  To make the cell usable, set the 'dont_use' and 'dont_touch' attributes for the base_cell to 'false' in Synthesis.                              |
+|POPT-96    |Info   |    4|One or more cost groups were automatically created for clock gate enable paths.                                                                             |
+|           |       |     |This feature can be disabled by setting the attribute lp_clock_gating_auto_cost_grouping false.                                                             |
+|POPT-701   |Warning|    2|Automatic CG test connection in generic has been forced on.                                                                                                 |
+|           |       |     |This feature has been deprecated. It will fully uniquify the design which may impact runtime. This feature will be removed in the next release.             |
+|POPT-703   |Info   |    4|Attribute 'lp_clock_gating_test_signal' is not set.                                                                                                         |
+|           |       |     |Indicate which test signal to use by setting the attribute 'lp_clock_gating_test_signal'.                                                                   |
+|POPT-900   |Warning|    2|Discrete clock-gating logic will be inserted. However, it will be obsolete in the next major release and is therefore not recommended.                      |
+|           |       |     |Discrete clock-gating will be obsolete in the next major release. For best clock-gating result, make sure that the library has usable integrated            |
+|           |       |     | clock-gating cells.                                                                                                                                        |
+|RPT-16     |Info   |    1|Joules engine is used.                                                                                                                                      |
+|RTLOPT-40  |Info   |   11|Transformed datapath macro.                                                                                                                                 |
+|SYNTH-1    |Info   |    1|Synthesizing.                                                                                                                                               |
+|SYNTH-2    |Info   |    1|Done synthesizing.                                                                                                                                          |
+|SYNTH-4    |Info   |    1|Mapping.                                                                                                                                                    |
+|SYNTH-5    |Info   |    1|Done mapping.                                                                                                                                               |
+|SYNTH-7    |Info   |    1|Incrementally optimizing.                                                                                                                                   |
+|SYNTH-8    |Info   |    1|Done incrementally optimizing.                                                                                                                              |
+|SYNTH-33   |Warning|    1|The selected flow setting will be removed in a future release.                                                                                              |
+|           |       |     |Contact Cadence support to understand current flows.                                                                                                        |
+|TIM-501    |Info   |   40|Resetting the break_timing_paths attribute of a pin removes exceptions set on the pin. break_timing_paths attribute has default value of false and can be   |
+|           |       |     | reset to other values either false or clock_gating depends on the enable signal.                                                                           |
+|           |       |     |Do the analysis and apply the case analysis on the pin whether you want to break the timing paths or not                                                    |
+|TIM-1000   |Info   |    1|Multimode clock gating check is disabled.                                                                                                                   |
+|TUI-42     |Warning|    1|This command option will be obsolete in a next major release.                                                                                               |
+|TUI-58     |Info   |   40|Removed object.                                                                                                                                             |
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
